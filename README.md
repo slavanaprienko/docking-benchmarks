@@ -32,6 +32,8 @@ The original panels contain 2,094 cases. The **678 additional cross-docks** more
 | [Wierbowski](datasets/original/README.md#wierbowski) | 178 | 178 | 356 | The GNINA generalization subset plus more pairs from the source collection, covering 86 pockets in total |
 | [Tide](docs/tide.md) | 33 | 37 | 70 | Earlier receptors paired with later structures. Human targets grew from 33 to 49 |
 
+Two [companion panels](datasets/companions/README.md) supply **840 more test cases**. The 488 reverse Astex pairs vary the ligand at 53 existing sites. The 352 disjoint redocking cases come from PoseX self-docking. Both have separate rosters and are outside the 2,772-case total.
+
 Several cases can share a receptor or a chemical series. The [before-and-after intervals](results/EXPANDED_CPU.md#how-much-did-the-comparisons-narrow) keep related cases together when resampling. The pooled rate gives every case one vote, so Astex contributes more than Tide. Use the per-dataset results when choosing a protocol.
 
 ## What each engine sees

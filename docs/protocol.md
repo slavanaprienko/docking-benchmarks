@@ -55,3 +55,9 @@ Scoring checks the PoseX archive and the [reference fingerprints](../datasets/RE
 ## What was replayed
 
 The original measurements come from several runs. The shared runner exposes their CPU command settings in one place. The tables recompute success from every stored RMSD and set of physical flags, including historical records. Replaying a saved prediction checks the scorer. Running the engine again also tests input reconstruction and search. Neither step guarantees bitwise agreement between machines. See the [environment notes](../environments/README.md) for the observed platform difference.
+
+## Aromatic bond assignments
+
+An SDF can store the same aromatic ring with different alternating single and double bonds. A graph matcher that treats those assignments literally can miss a symmetry. In a regression test, rotating the atom assignment of benzene by one position leaves the same six occupied points. The standard loader gives 1.5 Å. Perceiving the aromatic ring gives 0 Å.
+
+Use `--audit-aromaticity` with the [scoring command](suite.md#audit-and-score) to record both results. The [additional calculation](../docking_benchmarks/aromatic.py) copies the same first pose and reference, finds rings and assigns aromaticity, then calls the same PoseBusters RMSD routine. It preserves coordinates, protein alignment, reference set and all 20 original physical checks. The audit writes `aromatic_rmsd_angstrom`, `aromatic_valid_top1` and `aromatic_error` beside the standard result. If the extra calculation fails, the primary measurement stands. Never take the better score case by case.

@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from .companions import PANELS as COMPANIONS, roster as companion_roster
 from .run import INPUTS, digest
 
 DATA = Path(__file__).resolve().parents[1] / "datasets"
@@ -13,6 +14,9 @@ ENGINE_FILES = ("protein.pdb", "query.sdf", "box.json")
 
 
 def hashes(panel, *, data=DATA):
+    if panel in COMPANIONS:
+        return {f"inputs/{r['target']}/{name}": r[name + "_sha256"]
+                for r in companion_roster(panel, data / "companions") for name in ENGINE_FILES}
     original = data / "original"
     if panel in ("astex", "wierbowski", "posebusters"):
         with (original / "frozen-inputs.csv").open() as stream:
@@ -106,9 +110,12 @@ def reference_hashes(data=DATA):
     return expected
 
 
-def check_references(directory, rows):
+def check_references(directory, rows, *, panel=None):
     """A wrong answer file invalidates the evaluation, even on a failed prediction."""
-    expected = reference_hashes()
+    if panel in COMPANIONS:
+        expected = {r["target"]: r["truth.sdf_sha256"] for r in companion_roster(panel)}
+    else:
+        expected = reference_hashes()
     astex = json.loads((ORIGINAL / "astex-reference-poses.json").read_text())
     for row in rows:
         if row["status"] != "included":

@@ -101,7 +101,8 @@ def posex_frame(source, molecule, directory, context):
     return directory / "predicted_aligned.sdf", files["ligands"], directory / "protein_aligned.pdb"
 
 
-def score_pose(evaluator, source, prediction, truth, *, pdbqt=None, posex=None, corrected=False):
+def score_pose(evaluator, source, prediction, truth, *, pdbqt=None, posex=None, corrected=False,
+               audit_aromaticity=False):
     """One physical and geometric test for all engines, after panel-specific alignment."""
     import numpy as np
     import pandas as pd
@@ -132,4 +133,15 @@ def score_pose(evaluator, source, prediction, truth, *, pdbqt=None, posex=None, 
                 raise ValueError(f"Non-binary physical check {name}")
         rmsd = float(row.rmsd) if pd.notna(row.rmsd) and math.isfinite(float(row.rmsd)) else None
         near, valid = classify(rmsd, flags)
-        return {"rmsd": rmsd, "geometry": near, "joint": valid, "flags": flags}
+        score = {"rmsd": rmsd, "geometry": near, "joint": valid, "flags": flags}
+        if audit_aromaticity and rmsd is not None:
+            from .aromatic import aromatic_rmsd
+            try:
+                alternative = aromatic_rmsd(pred, truth)
+            except (ValueError, RuntimeError, StopIteration, AssertionError, TypeError):
+                # Keep the primary result even when the secondary alignment cannot be measured.
+                score["aromatic_error"] = "unavailable"
+            else:
+                score["aromatic_rmsd_angstrom"] = alternative
+                score["aromatic_valid_top1"] = int(classify(alternative, flags)[1])
+        return score

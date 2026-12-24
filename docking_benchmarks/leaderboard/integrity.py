@@ -5,6 +5,7 @@ import json
 from collections import defaultdict
 
 from docking_benchmarks.case import verify_boxes
+from docking_benchmarks.companions.verify import verify_companions
 from docking_benchmarks.cpu.launch import METHODS
 from docking_benchmarks.fingerprints import reference_hashes
 
@@ -97,6 +98,7 @@ def verify(board):
             if len(summaries) != (5 if backend == "CPU" else 6) or any(r.missing for r in summaries):
                 raise ValueError(f"Incomplete {backend} evidence for {cohort.id}")
     verify_boxes(board.root, seen)
+    verify_companions(board.root / "datasets", seen)
     if set(reference_hashes(board.root / "datasets")) != non_posex:
         raise ValueError("Experimental references do not cover the frozen non-PoseX cases")
     astex = json.loads((board.root / "datasets/original/astex-reference-poses.json").read_text())

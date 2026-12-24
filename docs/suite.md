@@ -69,8 +69,10 @@ score_panel() {
     --inputs-root "work/inputs/$panel" --preparation "$protocol" \
     --require-artifacts --bootstrap work/bootstrap.json --output "work/audit/$panel"
   "$SCORE" -m docking_benchmarks.evaluate "work/inputs/$panel" --panel "$panel" \
-    --runs "work/runs/$panel" --answers "$answers" --corrected \
+    --runs "work/runs/$panel" --answers "$answers" --corrected --audit-aromaticity \
     --workers 4 --output "work/scores/$panel.csv"
+  python3 -m docking_benchmarks.receipts "work/inputs/$panel" "work/runs/$panel" \
+    "work/scores/$panel.csv" --bootstrap work/bootstrap.json --output work/evidence
 }
 score_panel astex work/astex-answers
 score_panel posex sources/posex_set.zip
@@ -83,6 +85,8 @@ score_panel tide-added build/tide-answers
 ```
 
 Expect 13,860 rows across the eight CSV files. Each of the 2,772 cases contributes five attempts. The [scorer](protocol.md) checks the reference files and reads only the first pose. Keep all failures. Do not publish raw worker logs or structures without checking the providers’ terms and removing local paths.
+
+The [companion studies](../datasets/companions/README.md) use separate rosters and the same function. For the single-host protocol, `receipts` attaches the CPU assignment, run order, command digest, prediction digest and execution receipt digest to each outcome. It rejects any discrepancy in status, timing or identity. It also saves per-case conversion timings and a worker audit. The raw logs and coordinates stay private.
 
 ## Compare two runs
 

@@ -15,6 +15,7 @@ from zipfile import ZipFile
 from docking_benchmarks.fingerprints import check_inputs, check_references
 from docking_benchmarks.poses import make_evaluator, score_pose
 from docking_benchmarks.protocol import FLAGS
+from docking_benchmarks.companions import PANELS as COMPANIONS, SITES, roster as companion_roster
 from docking_benchmarks.repair import ASTEX, WIERBOWSKI
 from docking_benchmarks.run import METHODS, digest, predicted_path, read_roster
 
@@ -23,17 +24,21 @@ DATA = HERE.parent / "datasets"
 ADDITIONS = DATA / "added"
 POSEX_SHA256 = "66e2314ddcd9eea769a8fb000ffe21be5d6bbf799eb3ebe288ad657490eae186"
 PANELS = {
+    **COMPANIONS,
     "repairs": "Repaired inputs",
     "astex": "Astex", "posebusters": "PoseBusters-v2", "tide": "Tide-2026",
     "wierbowski": "Wierbowski", "posex": "PoseX-CD",
     "posex-added": "PoseX-extension", "wierbowski-added": "Wierbowski-extension",
     "tide-added": "Tide-extension",
 }
+AUDIT_FIELDS = ("aromatic_rmsd_angstrom", "aromatic_valid_top1", "aromatic_error")
 FIELDS = ("panel", "batch", "site", "case", "cpu", "engine", "status", "seconds",
           "rmsd_angstrom", "within_2A", "valid_top1", "evaluation_error", *FLAGS)
 
 
 def frozen_rows(panel):
+    if panel in COMPANIONS:
+        return companion_roster(panel)
     if panel == "repairs":
         rows = [r for r in frozen_rows("astex") if r["target"] in ASTEX]
         return rows + [{"target": WIERBOWSKI, "status": "included", "panel": "Wierbowski-extension"}]
@@ -70,7 +75,7 @@ def validate_roster(root, panel, case=None, *, require_marker=False):
 @contextmanager
 def references(answers, panel, rows):
     if panel not in {"posex", "posex-added"}:
-        check_references(answers, rows)
+        check_references(answers, rows, panel=panel)
         yield None
         return
 
@@ -136,7 +141,8 @@ def evaluate_one(args, row, method, evaluator, posex):
     else:
         try:
             score = score_pose(evaluator, args.root / "inputs" / key, prediction,
-                               args.answers / key / "truth.sdf", pdbqt=pdbqt, posex=posex, corrected=args.corrected)
+                               args.answers / key / "truth.sdf", pdbqt=pdbqt, posex=posex,
+                               corrected=args.corrected, audit_aromaticity=getattr(args, "audit_aromaticity", False))
         except Exception as exc:
             # One malformed output must never move a later pose into first place.
             print(f"{key}/{method}: {exc!r}", file=sys.stderr)
@@ -144,7 +150,7 @@ def evaluate_one(args, row, method, evaluator, posex):
     panel = row["panel"] if args.panel == "repairs" else PANELS[args.panel]
     if args.panel == "posex-added":
         panel += "-" + row["cohort"]
-    site = "independent"
+    site = SITES.get(args.panel, "independent")
     if panel == "Astex":
         site = "occupied" if row["occupied"] == "1" else "apo"
     elif args.panel == "posebusters":
@@ -158,13 +164,16 @@ def evaluate_one(args, row, method, evaluator, posex):
                   within_2A=int(score.get("geometry", False)), valid_top1=int(score.get("joint", False)),
                   evaluation_error=error)
     result.update({name: int(value) for name, value in score.get("flags", {}).items()})
+    if getattr(args, "audit_aromaticity", False):
+        result.update({name: score.get(name) for name in AUDIT_FIELDS})
     return result
 
 
 def save(records, path):
     path.parent.mkdir(parents=True, exist_ok=True)
     with NamedTemporaryFile(mode="w", dir=path.parent, delete=False, newline="") as stream:
-        writer = csv.DictWriter(stream, FIELDS, lineterminator="\n")
+        fields = FIELDS + AUDIT_FIELDS if records and AUDIT_FIELDS[0] in records[0] else FIELDS
+        writer = csv.DictWriter(stream, fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(sorted(records, key=lambda r: (r["panel"], r["case"], r["engine"])))
     Path(stream.name).replace(path)
@@ -192,6 +201,8 @@ def main(argv=None):
     source.add_argument("--predictions", type=Path, help="Score an independent directory of CASE.sdf files")
     parser.add_argument("--name", help="Method name for --predictions")
     parser.add_argument("--methods", nargs="+", choices=METHODS, help="CPU runs to evaluate, default all five")
+    parser.add_argument("--audit-aromaticity", action="store_true",
+                        help="Also recompute RMSD after aromatic ring perception. The primary result stays unchanged.")
     parser.add_argument("--corrected", action="store_true",
                         help="Apply the documented corrections to the frozen evaluation")
     parser.add_argument("--case", help="Smoke test a single registered case")

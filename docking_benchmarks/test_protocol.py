@@ -21,8 +21,7 @@ from docking_benchmarks.protocol import FLAGS, classify
 from docking_benchmarks.repair import carbonyl_carbon
 from docking_benchmarks.run import digest, schedule, tasks
 from docking_benchmarks.stage import stage
-from docking_benchmarks.sources import ensure, PANELS as SOURCE_PANELS
-from docking_benchmarks.fingerprints import ORIGINAL
+from docking_benchmarks.sources import catalog, ensure, PANELS as SOURCE_PANELS
 
 try:
     from rdkit import Chem
@@ -60,8 +59,7 @@ class Protocol(unittest.TestCase):
                     read_scores(board, "tide", path, ["ensemble"])
 
     def test_provider_pins_and_no_overwrites(self):
-        registration = json.loads((ORIGINAL / "sources.json").read_text())
-        self.assertEqual(set(registration["source_files"]), {f for group in SOURCE_PANELS.values() for f in group})
+        self.assertEqual(set(catalog()), {f for group in SOURCE_PANELS.values() for f in group})
         with TemporaryDirectory() as tmp, patch("docking_benchmarks.sources.subprocess.run") as call:
             path = Path(tmp) / "source.zip"
             spec = {"url": "https://example.org/source.zip", "sha256": "0" * 64}

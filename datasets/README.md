@@ -2,6 +2,8 @@
 
 This repository distributes case identifiers, selection records, file fingerprints and results. Obtain the coordinate archives from their providers under the applicable terms. Checking the result tables needs only the files in this repository.
 
+The [companion panels](companions/README.md) add 488 reverse Astex pairs and 352 redocking cases under separate protocols. Their rosters contain the boxes, input and reference fingerprints, and group assignments.
+
 | Dataset | Original cases | Added cases | Source and selection |
 |---|---:|---:|---|
 | Astex Non-native | 1,112 | 0 | [CCDC Astex Diverse and Non-native downloads](https://www.ccdc.cam.ac.uk/support-and-resources/downloads/) · [pairs](original/astex.csv) |

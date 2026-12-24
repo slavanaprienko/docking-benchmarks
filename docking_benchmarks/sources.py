@@ -12,6 +12,7 @@ from .run import digest
 PANELS = {
     "astex": ("astex_diverse_set.tar.gz", "astex_non_native_set.tar.gz"),
     "posebusters": ("posebusters_paper_data.zip",),
+    "ccd": ("components-20250101.cif.gz",),
     "posex": ("posex_set.zip", "posex_cif.zip"),
     "wierbowski": ("ds_cd_input_pairs.txt", "cd_not_training.txt", "crossdocked_ds_data.tar.gz"),
 }
@@ -41,13 +42,21 @@ def ensure(path, spec, *, fetch=False):
         path.hardlink_to(downloaded)
 
 
+def catalog():
+    specs = json.loads((ORIGINAL / "sources.json").read_text())["source_files"]
+    extra = json.loads((ORIGINAL.parent / "companions/sources.json").read_text())
+    if extra.keys() & specs.keys():
+        raise ValueError("Duplicate source registration")
+    return {**specs, **extra}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("panels", nargs="+", choices=PANELS)
     parser.add_argument("--directory", type=Path, default=Path("sources"))
     parser.add_argument("--fetch", action="store_true", help="Download missing public files via curl")
     args = parser.parse_args()
-    specs = json.loads((ORIGINAL / "sources.json").read_text())["source_files"]
+    specs = catalog()
     errors = []
     for panel in dict.fromkeys(args.panels):
         for name in PANELS[panel]:

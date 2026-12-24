@@ -128,20 +128,22 @@ def worker_roster(worker, manifest, full, supplied):
     return selected, verified
 
 
+def portable_command(command):
+    """Retain the program name, options, argument order and case-relative filenames."""
+    command = list(map(str, command))
+    command[0] = Path(command[0]).name
+    for index in (-1, -3, -5):
+        command[index] = "/".join(Path(command[index]).parts[-2:])
+    return command
+
+
 def check_command(result, engine, source=None):
     args = result.get("command", [])
     if source and (source / "box.json").exists():
         key = result["target"]
         # Check all numeric settings and case-relative inputs regardless of the install path.
-        def relative(command):
-            command = list(map(str, command))
-            command[0] = Path(command[0]).name
-            for index in (-1, -3, -5):
-                command[index] = "/".join(Path(command[index]).parts[-2:])
-            return command
-
         baseline = engine_command(engine, Path("."), Path(key), Path(key), Path(engine), *box(source))
-        require(len(args) == len(baseline) and relative(args) == relative(baseline),
+        require(len(args) == len(baseline) and portable_command(args) == portable_command(baseline),
                 f"Unexpected arguments, input files or box for {key}/{engine}")
     expected = {
         "--seed": "17", "--num_modes": "9", "--cpu": "1", "--exhaustiveness": "8"}

@@ -1,0 +1,1113 @@
+source,target,reason
+1G9V_1A0U,,apo receptor
+1G9V_1A0Z,,apo receptor
+1G9V_1A3N,,apo receptor
+1G9V_1A3O,,apo receptor
+1G9V_1B86,,apo receptor
+1G9V_1BIJ,,apo receptor
+1G9V_1BZ0,,apo receptor
+1G9V_1BZZ,,apo receptor
+1G9V_1CLS,,apo receptor
+1G9V_1DXT,,apo receptor
+1G9V_1DXU,,apo receptor
+1G9V_1DXV,,apo receptor
+1G9V_1FN3,,apo receptor
+1G9V_1GBU,,apo receptor
+1G9V_1GBV,,apo receptor
+1G9V_1GZX,,apo receptor
+1G9V_1HAB,,apo receptor
+1G9V_1HBB,,apo receptor
+1G9V_1HDB,,apo receptor
+1G9V_1J7S,,apo receptor
+1G9V_1J7W,,apo receptor
+1G9V_1J7Y,,apo receptor
+1G9V_1K0Y,rev_1K0Y_1G9V,included
+1G9V_1KD2,,apo receptor
+1G9V_1M9P,,apo receptor
+1G9V_1NEJ,,apo receptor
+1G9V_1O1K,,apo receptor
+1G9V_1QI8,,apo receptor
+1G9V_1QSH,,apo receptor
+1G9V_1QSI,,apo receptor
+1G9V_1RPS,,apo receptor
+1G9V_1RQ3,,apo receptor
+1G9V_1RQ4,,apo receptor
+1G9V_1SDK,,apo receptor
+1G9V_1SDL,,apo receptor
+1G9V_1XXT,,apo receptor
+1G9V_1XY0,,apo receptor
+1G9V_1XYE,,apo receptor
+1G9V_1XZ2,,apo receptor
+1G9V_1XZ4,,apo receptor
+1G9V_1XZ5,,apo receptor
+1G9V_1XZ7,,apo receptor
+1G9V_1Y09,,apo receptor
+1G9V_1Y0T,,apo receptor
+1G9V_1Y0W,,apo receptor
+1G9V_1Y22,,apo receptor
+1G9V_1Y2Z,,apo receptor
+1G9V_1Y45,,apo receptor
+1G9V_1Y4Q,,apo receptor
+1G9V_1Y4R,,apo receptor
+1G9V_1Y4V,,apo receptor
+1G9V_1Y5F,,apo receptor
+1G9V_1Y5J,,apo receptor
+1G9V_1Y5K,,apo receptor
+1G9V_1Y7C,,apo receptor
+1G9V_1Y7D,,apo receptor
+1G9V_1Y7G,,apo receptor
+1G9V_1Y83,,apo receptor
+1G9V_1Y85,,apo receptor
+1G9V_1YE0,,apo receptor
+1G9V_1YH9,,apo receptor
+1G9V_1YHE,,apo receptor
+1G9V_1YIH,,apo receptor
+1G9V_2D5Z,rev_2D5Z_1G9V,included
+1G9V_2D60,,repeated receptor and ligand connectivity
+1G9V_2DN2,,apo receptor
+1G9V_2HHD,,apo receptor
+1G9V_2HHE,,apo receptor
+1G9V_6HBW,,apo receptor
+1GM8_1FXH,rev_1FXH_1GM8,included
+1GM8_1FXV,rev_1FXV_1GM8,included
+1GM8_1GKF,,apo receptor
+1GM8_1GM7,,repeated receptor and ligand connectivity
+1GPK_1DX6,rev_1DX6_1GPK,included
+1GPK_1E66,rev_1E66_1GPK,included
+1GPK_1EA5,,apo receptor
+1GPK_1EVE,rev_1EVE_1GPK,included
+1GPK_1GPN,rev_1GPN_1GPK,included
+1GPK_1H22,,component atom mismatch
+1GPK_1H23,rev_1H23_1GPK,included
+1GPK_1JJB,rev_1JJB_1GPK,included
+1GPK_1ODC,,component atom mismatch
+1GPK_1QID,,apo receptor
+1GPK_1QIE,,apo receptor
+1GPK_1QIF,,apo receptor
+1GPK_1QIG,,apo receptor
+1GPK_1QIH,,apo receptor
+1GPK_1QTI,,repeated receptor and ligand connectivity
+1GPK_1UT6,,unusable component model
+1GPK_1VOT,rev_1VOT_1GPK,included
+1GPK_1VXR,,apo receptor
+1GPK_1W4L,rev_1W4L_1GPK,included
+1GPK_1W6R,,repeated receptor and ligand connectivity
+1GPK_1W75,,apo receptor
+1GPK_1ZGB,rev_1ZGB_1GPK,included
+1GPK_1ZGC,rev_1ZGC_1GPK,included
+1GPK_2ACK,rev_2ACK_1GPK,included
+1GPK_2C5G,rev_2C5G_1GPK,included
+1GPK_2CEK,,component atom mismatch
+1GPK_2CKM,rev_2CKM_1GPK,included
+1GPK_2CMF,rev_2CMF_1GPK,included
+1HNN_1YZ3,,apo receptor
+1HNN_2AN3,rev_2AN3_1HNN,included
+1HNN_2AN4,rev_2AN4_1HNN,included
+1HNN_2AN5,rev_2AN5_1HNN,included
+1HNN_2G71,,component atom mismatch
+1HNN_2G8N,rev_2G8N_1HNN,included
+1HP0_2FF1,,component atom mismatch
+1HQ2_1Q0N,,same ligand connectivity
+1HWW_1HTY,rev_1HTY_1HWW,included
+1HWW_1HXK,rev_1HXK_1HWW,included
+1HWW_1PS3,rev_1PS3_1HWW,included
+1HWW_1R33,,component atom mismatch
+1HWW_1R34,,component atom mismatch
+1HWW_1TQS,,component stereochemistry mismatch
+1HWW_1TQT,,component stereochemistry mismatch
+1HWW_1TQU,,component stereochemistry mismatch
+1HWW_1TQV,,unusable component model
+1HWW_1TQW,,unusable component model
+1HWW_2ALW,rev_2ALW_1HWW,included
+1HWW_2F18,rev_2F18_1HWW,included
+1HWW_2F1A,rev_2F1A_1HWW,included
+1HWW_2F1B,rev_2F1B_1HWW,included
+1HWW_2F7O,rev_2F7O_1HWW,included
+1HWW_2F7P,rev_2F7P_1HWW,included
+1HWW_2F7Q,rev_2F7Q_1HWW,included
+1HWW_2F7R,rev_2F7R_1HWW,included
+1HWW_2FYV,,component stereochemistry mismatch
+1IA1_1AI9,,apo receptor
+1IA1_1AOE,rev_1AOE_1IA1,included
+1IA1_1IA2,rev_1IA2_1IA1,included
+1IA1_1M78,rev_1M78_1IA1,included
+1IA1_1M7A,rev_1M7A_1IA1,included
+1IG3_2F17,,unusable component model
+1JD0_1JCZ,,apo receptor
+1JJE_1DD6,,unusable component model
+1JJE_1JJT,rev_1JJT_1JJE,included
+1JLA_1JKH,rev_1JKH_1JLA,included
+1K3U_1A50,rev_1A50_1K3U,included
+1K3U_1C29,rev_1C29_1K3U,included
+1K3U_1C8V,,repeated receptor and ligand connectivity
+1K3U_1C9D,rev_1C9D_1K3U,included
+1K3U_1CW2,,independent embedding or graph check failed
+1K3U_1CX9,rev_1CX9_1K3U,included
+1K3U_1FUY,,repeated receptor and ligand connectivity
+1K3U_1QOP,,apo receptor
+1K3U_1TJP,rev_1TJP_1K3U,included
+1K3U_1WBJ,,component stereochemistry mismatch
+1K3U_2TRS,rev_2TRS_1K3U,included
+1K3U_2TSY,,component stereochemistry mismatch
+1KE5_1AQ1,,component atom mismatch
+1KE5_1B38,,component stereochemistry mismatch
+1KE5_1B39,,component stereochemistry mismatch
+1KE5_1CKP,,component atom mismatch
+1KE5_1DI8,rev_1DI8_1KE5,included
+1KE5_1E1V,rev_1E1V_1KE5,included
+1KE5_1E1X,rev_1E1X_1KE5,included
+1KE5_1E9H,,unusable component model
+1KE5_1FIN,,component stereochemistry mismatch
+1KE5_1FVT,rev_1FVT_1KE5,included
+1KE5_1GZ8,rev_1GZ8_1KE5,included
+1KE5_1H00,,multiple ligand residues
+1KE5_1H08,,multiple ligand residues
+1KE5_1H0V,rev_1H0V_1KE5,included
+1KE5_1H0W,rev_1H0W_1KE5,included
+1KE5_1H1P,,repeated receptor and ligand connectivity
+1KE5_1H1Q,rev_1H1Q_1KE5,included
+1KE5_1H1R,rev_1H1R_1KE5,included
+1KE5_1H1S,rev_1H1S_1KE5,included
+1KE5_1H24,,apo receptor
+1KE5_1H25,,apo receptor
+1KE5_1H26,,apo receptor
+1KE5_1H27,,apo receptor
+1KE5_1HCK,,component stereochemistry mismatch
+1KE5_1HCL,,apo receptor
+1KE5_1JSV,rev_1JSV_1KE5,included
+1KE5_1KE6,rev_1KE6_1KE5,included
+1KE5_1KE7,rev_1KE7_1KE5,included
+1KE5_1KE8,rev_1KE8_1KE5,included
+1KE5_1KE9,,component atom mismatch
+1KE5_1OI9,,apo receptor
+1KE5_1OIQ,rev_1OIQ_1KE5,included
+1KE5_1OIT,rev_1OIT_1KE5,included
+1KE5_1OIU,,apo receptor
+1KE5_1OIY,,component atom mismatch
+1KE5_1OKV,,apo receptor
+1KE5_1OKW,,apo receptor
+1KE5_1P2A,rev_1P2A_1KE5,included
+1KE5_1P5E,rev_1P5E_1KE5,included
+1KE5_1PKD,rev_1PKD_1KE5,included
+1KE5_1PW2,,apo receptor
+1KE5_1PXI,,component connectivity mismatch
+1KE5_1PXJ,rev_1PXJ_1KE5,included
+1KE5_1PXL,rev_1PXL_1KE5,included
+1KE5_1QMZ,,component stereochemistry mismatch
+1KE5_1URW,rev_1URW_1KE5,included
+1KE5_1V1K,rev_1V1K_1KE5,included
+1KE5_1VYZ,rev_1VYZ_1KE5,included
+1KE5_1W0X,rev_1W0X_1KE5,included
+1KE5_1W8C,rev_1W8C_1KE5,included
+1KE5_1W98,,apo receptor
+1KE5_1WCC,,component atom mismatch
+1KE5_1Y8Y,rev_1Y8Y_1KE5,included
+1KE5_1Y91,,component stereochemistry mismatch
+1KE5_1YKR,rev_1YKR_1KE5,included
+1KE5_2A0C,rev_2A0C_1KE5,included
+1KE5_2A4L,rev_2A4L_1KE5,included
+1KE5_2B52,rev_2B52_1KE5,included
+1KE5_2B53,rev_2B53_1KE5,included
+1KE5_2B54,rev_2B54_1KE5,included
+1KE5_2BTR,rev_2BTR_1KE5,included
+1KE5_2C5N,rev_2C5N_1KE5,included
+1KE5_2C5O,,repeated receptor and ligand connectivity
+1KE5_2C5P,,component atom mismatch
+1KE5_2C5Y,rev_2C5Y_1KE5,included
+1KE5_2C68,rev_2C68_1KE5,included
+1KE5_2C69,rev_2C69_1KE5,included
+1KE5_2C6I,rev_2C6I_1KE5,included
+1KE5_2C6K,rev_2C6K_1KE5,included
+1KE5_2C6L,rev_2C6L_1KE5,included
+1KE5_2C6M,rev_2C6M_1KE5,included
+1KE5_2C6O,,repeated receptor and ligand connectivity
+1KE5_2CCH,,component stereochemistry mismatch
+1KE5_2CJM,,component stereochemistry mismatch
+1KE5_2CLX,rev_2CLX_1KE5,included
+1KE5_2DUV,rev_2DUV_1KE5,included
+1KE5_2EXM,rev_2EXM_1KE5,included
+1KE5_2FVD,rev_2FVD_1KE5,included
+1KE5_2G9X,rev_2G9X_1KE5,included
+1KE5_2UUE,,component stereochemistry mismatch
+1KZK_1A8G,,multiple ligand residues
+1KZK_1A8K,,multiple ligand residues
+1KZK_1A94,,multiple ligand residues
+1KZK_1AAQ,,component atom mismatch
+1KZK_1AID,,multiple ligand residues
+1KZK_1AJV,rev_1AJV_1KZK,included
+1KZK_1AJX,rev_1AJX_1KZK,included
+1KZK_1B6J,rev_1B6J_1KZK,included
+1KZK_1B6K,rev_1B6K_1KZK,included
+1KZK_1B6L,rev_1B6L_1KZK,included
+1KZK_1B6M,,component atom mismatch
+1KZK_1B6P,rev_1B6P_1KZK,included
+1KZK_1C70,rev_1C70_1KZK,included
+1KZK_1CPI,,multiple ligand residues
+1KZK_1D4H,rev_1D4H_1KZK,included
+1KZK_1D4I,rev_1D4I_1KZK,included
+1KZK_1D4J,rev_1D4J_1KZK,included
+1KZK_1D4K,rev_1D4K_1KZK,included
+1KZK_1D4L,rev_1D4L_1KZK,included
+1KZK_1D4Y,rev_1D4Y_1KZK,included
+1KZK_1DMP,rev_1DMP_1KZK,included
+1KZK_1DW6,,multiple ligand residues
+1KZK_1EBW,rev_1EBW_1KZK,included
+1KZK_1EBY,rev_1EBY_1KZK,included
+1KZK_1EBZ,rev_1EBZ_1KZK,included
+1KZK_1EC0,rev_1EC0_1KZK,included
+1KZK_1EC1,rev_1EC1_1KZK,included
+1KZK_1EC2,rev_1EC2_1KZK,included
+1KZK_1EC3,rev_1EC3_1KZK,included
+1KZK_1FEJ,,multiple ligand residues
+1KZK_1FG6,,multiple ligand residues
+1KZK_1FG8,,multiple ligand residues
+1KZK_1FGC,,multiple ligand residues
+1KZK_1G2K,rev_1G2K_1KZK,included
+1KZK_1G35,,component stereochemistry mismatch
+1KZK_1GNO,,multiple ligand residues
+1KZK_1HBV,rev_1HBV_1KZK,included
+1KZK_1HOS,rev_1HOS_1KZK,included
+1KZK_1HPO,rev_1HPO_1KZK,included
+1KZK_1HPS,,multiple ligand residues
+1KZK_1HPV,rev_1HPV_1KZK,included
+1KZK_1HPX,rev_1HPX_1KZK,included
+1KZK_1HSG,rev_1HSG_1KZK,included
+1KZK_1HTF,,multiple ligand residues
+1KZK_1HVH,rev_1HVH_1KZK,included
+1KZK_1HVI,rev_1HVI_1KZK,included
+1KZK_1HVJ,rev_1HVJ_1KZK,included
+1KZK_1HVK,rev_1HVK_1KZK,included
+1KZK_1HVL,rev_1HVL_1KZK,included
+1KZK_1HWR,rev_1HWR_1KZK,included
+1KZK_1HXB,,multiple ligand residues
+1KZK_1HXW,rev_1HXW_1KZK,included
+1KZK_1IIQ,,multiple ligand residues
+1KZK_1IZH,rev_1IZH_1KZK,included
+1KZK_1K2B,,multiple ligand residues
+1KZK_1M0B,,multiple ligand residues
+1KZK_1MRW,rev_1MRW_1KZK,included
+1KZK_1MSM,,component stereochemistry mismatch
+1KZK_1NH0,,apo receptor
+1KZK_1NPA,,component stereochemistry mismatch
+1KZK_1NPV,rev_1NPV_1KZK,included
+1KZK_1NPW,rev_1NPW_1KZK,included
+1KZK_1ODW,,multiple ligand residues
+1KZK_1ODY,rev_1ODY_1KZK,included
+1KZK_1OHR,rev_1OHR_1KZK,included
+1KZK_1PRO,rev_1PRO_1KZK,included
+1KZK_1QBR,rev_1QBR_1KZK,included
+1KZK_1QBS,rev_1QBS_1KZK,included
+1KZK_1QBT,rev_1QBT_1KZK,included
+1KZK_1QBU,rev_1QBU_1KZK,included
+1KZK_1SBG,rev_1SBG_1KZK,included
+1KZK_1SDT,,repeated receptor and ligand connectivity
+1KZK_1SDU,,repeated receptor and ligand connectivity
+1KZK_1T3R,rev_1T3R_1KZK,included
+1KZK_1T7K,rev_1T7K_1KZK,included
+1KZK_1U8G,,multiple ligand residues
+1KZK_1VIJ,,component stereochemistry mismatch
+1KZK_1VIK,rev_1VIK_1KZK,included
+1KZK_1W5V,rev_1W5V_1KZK,included
+1KZK_1W5W,rev_1W5W_1KZK,included
+1KZK_1W5X,rev_1W5X_1KZK,included
+1KZK_1W5Y,rev_1W5Y_1KZK,included
+1KZK_1WBK,rev_1WBK_1KZK,included
+1KZK_1WBM,rev_1WBM_1KZK,included
+1KZK_1XL2,,component atom mismatch
+1KZK_1XL5,rev_1XL5_1KZK,included
+1KZK_1YTH,,multiple ligand residues
+1KZK_1Z1H,rev_1Z1H_1KZK,included
+1KZK_1Z1R,rev_1Z1R_1KZK,included
+1KZK_1ZSF,,multiple ligand residues
+1KZK_1ZSR,,multiple ligand residues
+1KZK_2A1E,,component atom mismatch
+1KZK_2A4F,rev_2A4F_1KZK,included
+1KZK_2AID,rev_2AID_1KZK,included
+1KZK_2AOD,,multiple ligand residues
+1KZK_2AOI,,multiple ligand residues
+1KZK_2AOJ,,multiple ligand residues
+1KZK_2AQU,rev_2AQU_1KZK,included
+1KZK_2AVM,,multiple ligand residues
+1KZK_2AVO,,repeated receptor and ligand connectivity
+1KZK_2AVV,,repeated receptor and ligand connectivity
+1KZK_2BB9,rev_2BB9_1KZK,included
+1KZK_2BBB,rev_2BBB_1KZK,included
+1KZK_2BPV,rev_2BPV_1KZK,included
+1KZK_2BPY,rev_2BPY_1KZK,included
+1KZK_2BPZ,,repeated receptor and ligand connectivity
+1KZK_2BQV,rev_2BQV_1KZK,included
+1KZK_2CEJ,rev_2CEJ_1KZK,included
+1KZK_2CEM,rev_2CEM_1KZK,included
+1KZK_2CEN,rev_2CEN_1KZK,included
+1KZK_2F3K,rev_2F3K_1KZK,included
+1KZK_2F81,,repeated receptor and ligand connectivity
+1KZK_2FXE,,component atom mismatch
+1KZK_2HB3,rev_2HB3_1KZK,included
+1KZK_2HS2,,component atom mismatch
+1KZK_2I0A,rev_2I0A_1KZK,included
+1KZK_2I0D,rev_2I0D_1KZK,included
+1KZK_2IEN,,repeated receptor and ligand connectivity
+1KZK_2NMW,,component atom mismatch
+1KZK_2O4K,,repeated receptor and ligand connectivity
+1KZK_2O4P,,repeated receptor and ligand connectivity
+1KZK_2O4S,rev_2O4S_1KZK,included
+1KZK_2P3B,rev_2P3B_1KZK,included
+1KZK_2P3C,,component atom mismatch
+1KZK_2PK5,,component atom mismatch
+1KZK_2PK6,,component atom mismatch
+1KZK_2PSU,rev_2PSU_1KZK,included
+1KZK_2PSV,rev_2PSV_1KZK,included
+1KZK_3AID,rev_3AID_1KZK,included
+1KZK_4HVP,,multiple ligand residues
+1KZK_4PHV,,multiple ligand residues
+1KZK_7HVP,,multiple ligand residues
+1KZK_7UPJ,rev_7UPJ_1KZK,included
+1KZK_8HVP,,multiple ligand residues
+1L2S_1C3B,,possible covalent contact or overlap in source
+1L2S_1FCO,,possible covalent contact or overlap in source
+1L2S_1FSW,,possible covalent contact or overlap in source
+1L2S_1FSY,,possible covalent contact or overlap in source
+1L2S_1GA9,,component atom mismatch
+1L2S_1IEL,,possible covalent contact or overlap in source
+1L2S_1IEM,,possible covalent contact or overlap in source
+1L2S_1KDS,,possible covalent contact or overlap in source
+1L2S_1KDW,,possible covalent contact or overlap in source
+1L2S_1KE0,,possible covalent contact or overlap in source
+1L2S_1KE3,,possible covalent contact or overlap in source
+1L2S_1KE4,,apo receptor
+1L2S_1KVM,,possible covalent contact or overlap in source
+1L2S_1LL5,,component atom mismatch
+1L2S_1LL9,,possible covalent contact or overlap in source
+1L2S_1LLB,,possible covalent contact or overlap in source
+1L2S_1MXO,,possible covalent contact or overlap in source
+1L2S_1MY8,,possible covalent contact or overlap in source
+1L2S_1XGI,rev_1XGI_1L2S,included
+1L2S_1XGJ,,unusable component model
+1L2S_2BLS,,apo receptor
+1L2S_2HDQ,rev_2HDQ_1L2S,included
+1L2S_2HDR,rev_2HDR_1L2S,included
+1L2S_2HDU,rev_2HDU_1L2S,included
+1L2S_3BLS,,possible covalent contact or overlap in source
+1L7F_1A14,,apo receptor
+1L7F_1F8B,rev_1F8B_1L7F,included
+1L7F_1F8C,,component atom mismatch
+1L7F_1F8D,rev_1F8D_1L7F,included
+1L7F_1F8E,rev_1F8E_1L7F,included
+1L7F_1INY,rev_1INY_1L7F,included
+1L7F_1MWE,rev_1MWE_1L7F,included
+1L7F_1NCA,,apo receptor
+1L7F_1NCB,,apo receptor
+1L7F_1NCC,,apo receptor
+1L7F_1NMB,,apo receptor
+1L7F_1NMC,,apo receptor
+1L7F_1NNA,,apo receptor
+1L7F_1XOE,rev_1XOE_1L7F,included
+1L7F_2B8H,,apo receptor
+1L7F_2C4A,,repeated receptor and ligand connectivity
+1L7F_2C4L,,repeated receptor and ligand connectivity
+1L7F_2QWI,,component atom mismatch
+1L7F_2QWJ,rev_2QWJ_1L7F,included
+1L7F_2QWK,rev_2QWK_1L7F,included
+1L7F_3NN9,,apo receptor
+1L7F_4NN9,,apo receptor
+1L7F_5NN9,,apo receptor
+1L7F_6NN9,,apo receptor
+1L7F_7NN9,,apo receptor
+1LPZ_1EZQ,,component atom mismatch
+1LPZ_1F0R,rev_1F0R_1LPZ,included
+1LPZ_1F0S,rev_1F0S_1LPZ,included
+1LPZ_1FJS,,component atom mismatch
+1LPZ_1G2L,,unusable component model
+1LPZ_1KSN,rev_1KSN_1LPZ,included
+1LPZ_1KYE,,component atom mismatch
+1LPZ_1LPG,,component atom mismatch
+1LPZ_1LPK,,component atom mismatch
+1LPZ_1MQ5,rev_1MQ5_1LPZ,included
+1LPZ_1MQ6,rev_1MQ6_1LPZ,included
+1LPZ_1NFU,,component atom mismatch
+1LPZ_1NFW,rev_1NFW_1LPZ,included
+1LPZ_1NFX,rev_1NFX_1LPZ,included
+1LPZ_1NFY,,component atom mismatch
+1LPZ_1XKA,,component atom mismatch
+1LPZ_1XKB,,component atom mismatch
+1LPZ_1Z6E,rev_1Z6E_1LPZ,included
+1LPZ_2BOH,rev_2BOH_1LPZ,included
+1LPZ_2BOK,,component atom mismatch
+1LPZ_2BQ7,rev_2BQ7_1LPZ,included
+1LPZ_2FZZ,rev_2FZZ_1LPZ,included
+1LPZ_2G00,rev_2G00_1LPZ,included
+1LPZ_2H9E,,multiple ligand residues
+1LPZ_2J2U,rev_2J2U_1LPZ,included
+1LPZ_2J34,rev_2J34_1LPZ,included
+1LPZ_2J38,rev_2J38_1LPZ,included
+1LPZ_2J4I,rev_2J4I_1LPZ,included
+1LPZ_2J94,rev_2J94_1LPZ,included
+1LPZ_2J95,rev_2J95_1LPZ,included
+1LPZ_2UWL,rev_2UWL_1LPZ,included
+1LPZ_2UWO,rev_2UWO_1LPZ,included
+1LPZ_2UWP,,repeated receptor and ligand connectivity
+1LRH_1LR5,,apo receptor
+1MEH_1ME9,,apo receptor
+1MMV_1K2R,,unusable component model
+1MMV_1K2T,,component stereochemistry mismatch
+1MMV_1K2U,,component stereochemistry mismatch
+1MMV_1LZX,,component atom mismatch
+1MMV_1LZZ,,component atom mismatch
+1MMV_1M00,,component atom mismatch
+1MMV_1MMW,rev_1MMW_1MMV,included
+1MMV_1OM5,rev_1OM5_1MMV,included
+1MMV_1P6H,,component atom mismatch
+1MMV_1P6I,,component atom mismatch
+1MMV_1P6J,,component atom mismatch
+1MMV_1QW6,,same ligand connectivity
+1MMV_1QWC,,component atom mismatch
+1MMV_1RS6,,component atom mismatch
+1MMV_1RS7,,component atom mismatch
+1MMV_1VAG,,component atom mismatch
+1MMV_1ZVI,,apo receptor
+1MMV_2HX3,,component atom mismatch
+1MMV_2HX4,,component atom mismatch
+1MZC_1JCQ,,component atom mismatch
+1MZC_1KZO,,multiple ligand residues
+1MZC_1LD7,,component stereochemistry mismatch
+1MZC_1LD8,rev_1LD8_1MZC,included
+1MZC_1O5M,rev_1O5M_1MZC,included
+1MZC_1S63,rev_1S63_1MZC,included
+1MZC_1SA4,rev_1SA4_1MZC,included
+1N1M_1NU6,,apo receptor
+1N1M_1NU8,,apo receptor
+1N1M_1PFQ,,apo receptor
+1N1M_1R9M,,apo receptor
+1N1M_1RWQ,rev_1RWQ_1N1M,included
+1N1M_1TK3,,apo receptor
+1N1M_1X70,rev_1X70_1N1M,included
+1N1M_2AJL,,component stereochemistry mismatch
+1N1M_2FJP,,component atom mismatch
+1N1M_2G5P,,possible covalent contact or overlap in source
+1N1M_2G5T,,unusable component model
+1N1M_2G63,,possible covalent contact or overlap in source
+1N1M_2HHA,rev_2HHA_1N1M,included
+1N1M_2I03,,possible covalent contact or overlap in source
+1N1M_2IIT,,component stereochemistry mismatch
+1N1M_2IIV,rev_2IIV_1N1M,included
+1N1M_2OGZ,rev_2OGZ_1N1M,included
+1N1M_2OPH,rev_2OPH_1N1M,included
+1N1M_2P8S,,component atom mismatch
+1N2J_1MOP,,apo receptor
+1N2J_1N2B,,apo receptor
+1N2J_1N2E,,component atom mismatch
+1N2J_1N2G,,component atom mismatch
+1N2J_1N2H,rev_1N2H_1N2J,included
+1N2J_1N2I,,apo receptor
+1N2J_2A86,,apo receptor
+1N2V_1ENU,rev_1ENU_1N2V,included
+1N2V_1F3E,rev_1F3E_1N2V,included
+1N2V_1K4G,rev_1K4G_1N2V,included
+1N2V_1K4H,rev_1K4H_1N2V,included
+1N2V_1P0B,rev_1P0B_1N2V,included
+1N2V_1P0D,,apo receptor
+1N2V_1P0E,,repeated receptor and ligand connectivity
+1N2V_1PUD,,apo receptor
+1N2V_1Q4W,rev_1Q4W_1N2V,included
+1N2V_1Q63,,repeated receptor and ligand connectivity
+1N2V_1Q65,rev_1Q65_1N2V,included
+1N2V_1R5Y,,repeated receptor and ligand connectivity
+1N2V_1S38,rev_1S38_1N2V,included
+1N2V_1S39,rev_1S39_1N2V,included
+1N2V_1Y5X,rev_1Y5X_1N2V,included
+1N2V_2BBF,rev_2BBF_1N2V,included
+1N46_1XZX,rev_1XZX_1N46,included
+1N46_2H6W,,repeated receptor and ligand connectivity
+1OF1_1E2I,,multiple ligand residues
+1OF1_1E2K,rev_1E2K_1OF1,included
+1OF1_1P7C,rev_1P7C_1OF1,included
+1OPK_2F4J,rev_2F4J_1OPK,included
+1OPK_2FO0,,same ligand connectivity
+1OPK_2G2H,,same ligand connectivity
+1OPK_2HIW,rev_2HIW_1OPK,included
+1OPK_2HYY,rev_2HYY_1OPK,included
+1OPK_2HZI,,component atom mismatch
+1OQ5_1A42,,component atom mismatch
+1OQ5_1AM6,,apo receptor
+1OQ5_1AVN,rev_1AVN_1OQ5,included
+1OQ5_1BCD,,apo receptor
+1OQ5_1BN1,rev_1BN1_1OQ5,included
+1OQ5_1BN3,rev_1BN3_1OQ5,included
+1OQ5_1BN4,rev_1BN4_1OQ5,included
+1OQ5_1BNN,,repeated receptor and ligand connectivity
+1OQ5_1BNQ,rev_1BNQ_1OQ5,included
+1OQ5_1BNT,rev_1BNT_1OQ5,included
+1OQ5_1BNU,rev_1BNU_1OQ5,included
+1OQ5_1BNV,rev_1BNV_1OQ5,included
+1OQ5_1BNW,,component atom mismatch
+1OQ5_1BV3,,apo receptor
+1OQ5_1CA2,,apo receptor
+1OQ5_1CA3,,apo receptor
+1OQ5_1CAO,,apo receptor
+1OQ5_1CAY,,apo receptor
+1OQ5_1CIL,rev_1CIL_1OQ5,included
+1OQ5_1CIM,rev_1CIM_1OQ5,included
+1OQ5_1CIN,rev_1CIN_1OQ5,included
+1OQ5_1CNG,,apo receptor
+1OQ5_1CNW,rev_1CNW_1OQ5,included
+1OQ5_1CNX,rev_1CNX_1OQ5,included
+1OQ5_1CNY,rev_1CNY_1OQ5,included
+1OQ5_1CRA,,apo receptor
+1OQ5_1EOU,rev_1EOU_1OQ5,included
+1OQ5_1F2W,,apo receptor
+1OQ5_1FQL,,apo receptor
+1OQ5_1FQM,,apo receptor
+1OQ5_1G0E,,apo receptor
+1OQ5_1G0F,,apo receptor
+1OQ5_1G1D,rev_1G1D_1OQ5,included
+1OQ5_1G52,rev_1G52_1OQ5,included
+1OQ5_1G53,rev_1G53_1OQ5,included
+1OQ5_1G54,rev_1G54_1OQ5,included
+1OQ5_1HCA,,apo receptor
+1OQ5_1I8Z,rev_1I8Z_1OQ5,included
+1OQ5_1I90,rev_1I90_1OQ5,included
+1OQ5_1I91,rev_1I91_1OQ5,included
+1OQ5_1IF4,rev_1IF4_1OQ5,included
+1OQ5_1IF5,rev_1IF5_1OQ5,included
+1OQ5_1IF6,rev_1IF6_1OQ5,included
+1OQ5_1IF7,rev_1IF7_1OQ5,included
+1OQ5_1IF8,rev_1IF8_1OQ5,included
+1OQ5_1IF9,rev_1IF9_1OQ5,included
+1OQ5_1KWR,rev_1KWR_1OQ5,included
+1OQ5_1LUG,,component atom mismatch
+1OQ5_1LZV,,apo receptor
+1OQ5_1MOO,rev_1MOO_1OQ5,included
+1OQ5_1OKL,rev_1OKL_1OQ5,included
+1OQ5_1OKM,rev_1OKM_1OQ5,included
+1OQ5_1OKN,rev_1OKN_1OQ5,included
+1OQ5_1RAY,,apo receptor
+1OQ5_1RAZ,,apo receptor
+1OQ5_1T9N,,apo receptor
+1OQ5_1TB0,,apo receptor
+1OQ5_1TBT,,apo receptor
+1OQ5_1TE3,,apo receptor
+1OQ5_1TEQ,,apo receptor
+1OQ5_1TEU,,apo receptor
+1OQ5_1TTM,rev_1TTM_1OQ5,included
+1OQ5_1UGB,,apo receptor
+1OQ5_1UGD,,apo receptor
+1OQ5_1UGG,,apo receptor
+1OQ5_1XEG,,apo receptor
+1OQ5_1XEV,,apo receptor
+1OQ5_1XPZ,rev_1XPZ_1OQ5,included
+1OQ5_1XQ0,rev_1XQ0_1OQ5,included
+1OQ5_1Z9Y,rev_1Z9Y_1OQ5,included
+1OQ5_1ZE8,rev_1ZE8_1OQ5,included
+1OQ5_1ZFK,rev_1ZFK_1OQ5,included
+1OQ5_1ZFQ,,apo receptor
+1OQ5_1ZGE,,apo receptor
+1OQ5_1ZGF,,component atom mismatch
+1OQ5_1ZH9,,component atom mismatch
+1OQ5_1ZSB,rev_1ZSB_1OQ5,included
+1OQ5_1ZSC,,apo receptor
+1OQ5_2AW1,rev_2AW1_1OQ5,included
+1OQ5_2AX2,,apo receptor
+1OQ5_2CA2,,apo receptor
+1OQ5_2CBA,,apo receptor
+1OQ5_2CBB,,apo receptor
+1OQ5_2CBC,,apo receptor
+1OQ5_2CBD,,apo receptor
+1OQ5_2EU2,rev_2EU2_1OQ5,included
+1OQ5_2EU3,rev_2EU3_1OQ5,included
+1OQ5_2EZ7,,unusable component model
+1OQ5_2F14,,unusable component model
+1OQ5_2FMZ,rev_2FMZ_1OQ5,included
+1OQ5_2FNK,,apo receptor
+1OQ5_2FNM,,apo receptor
+1OQ5_2FNN,,repeated receptor and ligand connectivity
+1OQ5_2FOQ,,component atom mismatch
+1OQ5_2FOS,,component atom mismatch
+1OQ5_2FOV,,component atom mismatch
+1OQ5_2GD8,,component atom mismatch
+1OQ5_2GEH,,apo receptor
+1OQ5_2H15,rev_2H15_1OQ5,included
+1OQ5_2HD6,rev_2HD6_1OQ5,included
+1OQ5_2HKK,,component stereochemistry mismatch
+1OQ5_2HL4,rev_2HL4_1OQ5,included
+1OQ5_2HNC,rev_2HNC_1OQ5,included
+1OQ5_2HOC,rev_2HOC_1OQ5,included
+1OQ5_2ILI,,apo receptor
+1OQ5_2NNG,rev_2NNG_1OQ5,included
+1OQ5_2NNO,rev_2NNO_1OQ5,included
+1OQ5_2NNS,rev_2NNS_1OQ5,included
+1OQ5_2NNV,rev_2NNV_1OQ5,included
+1OQ5_2NXR,,apo receptor
+1OQ5_2NXS,,apo receptor
+1OQ5_2NXT,,apo receptor
+1OQ5_2O4Z,,apo receptor
+1OQ5_4CA2,,apo receptor
+1OQ5_4CAC,,apo receptor
+1OQ5_5CAC,,apo receptor
+1OWE_1C5X,rev_1C5X_1OWE,included
+1OWE_1C5Y,,ligand outside source pocket
+1OWE_1C5Z,,possible covalent contact or overlap in source
+1OWE_1EJN,,component atom mismatch
+1OWE_1F5K,rev_1F5K_1OWE,included
+1OWE_1F5L,,component atom mismatch
+1OWE_1GI7,,component atom mismatch
+1OWE_1GI8,rev_1GI8_1OWE,included
+1OWE_1GI9,,component atom mismatch
+1OWE_1GJ7,,ligand outside source pocket
+1OWE_1GJ8,,component atom mismatch
+1OWE_1GJ9,,component atom mismatch
+1OWE_1GJA,,component atom mismatch
+1OWE_1GJB,,component atom mismatch
+1OWE_1GJC,,component atom mismatch
+1OWE_1GJD,,component atom mismatch
+1OWE_1O3P,rev_1O3P_1OWE,included
+1OWE_1OWD,,component atom mismatch
+1OWE_1OWH,,component atom mismatch
+1OWE_1SC8,,component atom mismatch
+1OWE_1SQA,,component atom mismatch
+1OWE_1SQO,,component atom mismatch
+1OWE_1SQT,,component atom mismatch
+1OWE_1U6Q,,component atom mismatch
+1OWE_1VJ9,,component atom mismatch
+1OWE_1VJA,,component atom mismatch
+1OYT_1A2C,,multiple ligand residues
+1OYT_1A46,,multiple ligand residues
+1OYT_1A4W,,multiple ligand residues
+1OYT_1A5G,,multiple ligand residues
+1OYT_1A61,,multiple ligand residues
+1OYT_1ABJ,,multiple ligand residues
+1OYT_1AD8,,component atom mismatch
+1OYT_1AE8,rev_1AE8_1OYT,included
+1OYT_1AFE,rev_1AFE_1OYT,included
+1OYT_1AHT,,component atom mismatch
+1OYT_1AY6,,multiple ligand residues
+1OYT_1B5G,,multiple ligand residues
+1OYT_1BA8,,multiple ligand residues
+1OYT_1BCU,rev_1BCU_1OYT,included
+1OYT_1C1U,,component atom mismatch
+1OYT_1C1V,rev_1C1V_1OYT,included
+1OYT_1C1W,rev_1C1W_1OYT,included
+1OYT_1C4U,,component atom mismatch
+1OYT_1C5L,,apo receptor
+1OYT_1C5N,rev_1C5N_1OYT,included
+1OYT_1C5O,rev_1C5O_1OYT,included
+1OYT_1D3D,rev_1D3D_1OYT,included
+1OYT_1D3P,rev_1D3P_1OYT,included
+1OYT_1D4P,,component atom mismatch
+1OYT_1D6W,,multiple ligand residues
+1OYT_1D9I,,multiple ligand residues
+1OYT_1DE7,,multiple ligand residues
+1OYT_1DOJ,,multiple ligand residues
+1OYT_1DX5,,multiple ligand residues
+1OYT_1EB1,,multiple ligand residues
+1OYT_1FPC,,multiple ligand residues
+1OYT_1G30,,unusable component model
+1OYT_1G32,,component atom mismatch
+1OYT_1G37,,component stereochemistry mismatch
+1OYT_1GHV,rev_1GHV_1OYT,included
+1OYT_1GHW,rev_1GHW_1OYT,included
+1OYT_1GHX,,component atom mismatch
+1OYT_1GHY,,component atom mismatch
+1OYT_1GJ4,rev_1GJ4_1OYT,included
+1OYT_1GJ5,,component atom mismatch
+1OYT_1H8I,,component atom mismatch
+1OYT_1HAG,,apo receptor
+1OYT_1HAH,,apo receptor
+1OYT_1HAI,,multiple ligand residues
+1OYT_1HGT,,apo receptor
+1OYT_1HXE,,apo receptor
+1OYT_1HXF,,apo receptor
+1OYT_1K21,,component atom mismatch
+1OYT_1K22,,component atom mismatch
+1OYT_1KTS,,component atom mismatch
+1OYT_1KTT,,component atom mismatch
+1OYT_1LHC,,component atom mismatch
+1OYT_1LHD,,possible covalent contact or overlap in source
+1OYT_1LHE,,component atom mismatch
+1OYT_1LHF,,possible covalent contact or overlap in source
+1OYT_1LHG,,possible covalent contact or overlap in source
+1OYT_1MU6,rev_1MU6_1OYT,included
+1OYT_1MU8,rev_1MU8_1OYT,included
+1OYT_1MUE,rev_1MUE_1OYT,included
+1OYT_1NM6,rev_1NM6_1OYT,included
+1OYT_1NO9,,component atom mismatch
+1OYT_1NRR,,multiple ligand residues
+1OYT_1NT1,rev_1NT1_1OYT,included
+1OYT_1NZQ,,component atom mismatch
+1OYT_1O0D,,component atom mismatch
+1OYT_1O2G,rev_1O2G_1OYT,included
+1OYT_1O5G,,component atom mismatch
+1OYT_1QBV,,component atom mismatch
+1OYT_1SB1,rev_1SB1_1OYT,included
+1OYT_1SFQ,,multiple ligand residues
+1OYT_1SG8,,apo receptor
+1OYT_1SGI,,apo receptor
+1OYT_1SHH,,multiple ligand residues
+1OYT_1SL3,rev_1SL3_1OYT,included
+1OYT_1T4U,,component atom mismatch
+1OYT_1T4V,,component atom mismatch
+1OYT_1TA6,,component atom mismatch
+1OYT_1THR,,apo receptor
+1OYT_1THS,,apo receptor
+1OYT_1TMB,,multiple ligand residues
+1OYT_1TMU,,multiple ligand residues
+1OYT_1TOM,rev_1TOM_1OYT,included
+1OYT_1UMA,rev_1UMA_1OYT,included
+1OYT_1VR1,,apo receptor
+1OYT_1VZQ,,component atom mismatch
+1OYT_1W7G,rev_1W7G_1OYT,included
+1OYT_1WAY,rev_1WAY_1OYT,included
+1OYT_1XM1,,component atom mismatch
+1OYT_1XMN,,multiple ligand residues
+1OYT_1YPE,,component atom mismatch
+1OYT_1YPG,,unusable component model
+1OYT_1YPJ,,component atom mismatch
+1OYT_1YPK,,component atom mismatch
+1OYT_1YPL,,component atom mismatch
+1OYT_1YPM,,component atom mismatch
+1OYT_1Z71,rev_1Z71_1OYT,included
+1OYT_1ZGI,rev_1ZGI_1OYT,included
+1OYT_1ZGV,rev_1ZGV_1OYT,included
+1OYT_1ZRB,rev_1ZRB_1OYT,included
+1OYT_2A2X,,component atom mismatch
+1OYT_2ANK,,component atom mismatch
+1OYT_2ANM,,component atom mismatch
+1OYT_2BVR,,component atom mismatch
+1OYT_2BVS,,component atom mismatch
+1OYT_2BXT,,component stereochemistry mismatch
+1OYT_2C8W,rev_2C8W_1OYT,included
+1OYT_2C8X,rev_2C8X_1OYT,included
+1OYT_2C8Y,rev_2C8Y_1OYT,included
+1OYT_2C8Z,rev_2C8Z_1OYT,included
+1OYT_2C90,rev_2C90_1OYT,included
+1OYT_2C93,rev_2C93_1OYT,included
+1OYT_2CF8,,component atom mismatch
+1OYT_2CF9,,component atom mismatch
+1OYT_2CN0,,component atom mismatch
+1OYT_2FEQ,,component atom mismatch
+1OYT_2FES,,component atom mismatch
+1OYT_2GDE,,component atom mismatch
+1OYT_2GP9,,component atom mismatch
+1OYT_2OD3,,multiple ligand residues
+1OYT_4THN,,multiple ligand residues
+1OYT_5GDS,,multiple ligand residues
+1OYT_7KME,,multiple ligand residues
+1OYT_8KME,,multiple ligand residues
+1P2Y_1AKD,,component stereochemistry mismatch
+1P2Y_1CP4,,component atom mismatch
+1P2Y_1DZ4,,component atom mismatch
+1P2Y_1DZ6,,component atom mismatch
+1P2Y_1DZ8,,component connectivity mismatch
+1P2Y_1DZ9,,component atom mismatch
+1P2Y_1GEK,rev_1GEK_1P2Y,included
+1P2Y_1GEM,,repeated receptor and ligand connectivity
+1P2Y_1GJM,,unusable component model
+1P2Y_1IWI,rev_1IWI_1P2Y,included
+1P2Y_1IWJ,,repeated receptor and ligand connectivity
+1P2Y_1IWK,,apo receptor
+1P2Y_1LWL,rev_1LWL_1P2Y,included
+1P2Y_1NOO,rev_1NOO_1P2Y,included
+1P2Y_1O76,,component atom mismatch
+1P2Y_1PHA,,component stereochemistry mismatch
+1P2Y_1PHC,,apo receptor
+1P2Y_1PHD,rev_1PHD_1P2Y,included
+1P2Y_1PHE,,repeated receptor and ligand connectivity
+1P2Y_1PHF,,repeated receptor and ligand connectivity
+1P2Y_1PHG,rev_1PHG_1P2Y,included
+1P2Y_1RE9,,component atom mismatch
+1P2Y_1T85,,repeated receptor and ligand connectivity
+1P2Y_1T86,,repeated receptor and ligand connectivity
+1P2Y_1T87,,apo receptor
+1P2Y_1T88,,repeated receptor and ligand connectivity
+1P2Y_1UYU,,repeated receptor and ligand connectivity
+1P2Y_1YRC,,repeated receptor and ligand connectivity
+1P2Y_1YRD,,repeated receptor and ligand connectivity
+1P2Y_2A1M,,component atom mismatch
+1P2Y_2CPP,,repeated receptor and ligand connectivity
+1P2Y_2H7Q,,apo receptor
+1P2Y_3CP4,rev_3CP4_1P2Y,included
+1P2Y_4CP4,,repeated receptor and ligand connectivity
+1P2Y_4CPP,,repeated receptor and ligand connectivity
+1P2Y_5CP4,,repeated receptor and ligand connectivity
+1P2Y_5CPP,,component atom mismatch
+1P2Y_6CPP,,apo receptor
+1P2Y_7CPP,rev_7CPP_1P2Y,included
+1P2Y_8CPP,rev_8CPP_1P2Y,included
+1P62_1P5Z,,component atom mismatch
+1P62_1P60,,apo receptor
+1P62_1P61,rev_1P61_1P62,included
+1P62_2NO9,rev_2NO9_1P62,included
+1P62_2NOA,,component atom mismatch
+1PMN_1JNK,,component atom mismatch
+1PMN_1PMQ,,component atom mismatch
+1PMN_1PMV,rev_1PMV_1PMN,included
+1PMN_2O0U,rev_2O0U_1PMN,included
+1Q1G_1NW4,,component atom mismatch
+1Q41_1J1B,,component atom mismatch
+1Q41_1J1C,rev_1J1C_1Q41,included
+1Q41_1PYX,,component atom mismatch
+1Q41_1Q3D,rev_1Q3D_1Q41,included
+1Q41_1Q3W,rev_1Q3W_1Q41,included
+1Q41_1Q5K,rev_1Q5K_1Q41,included
+1Q41_1R0E,rev_1R0E_1Q41,included
+1Q4G_2AYL,,apo receptor
+1R1H_1DMT,,component atom mismatch
+1R1H_1R1J,rev_1R1J_1R1H,included
+1R1H_1Y8J,rev_1Y8J_1R1H,included
+1R55_1R54,,apo receptor
+1R58_1R5G,,component stereochemistry mismatch
+1R58_1R5H,rev_1R5H_1R58,included
+1R58_1YW7,rev_1YW7_1R58,included
+1R58_1YW9,rev_1YW9_1R58,included
+1R58_2GA2,,unusable component model
+1S19_1DB1,rev_1DB1_1S19,included
+1S19_1IE8,rev_1IE8_1S19,included
+1S19_1IE9,,component stereochemistry mismatch
+1S19_1S0Z,,unusable component model
+1S19_1TXI,,component stereochemistry mismatch
+1S19_2HAM,rev_2HAM_1S19,included
+1S19_2HAR,rev_2HAR_1S19,included
+1S19_2HAS,rev_2HAS_1S19,included
+1S19_2HB7,rev_2HB7_1S19,included
+1S19_2HB8,,unusable component model
+1S3V_1DHF,,component atom mismatch
+1S3V_1DRF,,component atom mismatch
+1S3V_1HFR,,component element mismatch
+1S3V_1MVS,rev_1MVS_1S3V,included
+1S3V_1MVT,,repeated receptor and ligand connectivity
+1S3V_1PD9,rev_1PD9_1S3V,included
+1S3V_1PDB,,apo receptor
+1S3V_1S3U,,component atom mismatch
+1S3V_2DHF,,component atom mismatch
+1SG0_1QR2,,apo receptor
+1SG0_1XI2,rev_1XI2_1SG0,included
+1SG0_1ZX1,,component atom mismatch
+1SG0_2BZS,,repeated receptor and ligand connectivity
+1SG0_2QR2,rev_2QR2_1SG0,included
+1SJ0_2OUZ,rev_2OUZ_1SJ0,included
+1SJ0_3ERT,rev_3ERT_1SJ0,included
+1SQN_1A28,rev_1A28_1SQN,included
+1SQN_1SR7,,component atom mismatch
+1SQN_1ZUC,rev_1ZUC_1SQN,included
+1T40_1ADS,,apo receptor
+1T40_1EL3,rev_1EL3_1T40,included
+1T40_1IEI,rev_1IEI_1T40,included
+1T40_1PWL,rev_1PWL_1T40,included
+1T40_1T41,,same ligand connectivity
+1T40_1X96,rev_1X96_1T40,included
+1T40_1X97,rev_1X97_1T40,included
+1T40_1X98,,repeated receptor and ligand connectivity
+1T40_1Z89,rev_1Z89_1T40,included
+1T40_1Z8A,,apo receptor
+1T40_2ACQ,,component atom mismatch
+1T40_2ACR,,apo receptor
+1T40_2ACS,,repeated receptor and ligand connectivity
+1T40_2DUX,rev_2DUX_1T40,included
+1T40_2DUZ,,repeated receptor and ligand connectivity
+1T40_2DV0,,repeated receptor and ligand connectivity
+1T40_2FZ8,,repeated receptor and ligand connectivity
+1T40_2FZ9,,repeated receptor and ligand connectivity
+1T40_2FZD,rev_2FZD_1T40,included
+1T40_2HV5,,repeated receptor and ligand connectivity
+1T40_2HVN,,repeated receptor and ligand connectivity
+1T40_2HVO,,repeated receptor and ligand connectivity
+1T40_2IKG,rev_2IKG_1T40,included
+1T40_2IKH,rev_2IKH_1T40,included
+1T40_2IKI,rev_2IKI_1T40,included
+1T40_2IKJ,rev_2IKJ_1T40,included
+1T40_2INE,rev_2INE_1T40,included
+1T40_2INZ,rev_2INZ_1T40,included
+1T40_2IQ0,rev_2IQ0_1T40,included
+1T40_2IQD,,component atom mismatch
+1T40_2IS7,rev_2IS7_1T40,included
+1T40_2J8T,,repeated receptor and ligand connectivity
+1T40_2NVC,rev_2NVC_1T40,included
+1TOW_1TOU,rev_1TOU_1TOW,included
+1TOW_2HNX,rev_2HNX_1TOW,included
+1TT1_1S9T,rev_1S9T_1TT1,included
+1TT1_1SD3,rev_1SD3_1TT1,included
+1U1C_1RXC,rev_1RXC_1U1C,included
+1U1C_1U1D,rev_1U1D_1U1C,included
+1U1C_1U1E,,unusable component model
+1U1C_1U1F,rev_1U1F_1U1C,included
+1U1C_1Y1R,,component atom mismatch
+1UML_1KRM,rev_1KRM_1UML,included
+1UML_1NDV,rev_1NDV_1UML,included
+1UML_1NDW,rev_1NDW_1UML,included
+1UML_1NDY,rev_1NDY_1UML,included
+1UML_1O5R,rev_1O5R_1UML,included
+1UML_1QXL,rev_1QXL_1UML,included
+1UML_1V79,rev_1V79_1UML,included
+1UML_1V7A,rev_1V7A_1UML,included
+1UML_1VFL,,apo receptor
+1UML_1WXY,rev_1WXY_1UML,included
+1UML_2E1W,rev_2E1W_1UML,included
+1UOU_2J0F,rev_2J0F_1UOU,included
+1V0P_1OB3,,apo receptor
+1V0P_1V0B,,apo receptor
+1V0P_1V0O,,unusable component model
+1VCJ_1A4G,,component atom mismatch
+1VCJ_1A4Q,rev_1A4Q_1VCJ,included
+1VCJ_1B9S,rev_1B9S_1VCJ,included
+1VCJ_1B9T,,component atom mismatch
+1VCJ_1B9V,rev_1B9V_1VCJ,included
+1VCJ_1INF,rev_1INF_1VCJ,included
+1VCJ_1INV,rev_1INV_1VCJ,included
+1VCJ_1IVB,rev_1IVB_1VCJ,included
+1VCJ_1NSB,,apo receptor
+1VCJ_1NSC,rev_1NSC_1VCJ,included
+1VCJ_1NSD,rev_1NSD_1VCJ,included
+1W1P_1E15,,apo receptor
+1W1P_1E6R,,multiple ligand residues
+1W1P_1GPF,,apo receptor
+1W1P_1H0G,,multiple ligand residues
+1W1P_1H0I,,multiple ligand residues
+1W1P_1O6I,,apo receptor
+1W1P_1UR8,,multiple ligand residues
+1W1P_1W1T,rev_1W1T_1W1P,included
+1W1P_1W1V,rev_1W1V_1W1P,included
+1W1P_1W1Y,,component atom mismatch
+1W2G_1G3U,rev_1G3U_1W2G,included
+1W2G_1GSI,,repeated receptor and ligand connectivity
+1W2G_1MRN,rev_1MRN_1W2G,included
+1W2G_1MRS,rev_1MRS_1W2G,included
+1W2G_1N5I,,repeated receptor and ligand connectivity
+1W2G_1N5K,,repeated receptor and ligand connectivity
+1W2G_1N5L,,component atom mismatch
+1W2G_1W2H,,component atom mismatch
+1XOQ_1TB7,,apo receptor
+1XOQ_1TBB,,apo receptor
+1XOQ_1XOM,,apo receptor
+1XOQ_1XON,,apo receptor
+1XOQ_1XOR,rev_1XOR_1XOQ,included
+1XOQ_1Y2B,,component atom mismatch
+1XOQ_1Y2C,,apo receptor
+1XOQ_1Y2D,,apo receptor
+1XOQ_1Y2E,,apo receptor
+1XOQ_1Y2K,,apo receptor
+1XOQ_1ZKN,rev_1ZKN_1XOQ,included
+1XOQ_2FM0,rev_2FM0_1XOQ,included
+1XOQ_2FM5,rev_2FM5_1XOQ,included
+1XOZ_1T9S,rev_1T9S_1XOZ,included
+1XOZ_1TBF,,component atom mismatch
+1XOZ_1XP0,rev_1XP0_1XOZ,included
+1XOZ_2CHM,rev_2CHM_1XOZ,included
+1YGC_1CVW,,multiple ligand residues
+1YGC_1DAN,,multiple ligand residues
+1YGC_1KLI,,component atom mismatch
+1YGC_1O5D,,component atom mismatch
+1YGC_1W0Y,,component atom mismatch
+1YGC_1W7X,,unusable component model
+1YGC_1WQV,,component atom mismatch
+1YGC_1WTG,,component atom mismatch
+1YGC_1WUN,,component atom mismatch
+1YGC_1Z6J,,unusable component model
+1YGC_2A2Q,rev_2A2Q_1YGC,included
+1YGC_2AER,,component atom mismatch
+1YGC_2B7D,,unusable component model
+1YGC_2C4F,,component atom mismatch
+1YGC_2FIR,,multiple ligand residues
+1YGC_2FLB,,component atom mismatch
+1YGC_2FLR,rev_2FLR_1YGC,included
+1YV3_1D0X,,apo receptor
+1YV3_1D0Y,,apo receptor
+1YV3_1D0Z,,apo receptor
+1YV3_1D1A,,apo receptor
+1YV3_1D1B,,apo receptor
+1YV3_1D1C,,apo receptor
+1YV3_1FMV,,apo receptor
+1YV3_1FMW,,apo receptor
+1YV3_1JWY,,apo receptor
+1YV3_1JX2,,apo receptor
+1YV3_1LVK,,apo receptor
+1YV3_1MMA,,apo receptor
+1YV3_1MMD,,apo receptor
+1YV3_1MMG,,apo receptor
+1YV3_1MMN,,apo receptor
+1YV3_1VOM,,apo receptor
+1YVF_1NB4,,apo receptor
+1YWR_1A9U,rev_1A9U_1YWR,included
+1YWR_1BL6,rev_1BL6_1YWR,included
+1YWR_1BL7,rev_1BL7_1YWR,included
+1YWR_1BMK,rev_1BMK_1YWR,included
+1YWR_1KV1,rev_1KV1_1YWR,included
+1YWR_1LEW,,apo receptor
+1YWR_1LEZ,,apo receptor
+1YWR_1M7Q,rev_1M7Q_1YWR,included
+1YWR_1OUK,rev_1OUK_1YWR,included
+1YWR_1OUY,rev_1OUY_1YWR,included
+1YWR_1OVE,,component atom mismatch
+1YWR_1OZ1,rev_1OZ1_1YWR,included
+1YWR_1P38,,apo receptor
+1YWR_1R39,,apo receptor
+1YWR_1R3C,,apo receptor
+1YWR_1W7H,rev_1W7H_1YWR,included
+1YWR_1W82,rev_1W82_1YWR,included
+1YWR_1W83,,component stereochemistry mismatch
+1YWR_1W84,rev_1W84_1YWR,included
+1YWR_1WBN,rev_1WBN_1YWR,included
+1YWR_1WBO,rev_1WBO_1YWR,included
+1YWR_1WBS,rev_1WBS_1YWR,included
+1YWR_1WBT,rev_1WBT_1YWR,included
+1YWR_1WBV,rev_1WBV_1YWR,included
+1YWR_1WBW,rev_1WBW_1YWR,included
+1YWR_1WFC,,apo receptor
+1YWR_1YQJ,rev_1YQJ_1YWR,included
+1YWR_1ZZ2,rev_1ZZ2_1YWR,included
+1YWR_1ZZL,rev_1ZZL_1YWR,included
+1YWR_2BAK,rev_2BAK_1YWR,included
+1YWR_2BAL,rev_2BAL_1YWR,included
+1YWR_2GFS,rev_2GFS_1YWR,included
+1YWR_2GHL,rev_2GHL_1YWR,included
+1YWR_2GHM,rev_2GHM_1YWR,included
+1YWR_2GTN,rev_2GTN_1YWR,included
+1YWR_2I0H,,component atom mismatch
+1Z95_2AX8,rev_2AX8_1Z95,included
+2BM2_2FPZ,rev_2FPZ_2BM2,included
+2BR1_1IA8,,apo receptor
+2BR1_1NVQ,rev_1NVQ_2BR1,included
+2BR1_1NVR,rev_1NVR_2BR1,included
+2BR1_1NVS,rev_1NVS_2BR1,included
+2BR1_1ZLT,rev_1ZLT_2BR1,included
+2BR1_1ZYS,rev_1ZYS_2BR1,included
+2BR1_2BRB,rev_2BRB_2BR1,included
+2BR1_2BRG,rev_2BRG_2BR1,included
+2BR1_2BRH,rev_2BRH_2BR1,included
+2BR1_2BRM,rev_2BRM_2BR1,included
+2BR1_2BRO,rev_2BRO_2BR1,included
+2BR1_2C3L,rev_2C3L_2BR1,included
+2BR1_2CGU,rev_2CGU_2BR1,included
+2BR1_2CGW,rev_2CGW_2BR1,included
+2BR1_2CGX,rev_2CGX_2BR1,included
+2BR1_2HOG,rev_2HOG_2BR1,included
+2BSM_1BYQ,,component stereochemistry mismatch
+2BSM_1OSF,rev_1OSF_2BSM,included
+2BSM_1UY6,rev_1UY6_2BSM,included
+2BSM_1UY7,rev_1UY7_2BSM,included
+2BSM_1UY8,rev_1UY8_2BSM,included
+2BSM_1UY9,rev_1UY9_2BSM,included
+2BSM_1UYC,rev_1UYC_2BSM,included
+2BSM_1UYD,rev_1UYD_2BSM,included
+2BSM_1UYE,rev_1UYE_2BSM,included
+2BSM_1UYF,rev_1UYF_2BSM,included
+2BSM_1UYG,rev_1UYG_2BSM,included
+2BSM_1UYH,rev_1UYH_2BSM,included
+2BSM_1UYI,rev_1UYI_2BSM,included
+2BSM_1UYK,rev_1UYK_2BSM,included
+2BSM_1UYL,,apo receptor
+2BSM_1YC1,rev_1YC1_2BSM,included
+2BSM_1YC3,,repeated receptor and ligand connectivity
+2BSM_1YC4,rev_1YC4_2BSM,included
+2BSM_1YER,,apo receptor
+2BSM_1YES,,apo receptor
+2BSM_1YET,rev_1YET_2BSM,included
+2BSM_2BT0,rev_2BT0_2BSM,included
+2BSM_2BYH,rev_2BYH_2BSM,included
+2BSM_2BYI,rev_2BYI_2BSM,included
+2BSM_2BZ5,,component atom mismatch
+2BSM_2CCS,rev_2CCS_2BSM,included
+2BSM_2CCT,rev_2CCT_2BSM,included
+2BSM_2CDD,,repeated receptor and ligand connectivity
+2BSM_2FWY,rev_2FWY_2BSM,included
+2BSM_2FWZ,rev_2FWZ_2BSM,included
+2BSM_2H55,rev_2H55_2BSM,included
+2BSM_2UWD,rev_2UWD_2BSM,included
