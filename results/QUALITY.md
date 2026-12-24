@@ -28,6 +28,29 @@ The [input audit](../docking_benchmarks/quality/__main__.py) compared 3,612 star
 
 PoseX requires a local protein alignment that normally depends on the predicted pose. Here a separate diagnostic uses the center of the search box as an approximation. Site flags on these two rows are less certain. The published pose evaluation uses the [actual predicted pose](../docs/posex.md).
 
+### What explains the 27 incomplete local alignments?
+
+We repeated the site check on all 926 PoseX-CD cases, matching Cα atoms by chain, residue number, insertion code and residue type across the entire protein. This fit never sees a ligand or search box. The distances are for the nearest experimental ligand centroid after transforming all references. [Method](../docs/quality.md#whole-protein-check) · [Per-case checks](../datasets/metadata/posex-frames.csv).
+
+| Local fit | Whole protein inside | Outside | Too few matches | Protein RMSD above 2.5 Å |
+| --- | --- | --- | --- | --- |
+| Complete | 852 | 2 | 24 | 21 |
+| Incomplete | 22 | 2 | 2 | 1 |
+
+Of 27 cases without a complete local fit, the whole-protein check places 22 inside the box and two outside. Three remain unresolved. The two methods disagree about two other cases, both within 1 Å of the box boundary under the whole-protein check.
+
+| Case | Matched Cα | Protein RMSD, Å | Local gap, Å | Whole-protein gap, Å |
+| --- | --- | --- | --- | --- |
+| `8BOI_QUF` | 250 | 2.52 | Unplaced | Unplaced |
+| `8CCM_U8O` | 305 | 0.30 | Unplaced | 5.10 |
+| `8PZ4_CIT` | 32 | Too few matches | Unplaced | Unplaced |
+| `8CCL_U9C` | 305 | 0.30 | Unplaced | 1.92 |
+| `8RQP_FLC` | 32 | Too few matches | Unplaced | Unplaced |
+| `8J5F_TQR` | 235 | 1.29 | 0.00 | 0.87 |
+| `8J5F_TV0` | 229 | 1.20 | 0.00 | 0.72 |
+
+The table lists every outside placement from the whole-protein check and every case for which both fits were inconclusive. A large global motion or a change in residue numbering can make the whole-protein fit unreliable. Neither check alters scoring or removes a case.
+
 ## Which ligand marks the Astex site?
 
 In some receptors the first ligand file describes a small molecule at a different site. Selecting the largest numbered ligand by heavy-atom count changes 16 boxes. Here are the [alternative checks](../datasets/original/astex-site-checks.csv) with the other 1,096 cases held fixed.
@@ -45,7 +68,7 @@ A graph difference means the query and every available reference differ in their
 
 The last two columns count cases where every reference centroid is outside the box or more than 2 Å outside it, respectively. A case with an unresolved placement is counted only under unplaced for the site test. A large gap can indicate a different binding site. It does not prove a dataset error or rule out recovery by a particular program.
 
-The [methods and rerun command](../docs/quality.md) describe the tests. 38 cases merit a closer look. The diagnostic could not place all references in 27 cases. In 11 cases the closest reference centroid was more than 2 Å outside the box. We found no heavy-atom connectivity mismatches or identical sets of starting distances.
+The [first audit](../docs/quality.md) flagged 38 cases. It could not place all references in 27 cases. In 11 cases the closest reference centroid was more than 2 Å outside the box. We found no heavy-atom connectivity mismatches or identical sets of starting distances.
 
 ## PDB identifiers and repeated inputs
 

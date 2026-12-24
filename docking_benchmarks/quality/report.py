@@ -122,6 +122,39 @@ def metadata_sections(root):
     ]
 
 
+def frame_sections(root):
+    from .frames import check
+    from ..leaderboard.report import table
+
+    counts, unusual = check(root)
+    sizes = [[label, *[counts[complete, outcome] for outcome in ("inside", "outside", "few", "high")]]
+             for complete, label in ((True, "Complete"), (False, "Incomplete"))]
+    records = []
+    for row, local in unusual:
+        def distance(value):
+            return f"{float(value):.2f}" if value else "Unplaced"
+
+        rmsd = row["protein_rmsd_angstrom"]
+        records.append([f"`{row['case']}`", row["matching_ca"], f"{float(rmsd):.2f}" if rmsd else "Too few matches",
+                        distance(local), distance(row["centroid_gap_angstrom"])])
+    return [
+        "### What explains the 27 incomplete local alignments?",
+        "We repeated the site check on all 926 PoseX-CD cases, matching Cα atoms by chain, residue "
+        "number, insertion code and residue type across the entire protein. This fit never sees a "
+        "ligand or search box. The distances are for the nearest experimental ligand centroid after "
+        "transforming all references. [Method](../docs/quality.md#whole-protein-check) · "
+        "[Per-case checks](../datasets/metadata/posex-frames.csv).",
+        table(["Local fit", "Whole protein inside", "Outside", "Too few matches", "Protein RMSD above 2.5 Å"], sizes),
+        "Of 27 cases without a complete local fit, the whole-protein check places 22 inside the box "
+        "and two outside. Three remain unresolved. The two methods disagree about two other cases, "
+        "both within 1 Å of the box boundary under the whole-protein check.",
+        table(["Case", "Matched Cα", "Protein RMSD, Å", "Local gap, Å", "Whole-protein gap, Å"], records),
+        "The table lists every outside placement from the whole-protein check and every case for which "
+        "both fits were inconclusive. A large global motion or a change in residue numbering can make "
+        "the whole-protein fit unreliable. Neither check alters scoring or removes a case.",
+    ]
+
+
 def report(root):
     from ..leaderboard.report import document, table
 
@@ -150,6 +183,7 @@ def report(root):
         "PoseX requires a local protein alignment that normally depends on the predicted pose. Here a separate "
         "diagnostic uses the center of the search box as an approximation. Site flags on these two rows are "
         "less certain. The published pose evaluation uses the [actual predicted pose](../docs/posex.md).",
+        *frame_sections(root),
         "## Which ligand marks the Astex site?",
         "In some receptors the first ligand file describes a small molecule at a different site. "
         "Selecting the largest numbered ligand by heavy-atom count changes 16 boxes. "
@@ -169,8 +203,8 @@ def report(root):
         "2 Å outside it, respectively. A case with an unresolved placement is counted only under unplaced for "
         "the site test. A large gap can indicate a different binding site. It does not prove a dataset error "
         "or rule out recovery by a particular program.",
-        f"The [methods and rerun command](../docs/quality.md) describe the tests. {len(review):,} cases merit "
-        f"a closer look. The diagnostic could not place all references in {total['incomplete']} cases. "
+        f"The [first audit](../docs/quality.md) flagged {len(review):,} cases. "
+        f"It could not place all references in {total['incomplete']} cases. "
         f"In {total['distant']} cases the closest reference centroid was more than 2 Å outside the box. "
         "We found no heavy-atom connectivity mismatches or identical sets of starting distances.",
         *metadata_sections(root),

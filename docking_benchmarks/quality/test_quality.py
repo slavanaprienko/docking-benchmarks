@@ -44,6 +44,20 @@ class DiagnosticsTest(unittest.TestCase):
         self.assertEqual(choose({2: 10, 1: 10}), 1)
         self.assertEqual(choose({1: 2}), 1)
 
+    def test_whole_protein_frames_require_coverage_and_keep_missing_distances(self):
+        from .frames import check, enough
+        from ..leaderboard.model import ROOT
+
+        self.assertTrue(enough(20, 25, 60))
+        self.assertFalse(enough(19, 19, 19))
+        self.assertFalse(enough(20, 26, 30))
+        counts, unusual = check(ROOT)
+        self.assertEqual(sum(counts.values()), 926)
+        self.assertEqual(counts[False, "inside"], 22)
+        self.assertEqual(counts[False, "outside"], 2)
+        self.assertEqual(counts[True, "outside"], 2)
+        self.assertEqual(len(unusual), 7)
+
     def test_a_missing_frame_is_not_called_an_outside_site(self):
         counts = Counter()
         row = dict(case="A", references="2", placed="1", connectivity="1", same_distances="0",
@@ -66,6 +80,22 @@ class DiagnosticsTest(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec("rdkit"), "Uses the scoring environment")
 class MoleculesTest(unittest.TestCase):
+    def test_frame_fit_preserves_handedness_and_refuses_sparse_matches(self):
+        import numpy as np
+        from .frames import transform
+
+        points = np.random.default_rng(71).normal(size=(35, 3))
+        matrix = np.array([[0., 1., 0.], [-1., 0., 0.], [0., 0., 1.]])
+        moved = points @ matrix + [2., 5., -3.]
+        left, right = (dict(enumerate(x)) for x in (points, moved))
+        error, rotation, shift = transform(left, right)
+        self.assertLess(error, 1e-9)
+        np.testing.assert_allclose(points @ rotation + shift, moved, atol=1e-9)
+        reflected, rotation, _ = transform(left, dict(enumerate(-points)))
+        self.assertGreater(reflected, 0.01)
+        self.assertAlmostEqual(np.linalg.det(rotation), 1.)
+        self.assertIsNone(transform(left, dict(enumerate(moved, 10))))
+
     def test_graph_order_shape_and_position_are_distinct(self):
         from rdkit import Chem
         from .__main__ import compare_start, heavy
