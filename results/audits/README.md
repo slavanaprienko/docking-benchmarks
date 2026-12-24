@@ -1,4 +1,6 @@
-# CPU execution checks
+# Earlier CPU execution checks
+
+These records cover the earlier runs. The [single-host records](../matched/README.md) cover all five configurations on the current panels.
 
 The [auditor](../../docking_benchmarks/cpu/audit.py) compares each recorded invocation with the prepared case and the [shared command builder](../../docking_benchmarks/cpu/launch.py). It checks input and binary fingerprints, the exact box center and dimensions, case-specific filenames, search flags, CPU affinity, method order, exit status, timing, and predicted-file digests. For successful Vina and QuickVina calls it also checks that the recorded PDBQT map still identifies the query atoms.
 

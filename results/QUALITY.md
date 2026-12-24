@@ -2,7 +2,7 @@
 
 # Checks on the datasets
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
 The [input audit](../docking_benchmarks/quality/__main__.py) compared 3,612 starting structures with their experimental references. It read no predictions or scores. No case was removed and the main results keep the original boxes. The [case records](../datasets/quality.csv) include every result.
 

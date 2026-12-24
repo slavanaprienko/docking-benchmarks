@@ -19,11 +19,11 @@ Each engine gets the same receptor, independently prepared query conformer and d
 
 | Cohort | Search region |
 |---|---|
-| Astex occupied, PoseX, Wierbowski and Tide | A molecule bound to the receptor defines a box. Use the midpoint of its heavy-atom extrema on each axis and width `max(20 Å, span + 8 Å)`. |
+| Astex occupied and reverse, PoseX-CD, Wierbowski and Tide | A molecule bound to the receptor defines a box. Use the midpoint of its heavy-atom extrema on each axis and width `max(20 Å, span + 8 Å)`. |
 | Astex apo | A 24 Å cube centered on matched protein residues. The native ligand identifies the local residues before alignment. |
-| PoseBusters v2 | A 24 Å cube centered on the native ligand centroid in its own receptor. |
+| PoseBusters v2 and PoseX-SD | A 24 Å cube centered on the native ligand centroid in its own receptor. |
 
-The last row is a redocking control. Its center comes from the experimental pose. The other four datasets test cross-docking into a different receptor structure. The reported results measure known-pocket docking. They do not measure blind pocket discovery or virtual screening.
+The last row covers redocking controls. Their centers come from the experimental pose. The other panels test cross-docking into a different receptor structure. The reported results measure known-pocket docking. They do not measure blind pocket discovery or virtual screening.
 
 ## File conversion and scoring
 
@@ -31,18 +31,18 @@ The [staging command](../docking_benchmarks/stage.py) reads the frozen panel and
 
 | Configuration | Program inputs | How scoring reads rank one |
 | --- | --- | --- |
-| GNINA default, GNINA fast, smina | PDB receptor and SDF ligand | Read the first SDF record. For PoseX, map heavy-atom coordinates back to the query graph before alignment. |
+| GNINA default, GNINA fast, smina | PDB receptor and SDF ligand | Read the first SDF record. For PoseX-CD, map heavy-atom coordinates back to the query graph before alignment. |
 | Vina, QuickVina 2 | Shared PDBQT receptor and ligand | Stop at the end of model one. Use the Meeko atom index map to recover the heavy-atom coordinates on the supplied query. |
 
-For Vina and QuickVina, Meeko 0.6.1 converts the ligand once per case. Open Babel prepares the receptor at pH 7.4, except on PoseX where Meeko prepares the receptor and handles alternate locations. See the [conversion code](../docking_benchmarks/run.py) and [PDBQT map checks](../docking_benchmarks/cpu/pdbqt.py). If conversion fails, both programs record a miss.
+For Vina and QuickVina, Meeko 0.6.1 converts the ligand once per case. Open Babel prepares the receptor at pH 7.4, except on PoseX-CD where Meeko prepares the receptor and handles alternate locations. See the [conversion code](../docking_benchmarks/run.py) and [PDBQT map checks](../docking_benchmarks/cpu/pdbqt.py). If conversion fails, both programs record a miss.
 
-The [alignment code](../docking_benchmarks/independent/alignment.py) transforms PoseX predictions into the experimental protein frame after inference. Other panels supply references in the docking frame. The [same function](../docking_benchmarks/protocol.py) classifies every pose. A missing physical check never passes. The [reader fix](../datasets/corrections/README.md#six-additional-posex-cases) only changes how the PoseX SDF mapping handles stereo-defining hydrogens.
+The [alignment code](../docking_benchmarks/independent/alignment.py) transforms PoseX-CD predictions into the experimental protein frame after inference. Other panels supply references in the docking frame. The [same function](../docking_benchmarks/protocol.py) classifies every pose. A missing physical check never passes. The [reader fix](../datasets/corrections/README.md#six-additional-posex-cases) only changes how the PoseX SDF mapping handles stereo-defining hydrogens.
 
 ## CPU settings
 
 [Engine commands](../docking_benchmarks/cpu/launch.py) use one CPU thread, no GPU, seed 17, exhaustiveness 8 and up to nine returned poses. The timeout is 300 seconds for individually timed calls. GNINA 1.3.3 runs with `--cnn_scoring rescore --no_gpu`. Its fast configuration also uses `--cnn fast`. The other programs are smina 2020.12.10, AutoDock Vina 1.2.7 and QuickVina 2.1.
 
-The [timing report](../results/TIMING.md) separates CPU models, individual invocations and batch measurements. Invocation time runs from launch through output and process exit, including startup, model loading, engine-specific preparation and failures. Shared input preparation, external file conversion and scoring lie outside that clock. The three historical PoseX CPU controls without per-call clocks contribute accuracy only. The supplementary GPU comparison reports batch intervals separately.
+The [timing report](../results/TIMING.md) separates individual calls, shared conversion and total wall time. The common host used 32 pinned logical CPUs on 16 physical cores. Invocation time runs from launch through output and process exit, including startup, model loading, engine-specific preparation and failures. Shared input preparation, external file conversion and scoring lie outside that clock. The [historical timing table](../results/EARLIER_TIMING.md) has gaps for three PoseX CPU controls. The single-host repeat timed all five configurations. The supplementary GPU comparison reports batch intervals separately.
 
 ## Scope of the comparison
 

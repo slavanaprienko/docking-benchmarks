@@ -2,9 +2,72 @@
 
 # Failures by dataset and method
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
 All recorded failures count as misses. Preparation failures precede the engine call. An unsuccessful call or a timeout is a docking failure. A prediction that the scorer cannot read or evaluate is an evaluation failure. A missing physical check fails the joint test even if the geometry can still be scored. A missing record makes the evidence incomplete. [Correction history](CORRECTIONS.md).
+
+## Why calls failed
+
+| Study | Method | Conversion | Timeout | Ring atom type | Other atom type | Other call error | Scoring |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Main panels | AutoDock Vina | 6 | 48 | 0 | 6 | 0 | 0 |
+| Main panels | QuickVina 2 | 6 | 0 | 65 | 6 | 0 | 0 |
+| Main panels | GNINA fast | 0 | 5 | 0 | 0 | 0 | 0 |
+| Main panels | GNINA default | 0 | 5 | 0 | 0 | 0 | 0 |
+| Main panels | smina | 0 | 18 | 0 | 6 | 0 | 0 |
+| Companions | AutoDock Vina | 0 | 63 | 0 | 7 | 0 | 0 |
+| Companions | QuickVina 2 | 0 | 0 | 46 | 7 | 0 | 0 |
+| Companions | GNINA fast | 0 | 13 | 0 | 0 | 0 | 0 |
+| Companions | GNINA default | 0 | 14 | 0 | 0 | 0 | 0 |
+| Companions | smina | 0 | 25 | 0 | 7 | 0 | 0 |
+
+A conversion error prevented a launch. The atom-type columns count explicit parser errors in the program logs. Ring types are G or CG followed by a number. A rejected atom type can reflect a program’s input limitations even when the underlying structure is valid. Other call errors include empty output. [Case-level records](matched/README.md).
+
+## Which first poses were close but failed physical checks?
+
+Within each row, the four outcome counts sum to the case count. A pose in the last two columns is within 2 Å. We count each of those poses once in the first table. A pose can fail several checks in the second. A check with no verdict also fails. These counts describe predictions and can reflect file interpretation as well as physical problems. They are not exclusion criteria.
+
+### Main study
+
+| Method | Cases | No RMSD | Above 2 Å | Close but invalid | Valid hit |
+| --- | --- | --- | --- | --- | --- |
+| AutoDock Vina | 2772 | 60 | 2021 | 26 | 665 |
+| QuickVina 2 | 2772 | 77 | 2021 | 30 | 644 |
+| GNINA fast | 2772 | 5 | 1732 | 59 | 976 |
+| GNINA default | 2772 | 5 | 1636 | 68 | 1063 |
+| smina | 2772 | 24 | 2058 | 15 | 675 |
+
+Only checks with at least one failure among poses within 2 Å appear below.
+
+| Failed or unavailable check | AutoDock Vina | QuickVina 2 | GNINA fast | GNINA default | smina |
+| --- | --- | --- | --- | --- | --- |
+| `double_bond_stereochemistry` | 8 | 8 | 0 | 0 | 0 |
+| `internal_steric_clash` | 0 | 0 | 5 | 4 | 0 |
+| `double_bond_flatness` | 5 | 6 | 0 | 0 | 0 |
+| `internal_energy` | 10 | 11 | 42 | 47 | 11 |
+| `minimum_distance_to_protein` | 4 | 6 | 14 | 19 | 4 |
+| `volume_overlap_with_protein` | 0 | 0 | 0 | 1 | 0 |
+
+### Companion studies
+
+| Method | Cases | No RMSD | Above 2 Å | Close but invalid | Valid hit |
+| --- | --- | --- | --- | --- | --- |
+| AutoDock Vina | 840 | 70 | 531 | 14 | 225 |
+| QuickVina 2 | 840 | 53 | 549 | 11 | 227 |
+| GNINA fast | 840 | 13 | 486 | 25 | 316 |
+| GNINA default | 840 | 14 | 436 | 22 | 368 |
+| smina | 840 | 32 | 557 | 10 | 241 |
+
+Only checks with at least one failure among poses within 2 Å appear below.
+
+| Failed or unavailable check | AutoDock Vina | QuickVina 2 | GNINA fast | GNINA default | smina |
+| --- | --- | --- | --- | --- | --- |
+| `double_bond_stereochemistry` | 5 | 5 | 0 | 0 | 0 |
+| `internal_steric_clash` | 1 | 0 | 3 | 2 | 1 |
+| `double_bond_flatness` | 1 | 1 | 0 | 0 | 0 |
+| `internal_energy` | 6 | 4 | 19 | 18 | 6 |
+| `minimum_distance_to_protein` | 1 | 1 | 5 | 3 | 3 |
+| `volume_overlap_with_protein` | 0 | 0 | 1 | 0 | 0 |
 
 ## Astex Non-native (CPU)
 
@@ -12,38 +75,38 @@ All recorded failures count as misses. Preparation failures precede the engine c
 | --- | --- | --- | --- | --- | --- |
 | GNINA default | 1112 | 0 | 0 | 0 | 0 |
 | GNINA fast | 1112 | 0 | 0 | 0 | 0 |
-| smina | 1112 | 0 | 46 | 0 | 0 |
+| smina | 1112 | 0 | 0 | 0 | 0 |
 | QuickVina 2 | 1112 | 0 | 7 | 0 | 0 |
-| AutoDock Vina | 1112 | 0 | 88 | 0 | 0 |
+| AutoDock Vina | 1112 | 0 | 1 | 0 | 0 |
 
 ## PoseX-CD Human 463 — Independent Pocket (CPU)
 
 | Method | Cases | Preparation | Docking | Evaluation | Missing |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 463 | 0 | 7 | 0 | 0 |
+| GNINA default | 463 | 0 | 0 | 0 | 0 |
 | GNINA fast | 463 | 0 | 0 | 0 | 0 |
-| AutoDock Vina | 463 | 0 | 0 | 0 | 0 |
-| smina | 463 | 0 | 2 | 0 | 0 |
+| AutoDock Vina | 463 | 0 | 2 | 0 | 0 |
 | QuickVina 2 | 463 | 0 | 26 | 0 | 0 |
+| smina | 463 | 0 | 2 | 0 | 0 |
 
 ## PoseBusters v2 (CPU)
 
 | Method | Cases | Preparation | Docking | Evaluation | Missing |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 308 | 0 | 14 | 0 | 0 |
-| GNINA fast | 308 | 0 | 14 | 0 | 0 |
-| AutoDock Vina | 308 | 0 | 33 | 0 | 0 |
-| smina | 308 | 0 | 24 | 0 | 0 |
-| QuickVina 2 | 308 | 0 | 15 | 0 | 0 |
+| GNINA default | 308 | 0 | 3 | 0 | 0 |
+| GNINA fast | 308 | 0 | 3 | 0 | 0 |
+| AutoDock Vina | 308 | 1 | 17 | 0 | 0 |
+| smina | 308 | 0 | 11 | 0 | 0 |
+| QuickVina 2 | 308 | 1 | 14 | 0 | 0 |
 
 ## Wierbowski generalization subset (CPU)
 
 | Method | Cases | Preparation | Docking | Evaluation | Missing |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 178 | 0 | 7 | 0 | 0 |
-| GNINA fast | 178 | 0 | 7 | 0 | 0 |
-| smina | 178 | 0 | 14 | 0 | 0 |
-| AutoDock Vina | 178 | 0 | 17 | 0 | 0 |
+| GNINA default | 178 | 0 | 2 | 0 | 0 |
+| GNINA fast | 178 | 0 | 2 | 0 | 0 |
+| smina | 178 | 0 | 9 | 0 | 0 |
+| AutoDock Vina | 178 | 0 | 20 | 0 | 0 |
 | QuickVina 2 | 178 | 0 | 7 | 0 | 0 |
 
 ## Tide 2026 (CPU)
@@ -60,11 +123,11 @@ All recorded failures count as misses. Preparation failures precede the engine c
 
 | Method | Cases | Preparation | Docking | Evaluation | Missing |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 178 | 0 | 2 | 0 | 0 |
-| GNINA fast | 178 | 0 | 2 | 0 | 0 |
-| AutoDock Vina | 178 | 1 | 14 | 0 | 0 |
+| GNINA default | 178 | 0 | 0 | 0 | 0 |
+| GNINA fast | 178 | 0 | 0 | 0 | 0 |
+| AutoDock Vina | 178 | 1 | 11 | 0 | 0 |
 | QuickVina 2 | 178 | 1 | 12 | 0 | 0 |
-| smina | 178 | 0 | 5 | 0 | 0 |
+| smina | 178 | 0 | 2 | 0 | 0 |
 
 ## PoseX human extension (CPU)
 
@@ -74,17 +137,17 @@ All recorded failures count as misses. Preparation failures precede the engine c
 | GNINA fast | 162 | 0 | 0 | 0 | 0 |
 | QuickVina 2 | 162 | 2 | 0 | 0 | 0 |
 | smina | 162 | 0 | 0 | 0 | 0 |
-| AutoDock Vina | 162 | 2 | 2 | 0 | 0 |
+| AutoDock Vina | 162 | 2 | 0 | 0 | 0 |
 
 ## PoseX nonhuman extension (CPU)
 
 | Method | Cases | Preparation | Docking | Evaluation | Missing |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 301 | 0 | 3 | 0 | 0 |
+| GNINA default | 301 | 0 | 0 | 0 | 0 |
 | GNINA fast | 301 | 0 | 0 | 0 | 0 |
-| AutoDock Vina | 301 | 2 | 27 | 0 | 0 |
+| AutoDock Vina | 301 | 2 | 2 | 0 | 0 |
 | QuickVina 2 | 301 | 2 | 1 | 0 | 0 |
-| smina | 301 | 0 | 11 | 0 | 0 |
+| smina | 301 | 0 | 0 | 0 | 0 |
 
 ## Tide extension (CPU)
 
@@ -94,7 +157,27 @@ All recorded failures count as misses. Preparation failures precede the engine c
 | GNINA fast | 37 | 0 | 0 | 0 | 0 |
 | smina | 37 | 0 | 0 | 0 | 0 |
 | QuickVina 2 | 37 | 0 | 3 | 0 | 0 |
-| AutoDock Vina | 37 | 0 | 2 | 0 | 0 |
+| AutoDock Vina | 37 | 0 | 1 | 0 | 0 |
+
+## Astex reverse cross-docking (CPU)
+
+| Method | Cases | Preparation | Docking | Evaluation | Missing |
+| --- | --- | --- | --- | --- | --- |
+| GNINA default | 488 | 0 | 12 | 0 | 0 |
+| GNINA fast | 488 | 0 | 11 | 0 | 0 |
+| smina | 488 | 0 | 17 | 0 | 0 |
+| AutoDock Vina | 488 | 0 | 49 | 0 | 0 |
+| QuickVina 2 | 488 | 0 | 35 | 0 | 0 |
+
+## PoseX-SD redocking (CPU)
+
+| Method | Cases | Preparation | Docking | Evaluation | Missing |
+| --- | --- | --- | --- | --- | --- |
+| GNINA default | 352 | 0 | 2 | 0 | 0 |
+| GNINA fast | 352 | 0 | 2 | 0 | 0 |
+| smina | 352 | 0 | 15 | 0 | 0 |
+| QuickVina 2 | 352 | 0 | 18 | 0 | 0 |
+| AutoDock Vina | 352 | 0 | 21 | 0 | 0 |
 
 ## PoseX-CD Human 463 — Independent Pocket (GPU)
 

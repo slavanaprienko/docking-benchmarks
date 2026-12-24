@@ -2,11 +2,11 @@
 
 # Measurements before corrections
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
-**Original measurements before corrections.** Use the [corrected tables](OVERVIEW.md) for current results.
+**Archived measurements before corrections.** The [current comparison](OVERVIEW.md) repeats the whole study on one host. [Corrections to the archive](CORRECTIONS.md).
 
-Five CPU configurations were evaluated across 2,772 frozen known-pocket docking cases. The original cohorts contain 2,094 cases and the independently registered extensions contain 678. Engine labels identify GNINA 1.3.3 default and fast CPU configurations, AutoDock Vina 1.2.7, QuickVina 2.1 and smina 2020.12.10.
+The five CPU configurations cover 2,772 frozen known-pocket docking cases. The original cohorts contain 2,094 cases and the independently registered extensions contain 678. Engine labels identify GNINA 1.3.3 default and fast CPU configurations, AutoDock Vina 1.2.7, QuickVina 2.1 and smina 2020.12.10.
 
 A valid top-1 pose has symmetry-aware heavy-atom RMSD ≤2 Å and passes all 20 PoseBusters 0.4.4 physical checks on that same first output pose. Every frozen case counts toward the denominator. Preparation, docking and evaluator failures count as misses. Missing receipts indicate incomplete evidence.
 
@@ -58,9 +58,9 @@ The pooled rate weights each case equally. The equal-family macro weights each o
 
 ## Input and timing scope
 
-Each known-pocket case shares an independently generated or supplied query starting conformer, prepared receptor and pocket source. Occupied cross-docking sites use bounds derived from a separately bound ligand. Apo cases use a protein-defined box. PoseBusters v2 uses crystal-receptor redocking and crystal-centered bounds. Engine-specific input conversion follows the recorded protocols. Experimental query coordinates are withheld from prediction.
+Each known-pocket case shares an independently generated or supplied query starting conformer, prepared receptor and pocket source. Occupied cross-docking sites use bounds derived from a separately bound ligand. Apo cases use a box from matched pocket residues identified using the native ligand. PoseBusters v2 uses crystal-receptor redocking and crystal-centered bounds. Engine-specific input conversion follows the recorded protocols. Experimental query coordinates are withheld from prediction.
 
-CPU invocation times include process startup, engine-side preparation, search and output. CPU models and measurement studies differ across cohorts. [Per-panel CPU results](CPU.md) show means on cases timed for all configurations. [Timing by hardware and study](TIMING.md) provides full timing records and medians.
+The archived CPU measurements span several processors. The [historical timings](EARLIER_TIMING.md) include the four input repairs.
 
 The original 463-case PoseX independent-pocket comparison also includes six external GPU workflows. [Separate GPU results](GPU.md) use their own measurement scope.
 

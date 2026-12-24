@@ -173,4 +173,19 @@ python3 -m docking_benchmarks.compare work/scores
 python3 -m docking_benchmarks.compare work/scores --panels posex posex-added
 ```
 
+To add a combined row for each available original and added pair, pass `--expanded`. This combines only the PoseX-CD, Wierbowski and Tide extensions. To use the [one-input selection](../datasets/metadata/README.md), pass `--unique-inputs`. The command verifies the complete panels before filtering.
+
+```sh
+python3 -m docking_benchmarks.compare work/scores --expanded --unique-inputs
+python3 -m docking_benchmarks.compare work/scores --panels astex-reverse redocking
+```
+
+To compare two published configurations directly, use the detailed records as the input. This works without docking software. Here GNINA fast and Vina are paired on the original, added and combined PoseX cases.
+
+```sh
+python3 -m docking_benchmarks.compare results/matched --method gnina --against vina --panels posex posex-added --expanded
+```
+
+The difference is the selected method’s recovery rate minus the comparison method’s rate, in percentage points. The paired 95% intervals resample entire groups 10,000 times with seed 17. A group present in both the original and added sets stays together in combined comparisons.
+
 The last two columns count cases where only one run succeeded. Two runs can tie on total hits yet recover different cases. The comparison checks the roster, rejects duplicate or missing attempts and recalculates each hit from its RMSD and 20 checks. A single-case demonstration cannot stand in for a panel. The [launch audit](protocol.md) checks the inputs and execution settings separately.

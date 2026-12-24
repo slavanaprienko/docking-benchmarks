@@ -1,6 +1,6 @@
 # Expanded CPU cross-docking benchmarks
 
-This expansion adds 678 cases to the five original CPU benchmark cohorts. Existing results for the same engine versions and search settings can be reused. New cases use the original known-pocket protocol with independently prepared query conformers and the pinned reference-alignment and physical-validity checks.
+This expansion adds 678 cases to the five original CPU benchmark cohorts. The [single-host study](../../results/matched/README.md) ran every original and added case again. New cases use the original known-pocket protocol with independently prepared query conformers and the pinned reference-alignment and physical-validity checks.
 
 | Dataset | Original | Added | Expanded | Source |
 |---|---:|---:|---:|---|

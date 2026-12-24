@@ -2,7 +2,7 @@
 
 # Scoring the archived predictions again
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
 The scorer revisited 16,638 attempts. It counted 11 new hits and 19 lost hits. Each change is a different judgment of a saved pose. No docking program was rerun for this comparison.
 

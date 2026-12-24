@@ -1,39 +1,39 @@
-# Results
+# Benchmark results
 
-[Start with the five CPU configurations on each dataset](OVERVIEW.md). Each fraction counts first poses within 2 Å that pass all 20 PoseBusters checks. The denominator includes every case, even when a program timed out or could not read an input. [How the scorer works](../docs/protocol.md)
+[All five CPU configurations](OVERVIEW.md) ran on the same host. A success requires the first pose to have symmetry-aware heavy-atom RMSD ≤2 Å and pass all 20 physical checks before relaxation. The [protocol](../docs/protocol.md) defines the input files, pocket and scoring rules. Every case counts, including failed attempts.
 
-| Question | Table |
+## Current CPU comparison
+
+| Question | Results |
 | --- | --- |
-| Which program recovered the most first poses on the original cases? | [Original and added panels](CPU.md) |
-| How do the differences change with a larger sample? | [Combined panels and paired intervals](EXPANDED_CPU.md) |
-| How much time did the programs take? | [Mean and median by processor, dataset and program](TIMING.md) |
-| Which cases and groups are included? | [Case lists and group definitions](COHORTS.md) |
-| What failed before a pose could be scored? | [Failures by stage](FAILURES.md) |
-| Did the corrections affect the results? | [Changes by program](CORRECTIONS.md) and [measurements before corrections](ARCHIVE.md) |
-| How often did the search box miss the reference? | [Dataset checks and alternative sites](QUALITY.md) |
-| Does scoring the saved coordinates again change any decisions? | [Replay of 16,638 archived attempts](REPLAY.md) |
-| What was checked against the recorded commands? | [Execution audits](audits/README.md) |
-| How did six GPU workflows perform on the 463 human PoseX cases? | [GPU results](GPU.md) |
+| How often did each program recover a valid first pose? | [Original and added panels](CPU.md) |
+| How did adding cases change the estimates and uncertainty? | [Expanded panels and paired intervals](EXPANDED_CPU.md) |
+| Do the results hold with different queries and receptors? | [Reverse Astex and PoseX redocking](COMPANIONS.md) |
+| How long did it take? | [Mean, median, 95th percentile, conversion cost and total wall time](TIMING.md) |
+| Which cases failed, and at what step? | [Call failures and failed physical checks](FAILURES.md) |
+| What was measured on a particular case? | [All measurements and execution records](matched/README.md) |
 
-## Check the tables
+[Case lists and groups](COHORTS.md) define the denominators. The combined rate gives each case one vote. The family mean weights the five datasets equally. The group mean within a dataset gives each receptor group one vote. The paired intervals use 10,000 bootstrap samples of whole groups, with seed 17. The [protein group audit](../datasets/metadata/README.md#protein-groups) covers all 308 PoseBusters v2 structures.
 
-Run these commands at the repository root with Python 3.11 or newer. They use only the standard library.
+## Checks on the method
 
-```sh
-python3 -m docking_benchmarks.leaderboard --check
-python3 -m unittest docking_benchmarks.leaderboard.test_leaderboard
-```
+| What changes? | What stays fixed? | Results |
+| --- | --- | --- |
+| Compare the starting structures to the references | No predictions enter this check | [Input audit](QUALITY.md) |
+| Remove retired identifiers and repeated inputs | Same selection for all five programs | [One input per case](UNIQUE.md) |
+| Pick the largest numbered ligand to locate the Astex site | Same receptors and queries, 16 different boxes | [Site selection](SITES.md) |
+| Recalculate RMSD after assigning aromatic bonds | Same coordinates and physical checks | [Ring symmetry](GEOMETRY.md) |
+| Evaluate saved predictions again | Same first poses and failed attempts | [Scoring replay](REPLAY.md) |
+| Repeat the docking calls | Same cases and corrected inputs | [Earlier and current runs](REPEAT.md) |
 
-The checker reads [SHA256SUMS](../SHA256SUMS) and the [registry](registry.json), joins the per-case measurements to the frozen case lists, recalculates the hit flags and compares the resulting tables to the committed Markdown. It rejects duplicate, missing or unexpected outcomes. Omit `--check` to rewrite the tables. To repeat docking and molecular evaluation, follow the [reproduction guide](../docs/reproduce.md).
+## Earlier measurements
 
-## Follow one result back to the data
+The [earlier CPU results](ARCHIVE.md) used several processors. The [correction log](CORRECTIONS.md) accounts for the four repaired inputs and 18 rescored predictions. [Earlier CPU times](EARLIER_TIMING.md) and [launch audits](audits/README.md) apply to that study.
 
-In the [original CPU records](records/cpu-original.csv), find `5SAK_ZRY`. Each program has a row with status, elapsed seconds, symmetry-aware RMSD and the 20 checks. The `ensemble` identifier denotes GNINA default and `gnina` denotes GNINA fast. A blank duration means there was no timed call. A blank check never passes.
+The [six GPU workflows](GPU.md) used a shared H100 with different search budgets. The table shows their original results and a new evaluation of the same saved predictions. GPU times measure the interval per successful output in a batch.
 
-The [original PoseX records](records/posex-independent.csv) contain three historical CPU controls without per-case timings and the six GPU workflows. The two CPU GNINA configurations are in the original CPU file. The GPU [timings](records/posex-gpu-batch-timing.csv) cover successful output intervals.
+## Verify the tables
 
-Each added panel has a separate file for [PoseX](records/posex-added.csv), [Wierbowski](records/wierbowski-added.csv) and [Tide](records/tide-added.csv). [Four input repairs](records/repaired-inputs.csv) and [18 rescored predictions](records/posex-hydrogens.csv) replace specific failed attempts. The [correction procedure](../datasets/corrections/README.md) retains the original files and case lists.
+Run `bash benchmark.sh check` from the root of a checkout with Python 3.11 or newer. The command checks registered files and cohort sizes, validates the execution records, reconstructs each hit and checks every generated table. To regenerate the Markdown after an intended evidence update, run `python3 -m docking_benchmarks.leaderboard`. No network or molecular packages are required.
 
-## Reading the differences
-
-The pooled rate weights each case equally. The family mean weights each of the five datasets equally. Within a dataset, the group mean gives equal weight to each receptor group or target. Paired 95% intervals resample entire groups 10,000 times with seed 17. When a group appears in both the original and added panels, its cases stay together. PoseBusters has no complete group assignment, so it has no group interval.
+[Reproduce the docking runs](../docs/suite.md) · [Score a new method](../docs/reproduce.md#score-your-own-predictions) · [Source archives](../datasets/README.md)

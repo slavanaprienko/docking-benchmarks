@@ -2,7 +2,7 @@
 
 # Frozen benchmark cohorts
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
 Each registered cohort has a frozen case and group roster. Every case contributes one vote. Duplicate case identities and outcomes outside their registered roster are rejected. Extension cases have separate registrations and retain their original group identifiers for combined family analyses.
 
@@ -10,64 +10,78 @@ Each registered cohort has a frozen case and group roster. Every case contribute
 | --- | --- | --- | --- |
 | Astex Non-native | 1,112 | 65 (native query complex) | apo 235, occupied 877 |
 | PoseX-CD Human 463 — Independent Pocket | 463 | 38 (PoseX receptor group) | independent 463 |
-| PoseBusters v2 | 308 | — | crystal-centered 308 |
+| PoseBusters v2 | 308 | 293 (shared accession or sequence) | crystal-centered 308 |
 | Wierbowski generalization subset | 178 | 27 (pocket) | independent 178 |
 | Tide 2026 | 33 | 33 (target) | independent 33 |
 | Wierbowski extension | 178 | 84 (pocket) | independent 178 |
 | PoseX human extension | 162 | 7 (PoseX receptor group) | independent 162 |
 | PoseX nonhuman extension | 301 | 39 (PoseX receptor group) | independent 301 |
 | Tide extension | 37 | 18 (UniProt accession) | independent 37 |
+| Astex reverse cross-docking | 488 | 53 (Receptor site) | occupied 488 |
+| PoseX-SD redocking | 352 | 313 (Protein group) | crystal-centered 352 |
 
 ## Astex Non-native
 
 Alternative receptor cross-docking, 877 occupied and 235 apo receptors.
 
-[Frozen case roster](../datasets/original/astex.csv) · [cpu published comparators outcomes](records/cpu-original.csv) · [repaired-inputs.csv](records/repaired-inputs.csv)
+[Frozen case roster](../datasets/original/astex.csv) · [CPU outcomes](matched/astex.csv)
 
 ## PoseX-CD Human 463 — Independent Pocket
 
 A different bound molecule defines the site. The pinned verifier aligns the pocket proteins.
 
-[Frozen case roster](../datasets/original/cohorts.csv) · [Group assignment source](records/posex-independent.csv) · [cpu published comparators outcomes](records/cpu-original.csv) · [posex independent outcomes](records/posex-independent.csv)
+[Frozen case roster](../datasets/original/cohorts.csv) · [Group assignment source](records/posex-independent.csv) · [posex independent outcomes](records/posex-independent.csv) · [CPU outcomes](matched/posex.csv)
 
 ## PoseBusters v2
 
 Crystal-receptor redocking, supplied independent ligand conformers and a crystal-centered box.
 
-[Frozen case roster](../datasets/original/cohorts.csv) · [cpu published comparators outcomes](records/cpu-original.csv)
+[Frozen case roster](../datasets/original/cohorts.csv) · [Group assignment source](../datasets/metadata/redocking-groups.csv) · [CPU outcomes](matched/posebusters.csv)
 
 ## Wierbowski generalization subset
 
 Published GNINA 1.0 generalization subset with separately bound site ligand.
 
-[Frozen case roster](../datasets/original/subset.csv) · [cpu published comparators outcomes](records/cpu-original.csv)
+[Frozen case roster](../datasets/original/subset.csv) · [CPU outcomes](matched/wierbowski.csv)
 
 ## Tide 2026
 
 One pair per human target with a 2025 receptor and a different 2026 reference structure.
 
-[Frozen case roster](../datasets/original/cohorts.csv) · [cpu published comparators outcomes](records/cpu-original.csv)
+[Frozen case roster](../datasets/original/cohorts.csv) · [CPU outcomes](matched/tide.csv)
 
 ## Wierbowski extension
 
 Additional frozen cross-docking pairs beyond the original 178-case subset.
 
-[Frozen case roster](../datasets/added/wierbowski/roster.csv) · [wierbowski extension cpu outcomes](records/wierbowski-added.csv) · [repaired-inputs.csv](records/repaired-inputs.csv)
+[Frozen case roster](../datasets/added/wierbowski/roster.csv) · [CPU outcomes](matched/wierbowski-added.csv)
 
 ## PoseX human extension
 
 Additional frozen human cross-docking cases, separate from the original 463.
 
-[Frozen case roster](../datasets/added/posex/roster.csv) · [posex extension cpu outcomes](records/posex-added.csv)
+[Frozen case roster](../datasets/added/posex/roster.csv) · [CPU outcomes](matched/posex-added.csv)
 
 ## PoseX nonhuman extension
 
 Additional frozen nonhuman cross-docking cases with verified taxonomy.
 
-[Frozen case roster](../datasets/added/posex/roster.csv) · [posex extension cpu outcomes](records/posex-added.csv) · [posex-hydrogens.csv](records/posex-hydrogens.csv)
+[Frozen case roster](../datasets/added/posex/roster.csv) · [CPU outcomes](matched/posex-added.csv)
 
 ## Tide extension
 
 Additional temporally eligible cross-docking pairs, separate from Tide 2026.
 
-[Frozen case roster](../datasets/added/tide/roster.csv) · [tide extension cpu outcomes](records/tide-added.csv)
+[Frozen case roster](../datasets/added/tide/roster.csv) · [CPU outcomes](matched/tide-added.csv)
+
+## Astex reverse cross-docking
+
+The receptor now comes from the single native structure. Each case docks a query from an alternate bound structure.
+
+[Frozen case roster](../datasets/companions/astex-reverse/roster.csv) · [CPU outcomes](matched/astex-reverse.csv)
+
+## PoseX-SD redocking
+
+A separate redocking set with crystal-centered boxes and no PDB entries shared with the main panels.
+
+[Frozen case roster](../datasets/companions/redocking/roster.csv) · [CPU outcomes](matched/redocking.csv)

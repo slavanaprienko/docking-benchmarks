@@ -43,7 +43,7 @@ Training independence has not been established across every model. The score dep
 
 ## Verify the tables
 
-From the repository root run `python3 -m docking_benchmarks.leaderboard --check`. The [original case records](../results/records/posex-independent.csv) cover the three historical CPU controls and six GPU workflows. The [CPU results](../results/records/cpu-original.csv) include the two GNINA CPU configurations. The [combined report](../results/EXPANDED_CPU.md) resamples whole receptor groups, retaining each method’s outcomes and all cases in a sampled group. It uses 10,000 paired bootstrap replicates and seed 17.
+From the repository root run `python3 -m docking_benchmarks.leaderboard --check`. The [current measurements](../results/matched/posex.csv) cover all five CPU configurations. The [earlier records](../results/records/posex-independent.csv) cover three CPU controls and six GPU workflows, with the two GNINA CPU configurations in [a separate file](../results/records/cpu-original.csv). The [combined report](../results/EXPANDED_CPU.md) resamples whole receptor groups, retaining each method’s outcomes and all cases in a sampled group. It uses 10,000 paired bootstrap replicates and seed 17.
 
 ## Reproduce the original inputs
 

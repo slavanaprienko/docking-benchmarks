@@ -2,11 +2,11 @@
 
 # Docking benchmark results
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
-These tables include the [documented corrections](CORRECTIONS.md). The [original measurements](ARCHIVE.md) use the same cases and denominators.
+All five programs ran on the same CPU host with the [corrected inputs](CORRECTIONS.md). The study kept the original rosters. [How often did a repeat change the result?](REPEAT.md)
 
-Five CPU configurations were evaluated across 2,772 frozen known-pocket docking cases. The original cohorts contain 2,094 cases and the independently registered extensions contain 678. Engine labels identify GNINA 1.3.3 default and fast CPU configurations, AutoDock Vina 1.2.7, QuickVina 2.1 and smina 2020.12.10.
+The five CPU configurations cover 2,772 frozen known-pocket docking cases. The original cohorts contain 2,094 cases and the independently registered extensions contain 678. Engine labels identify GNINA 1.3.3 default and fast CPU configurations, AutoDock Vina 1.2.7, QuickVina 2.1 and smina 2020.12.10.
 
 A valid top-1 pose has symmetry-aware heavy-atom RMSD ≤2 Å and passes all 20 PoseBusters 0.4.4 physical checks on that same first output pose. Every frozen case counts toward the denominator. Preparation, docking and evaluator failures count as misses. Missing receipts indicate incomplete evidence.
 
@@ -14,11 +14,11 @@ A valid top-1 pose has symmetry-aware heavy-atom RMSD ≤2 Å and passes all 20 
 
 | Engine | Astex (1,112) | PoseX human (463) | PoseBusters v2 (308) | Wierbowski (178) | Tide (33) | Total (2,094) |
 | --- | --- | --- | --- | --- | --- | --- |
-| GNINA default | 345/1,112 (31.0%) | 200/463 (43.2%) | 195/308 (63.3%) | 44/178 (24.7%) | 12/33 (36.4%) | 796/2,094 (38.0%) |
-| GNINA fast | 299/1,112 (26.9%) | 192/463 (41.5%) | 193/308 (62.7%) | 42/178 (23.6%) | 12/33 (36.4%) | 738/2,094 (35.2%) |
-| smina | 187/1,112 (16.8%) | 125/463 (27.0%) | 149/308 (48.4%) | 31/178 (17.4%) | 11/33 (33.3%) | 503/2,094 (24.0%) |
-| AutoDock Vina | 166/1,112 (14.9%) | 128/463 (27.6%) | 151/308 (49.0%) | 24/178 (13.5%) | 12/33 (36.4%) | 481/2,094 (23.0%) |
-| QuickVina 2 | 178/1,112 (16.0%) | 120/463 (25.9%) | 146/308 (47.4%) | 24/178 (13.5%) | 10/33 (30.3%) | 478/2,094 (22.8%) |
+| GNINA default | 345/1,112 (31.0%) | 200/463 (43.2%) | 199/308 (64.6%) | 44/178 (24.7%) | 12/33 (36.4%) | 800/2,094 (38.2%) |
+| GNINA fast | 299/1,112 (26.9%) | 192/463 (41.5%) | 199/308 (64.6%) | 42/178 (23.6%) | 12/33 (36.4%) | 744/2,094 (35.5%) |
+| smina | 187/1,112 (16.8%) | 125/463 (27.0%) | 158/308 (51.3%) | 33/178 (18.5%) | 11/33 (33.3%) | 514/2,094 (24.5%) |
+| AutoDock Vina | 172/1,112 (15.5%) | 134/463 (28.9%) | 159/308 (51.6%) | 24/178 (13.5%) | 12/33 (36.4%) | 501/2,094 (23.9%) |
+| QuickVina 2 | 178/1,112 (16.0%) | 126/463 (27.2%) | 144/308 (46.8%) | 24/178 (13.5%) | 10/33 (30.3%) | 482/2,094 (23.0%) |
 
 ## Additional CPU panels
 
@@ -26,11 +26,11 @@ The 678 added cases comprise 162 human PoseX, 301 nonhuman PoseX, 178 Wierbowski
 
 | Engine | PoseX human (162) | PoseX nonhuman (301) | Wierbowski (178) | Tide (37) | Total (678) |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 50/162 (30.9%) | 139/301 (46.2%) | 52/178 (29.2%) | 19/37 (51.4%) | 260/678 (38.3%) |
+| GNINA default | 50/162 (30.9%) | 142/301 (47.2%) | 52/178 (29.2%) | 19/37 (51.4%) | 263/678 (38.8%) |
 | GNINA fast | 37/162 (22.8%) | 130/301 (43.2%) | 47/178 (26.4%) | 18/37 (48.6%) | 232/678 (34.2%) |
+| AutoDock Vina | 22/162 (13.6%) | 102/301 (33.9%) | 28/178 (15.7%) | 12/37 (32.4%) | 164/678 (24.2%) |
 | QuickVina 2 | 24/162 (14.8%) | 96/301 (31.9%) | 28/178 (15.7%) | 14/37 (37.8%) | 162/678 (23.9%) |
-| AutoDock Vina | 22/162 (13.6%) | 97/301 (32.2%) | 28/178 (15.7%) | 12/37 (32.4%) | 159/678 (23.5%) |
-| smina | 24/162 (14.8%) | 90/301 (29.9%) | 26/178 (14.6%) | 16/37 (43.2%) | 156/678 (23.0%) |
+| smina | 24/162 (14.8%) | 95/301 (31.6%) | 26/178 (14.6%) | 16/37 (43.2%) | 161/678 (23.7%) |
 
 ## Combined CPU panels
 
@@ -38,11 +38,11 @@ The pooled rate weights each case equally. The equal-family macro weights each o
 
 | Engine | Astex (1,112) | PoseX human (625) | PoseX all species (926) | PoseBusters v2 (308) | Wierbowski (356) | Tide (70) | Total (2,772) | Geometric total | Equal-family macro |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| GNINA default | 345/1,112 (31.0%) | 250/625 (40.0%) | 389/926 (42.0%) | 195/308 (63.3%) | 96/356 (27.0%) | 31/70 (44.3%) | 1,056/2,772 (38.1%) | 1,124/2,772 (40.5%) | 41.5% |
-| GNINA fast | 299/1,112 (26.9%) | 229/625 (36.6%) | 359/926 (38.8%) | 193/308 (62.7%) | 89/356 (25.0%) | 30/70 (42.9%) | 970/2,772 (35.0%) | 1,028/2,772 (37.1%) | 39.2% |
-| smina | 187/1,112 (16.8%) | 149/625 (23.8%) | 239/926 (25.8%) | 149/308 (48.4%) | 57/356 (16.0%) | 27/70 (38.6%) | 659/2,772 (23.8%) | 672/2,772 (24.2%) | 29.1% |
-| AutoDock Vina | 166/1,112 (14.9%) | 150/625 (24.0%) | 247/926 (26.7%) | 151/308 (49.0%) | 52/356 (14.6%) | 24/70 (34.3%) | 640/2,772 (23.1%) | 663/2,772 (23.9%) | 27.9% |
-| QuickVina 2 | 178/1,112 (16.0%) | 144/625 (23.0%) | 240/926 (25.9%) | 146/308 (47.4%) | 52/356 (14.6%) | 24/70 (34.3%) | 640/2,772 (23.1%) | 666/2,772 (24.0%) | 27.6% |
+| GNINA default | 345/1,112 (31.0%) | 250/625 (40.0%) | 392/926 (42.3%) | 199/308 (64.6%) | 96/356 (27.0%) | 31/70 (44.3%) | 1,063/2,772 (38.3%) | 1,131/2,772 (40.8%) | 41.8% |
+| GNINA fast | 299/1,112 (26.9%) | 229/625 (36.6%) | 359/926 (38.8%) | 199/308 (64.6%) | 89/356 (25.0%) | 30/70 (42.9%) | 976/2,772 (35.2%) | 1,035/2,772 (37.3%) | 39.6% |
+| smina | 187/1,112 (16.8%) | 149/625 (23.8%) | 244/926 (26.3%) | 158/308 (51.3%) | 59/356 (16.6%) | 27/70 (38.6%) | 675/2,772 (24.4%) | 690/2,772 (24.9%) | 29.9% |
+| AutoDock Vina | 172/1,112 (15.5%) | 156/625 (25.0%) | 258/926 (27.9%) | 159/308 (51.6%) | 52/356 (14.6%) | 24/70 (34.3%) | 665/2,772 (24.0%) | 691/2,772 (24.9%) | 28.8% |
+| QuickVina 2 | 178/1,112 (16.0%) | 150/625 (24.0%) | 246/926 (26.6%) | 144/308 (46.8%) | 52/356 (14.6%) | 24/70 (34.3%) | 644/2,772 (23.2%) | 674/2,772 (24.3%) | 27.6% |
 
 [Per-cohort scores and group comparisons](CPU.md) · [Expanded CPU analysis and shared-group intervals](EXPANDED_CPU.md).
 
@@ -50,17 +50,17 @@ The pooled rate weights each case equally. The equal-family macro weights each o
 
 | Engine | Preparation failures | Docking failures | Evaluation failures | Missing receipts |
 | --- | --- | --- | --- | --- |
-| GNINA default | 0 | 33 | 0 | 0 |
-| GNINA fast | 0 | 23 | 0 | 0 |
-| smina | 0 | 102 | 0 | 0 |
-| AutoDock Vina | 5 | 183 | 0 | 0 |
-| QuickVina 2 | 5 | 72 | 0 | 0 |
+| GNINA default | 0 | 5 | 0 | 0 |
+| GNINA fast | 0 | 5 | 0 | 0 |
+| smina | 0 | 24 | 0 | 0 |
+| AutoDock Vina | 6 | 54 | 0 | 0 |
+| QuickVina 2 | 6 | 71 | 0 | 0 |
 
 ## Input and timing scope
 
-Each known-pocket case shares an independently generated or supplied query starting conformer, prepared receptor and pocket source. Occupied cross-docking sites use bounds derived from a separately bound ligand. Apo cases use a protein-defined box. PoseBusters v2 uses crystal-receptor redocking and crystal-centered bounds. Engine-specific input conversion follows the recorded protocols. Experimental query coordinates are withheld from prediction.
+Each known-pocket case shares an independently generated or supplied query starting conformer, prepared receptor and pocket source. Occupied cross-docking sites use bounds derived from a separately bound ligand. Apo cases use a box from matched pocket residues identified using the native ligand. PoseBusters v2 uses crystal-receptor redocking and crystal-centered bounds. Engine-specific input conversion follows the recorded protocols. Experimental query coordinates are withheld from prediction.
 
-CPU invocation times include process startup, engine-side preparation, search and output. CPU models and measurement studies differ across cohorts. [Per-panel CPU results](CPU.md) show means on cases timed for all configurations. [Timing by hardware and study](TIMING.md) provides full timing records and medians.
+The [per-panel tables](CPU.md) show elapsed time averaged over the same cases for all five methods. [Runtime details](TIMING.md) separate invocation, file conversion and whole-study clocks. [Companion panels](COMPANIONS.md) are reported separately.
 
 The original 463-case PoseX independent-pocket comparison also includes six external GPU workflows. [Separate GPU results](GPU.md) use their own measurement scope.
 

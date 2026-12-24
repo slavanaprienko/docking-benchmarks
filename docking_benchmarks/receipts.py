@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from hashlib import sha256
 import json
 import math
 import re
@@ -16,7 +17,7 @@ from .run import digest
 
 TRACE = ("logical_cpu", "engine_order", "command_sha256", "prediction_sha256", "receipt_sha256", "failure_detail")
 CONVERSION = ("case", "status", "seconds", "receptor_preparation", "protein_sha256", "query_sha256",
-              "receipt_sha256")
+              "receipt_sha256", "protein_content_sha256")
 
 
 def write_csv(path, fields, records):
@@ -98,16 +99,29 @@ def join_score(score, result, path):
     return row
 
 
+def receptor_content(data, key):
+    """Ignore only the source directory in Open Babel's PDBQT name remarks."""
+    tail = rb"inputs/" + re.escape(key.encode()) + rb"/protein\.pdb"
+    pattern = rb"(?m)^REMARK  Name = [^\r\n]*/(" + tail + rb")(?=\r?$)"
+    return sha256(re.sub(pattern, rb"REMARK  Name = \1", data)).hexdigest()
+
+
 def conversion(worker, key):
     path = worker / "pdbqt" / key / "preparation.json"
     receipt = json.loads(path.read_text())
     elapsed = receipt["seconds"]
     require(math.isfinite(elapsed) and elapsed >= 0, f"Invalid preparation time: {key}")
     outputs = receipt.get("outputs", {})
+    content = ""
+    if "protein.pdbqt" in outputs:
+        protein = (path.parent / "protein.pdbqt").read_bytes()
+        require(sha256(protein).hexdigest() == outputs["protein.pdbqt"], f"Receptor changed for {key}")
+        content = receptor_content(protein, key)
     return dict(case=key, status=receipt["status"], seconds=elapsed,
                 receptor_preparation=receipt.get("receptor_preparation", ""),
                 protein_sha256=outputs.get("protein.pdbqt", ""),
-                query_sha256=outputs.get("query.pdbqt", ""), receipt_sha256=digest(path))
+                query_sha256=outputs.get("query.pdbqt", ""), receipt_sha256=digest(path),
+                protein_content_sha256=content)
 
 
 def collect(inputs, worker, scores, bootstrap, output):

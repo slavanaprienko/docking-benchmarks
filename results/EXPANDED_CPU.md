@@ -2,11 +2,11 @@
 
 # CPU results on the combined panels
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
+[Results](README.md) · [Original and added](CPU.md) · [Combined](EXPANDED_CPU.md) · [Companions](COMPANIONS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md)
 
 A valid top-1 pose has symmetry-aware heavy-atom RMSD ≤2 Å and passes all 20 PoseBusters 0.4.4 physical checks on that same first output pose. Every frozen case counts toward the denominator. Preparation, docking and evaluator failures count as misses. Missing receipts indicate incomplete evidence.
 
-The group mean weights each group equally. Differences in percentage points use the case-weighted rate. Each 95% interval comes from 10,000 paired bootstrap samples of whole groups with seed 17. PoseBusters v2 has no group assignments. [Failures](FAILURES.md) · [Timings by processor](TIMING.md).
+The group mean weights each group equally. Differences in percentage points use the case-weighted rate. Each 95% interval comes from 10,000 paired bootstrap samples of whole groups with seed 17. PoseBusters v2 uses [293 protein groups](../datasets/metadata/README.md#protein-groups). [Failures](FAILURES.md) · [Timing](TIMING.md).
 
 ## All 2,772 cases
 
@@ -14,21 +14,21 @@ The combined rate weights cases equally. The family mean gives equal weight to e
 
 | Method | Original | Added | Combined | Family mean |
 | --- | --- | --- | --- | --- |
-| GNINA default | 796/2,094 (38.0%) | 260/678 (38.3%) | 1,056/2,772 (38.1%) | 41.5% |
-| GNINA fast | 738/2,094 (35.2%) | 232/678 (34.2%) | 970/2,772 (35.0%) | 39.2% |
-| smina | 503/2,094 (24.0%) | 156/678 (23.0%) | 659/2,772 (23.8%) | 29.1% |
-| AutoDock Vina | 481/2,094 (23.0%) | 159/678 (23.5%) | 640/2,772 (23.1%) | 27.9% |
-| QuickVina 2 | 478/2,094 (22.8%) | 162/678 (23.9%) | 640/2,772 (23.1%) | 27.6% |
+| GNINA default | 800/2,094 (38.2%) | 263/678 (38.8%) | 1,063/2,772 (38.3%) | 41.8% |
+| GNINA fast | 744/2,094 (35.5%) | 232/678 (34.2%) | 976/2,772 (35.2%) | 39.6% |
+| smina | 514/2,094 (24.5%) | 161/678 (23.7%) | 675/2,772 (24.4%) | 29.9% |
+| AutoDock Vina | 501/2,094 (23.9%) | 164/678 (24.2%) | 665/2,772 (24.0%) | 28.8% |
+| QuickVina 2 | 482/2,094 (23.0%) | 162/678 (23.9%) | 644/2,772 (23.2%) | 27.6% |
 
 ## Astex Non-native
 
 | Method | Valid first pose | Within 2 Å | Mean time | Group mean | Δ vs GNINA default, pp [95% CI] |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 345/1,112 (31.0%) | 373/1,112 (33.5%) | 113.77 s | 45.7% | Reference |
-| GNINA fast | 299/1,112 (26.9%) | 325/1,112 (29.2%) | 76.22 s | 40.5% | -4.1 [-8.1, -0.3] |
-| smina | 187/1,112 (16.8%) | 188/1,112 (16.9%) | 90.26 s | 27.7% | -14.2 [-20.6, -8.9] |
-| QuickVina 2 | 178/1,112 (16.0%) | 184/1,112 (16.5%) | 47.82 s | 27.1% | -15.0 [-22.8, -7.8] |
-| AutoDock Vina | 166/1,112 (14.9%) | 173/1,112 (15.6%) | 88.53 s | 26.6% | -16.1 [-23.6, -9.4] |
+| GNINA default | 345/1,112 (31.0%) | 373/1,112 (33.5%) | 51.50 s | 45.7% | Reference |
+| GNINA fast | 299/1,112 (26.9%) | 325/1,112 (29.2%) | 34.95 s | 40.5% | -4.1 [-8.1, -0.3] |
+| smina | 187/1,112 (16.8%) | 188/1,112 (16.9%) | 41.63 s | 27.7% | -14.2 [-20.6, -8.9] |
+| QuickVina 2 | 178/1,112 (16.0%) | 184/1,112 (16.5%) | 22.89 s | 27.1% | -15.0 [-22.8, -7.8] |
+| AutoDock Vina | 172/1,112 (15.5%) | 179/1,112 (16.1%) | 51.12 s | 26.7% | -15.6 [-23.6, -8.2] |
 
 Mean wall time uses 1,112 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 65 groups.
 
@@ -36,47 +36,47 @@ Mean wall time uses 1,112 cases with a recorded duration on the same CPU model f
 
 | Method | Valid first pose | Within 2 Å | Mean time | Group mean | Δ vs GNINA default, pp [95% CI] |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 389/926 (42.0%) | 419/926 (45.2%) | 97.50 s | 46.8% | Reference |
-| GNINA fast | 359/926 (38.8%) | 381/926 (41.1%) | 67.93 s | 44.3% | -3.2 [-5.5, -0.9] |
-| AutoDock Vina | 247/926 (26.7%) | 255/926 (27.5%) | 82.74 s | 35.0% | -15.3 [-21.2, -10.1] |
-| QuickVina 2 | 240/926 (25.9%) | 250/926 (27.0%) | 38.99 s | 32.4% | -16.1 [-21.3, -11.3] |
-| smina | 239/926 (25.8%) | 248/926 (26.8%) | 77.83 s | 32.0% | -16.2 [-21.4, -11.4] |
+| GNINA default | 392/926 (42.3%) | 422/926 (45.6%) | 49.67 s | 47.0% | Reference |
+| GNINA fast | 359/926 (38.8%) | 381/926 (41.1%) | 33.56 s | 44.3% | -3.6 [-6.0, -1.1] |
+| AutoDock Vina | 258/926 (27.9%) | 268/926 (28.9%) | 46.03 s | 36.0% | -14.5 [-20.1, -9.4] |
+| QuickVina 2 | 246/926 (26.6%) | 258/926 (27.9%) | 20.01 s | 32.1% | -15.8 [-21.4, -10.8] |
+| smina | 244/926 (26.3%) | 254/926 (27.4%) | 38.80 s | 32.5% | -16.0 [-21.1, -11.2] |
 
-Mean wall time uses 459 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 83 groups.
+Mean wall time uses 922 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 83 groups.
 
 ### All human
 
 | Method | Valid first pose | Within 2 Å | Mean time | Group mean | Δ vs GNINA default, pp [95% CI] |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 250/625 (40.0%) | 268/625 (42.9%) | 95.17 s | 49.5% | Reference |
-| GNINA fast | 229/625 (36.6%) | 242/625 (38.7%) | 64.48 s | 47.6% | -3.4 [-5.9, -0.9] |
-| AutoDock Vina | 150/625 (24.0%) | 155/625 (24.8%) | 76.10 s | 35.0% | -16.0 [-23.0, -9.4] |
-| smina | 149/625 (23.8%) | 154/625 (24.6%) | 74.54 s | 32.8% | -16.2 [-22.4, -10.3] |
-| QuickVina 2 | 144/625 (23.0%) | 149/625 (23.8%) | 38.04 s | 32.1% | -17.0 [-23.7, -10.6] |
+| GNINA default | 250/625 (40.0%) | 268/625 (42.9%) | 47.89 s | 49.5% | Reference |
+| GNINA fast | 229/625 (36.6%) | 242/625 (38.7%) | 31.67 s | 47.6% | -3.4 [-5.9, -0.9] |
+| AutoDock Vina | 156/625 (25.0%) | 162/625 (25.9%) | 40.46 s | 35.9% | -15.0 [-21.8, -8.7] |
+| QuickVina 2 | 150/625 (24.0%) | 157/625 (25.1%) | 19.25 s | 31.6% | -16.0 [-23.2, -9.5] |
+| smina | 149/625 (23.8%) | 154/625 (24.6%) | 36.22 s | 32.8% | -16.2 [-22.4, -10.3] |
 
-Mean wall time uses 160 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 45 groups.
+Mean wall time uses 623 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 45 groups.
 
 ## PoseBusters v2
 
-| Method | Valid first pose | Within 2 Å | Mean time |
-| --- | --- | --- | --- |
-| GNINA default | 195/308 (63.3%) | 201/308 (65.3%) | 113.83 s |
-| GNINA fast | 193/308 (62.7%) | 198/308 (64.3%) | 80.13 s |
-| AutoDock Vina | 151/308 (49.0%) | 153/308 (49.7%) | 94.18 s |
-| smina | 149/308 (48.4%) | 150/308 (48.7%) | 86.28 s |
-| QuickVina 2 | 146/308 (47.4%) | 148/308 (48.1%) | 49.06 s |
+| Method | Valid first pose | Within 2 Å | Mean time | Group mean | Δ vs GNINA default, pp [95% CI] |
+| --- | --- | --- | --- | --- | --- |
+| GNINA default | 199/308 (64.6%) | 205/308 (66.6%) | 55.59 s | 63.9% | Reference |
+| GNINA fast | 199/308 (64.6%) | 205/308 (66.6%) | 39.74 s | 63.9% | +0.0 [-4.0, +4.0] |
+| AutoDock Vina | 159/308 (51.6%) | 162/308 (52.6%) | 58.92 s | 50.8% | -13.0 [-18.9, -7.0] |
+| smina | 158/308 (51.3%) | 160/308 (51.9%) | 44.79 s | 50.8% | -13.3 [-19.5, -7.3] |
+| QuickVina 2 | 144/308 (46.8%) | 148/308 (48.1%) | 23.93 s | 46.5% | -17.9 [-24.0, -12.2] |
 
-Mean wall time uses 308 cases with a recorded duration on the same CPU model for every method. Timeouts count.
+Mean wall time uses 307 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 293 groups.
 
 ## Wierbowski
 
 | Method | Valid first pose | Within 2 Å | Mean time | Group mean | Δ vs GNINA default, pp [95% CI] |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 96/356 (27.0%) | 99/356 (27.8%) | 79.34 s | 32.4% | Reference |
-| GNINA fast | 89/356 (25.0%) | 93/356 (26.1%) | 59.52 s | 28.4% | -2.0 [-4.5, +0.5] |
-| smina | 57/356 (16.0%) | 58/356 (16.3%) | 70.31 s | 16.7% | -11.0 [-15.6, -7.0] |
-| AutoDock Vina | 52/356 (14.6%) | 58/356 (16.3%) | 82.59 s | 16.5% | -12.4 [-18.0, -7.3] |
-| QuickVina 2 | 52/356 (14.6%) | 59/356 (16.6%) | 30.01 s | 16.6% | -12.4 [-18.1, -7.0] |
+| GNINA default | 96/356 (27.0%) | 99/356 (27.8%) | 61.95 s | 32.4% | Reference |
+| GNINA fast | 89/356 (25.0%) | 93/356 (26.1%) | 46.63 s | 28.4% | -2.0 [-4.5, +0.5] |
+| smina | 59/356 (16.6%) | 60/356 (16.9%) | 57.72 s | 17.9% | -10.4 [-14.9, -6.6] |
+| AutoDock Vina | 52/356 (14.6%) | 58/356 (16.3%) | 71.80 s | 16.5% | -12.4 [-18.0, -7.3] |
+| QuickVina 2 | 52/356 (14.6%) | 59/356 (16.6%) | 23.44 s | 16.6% | -12.4 [-18.1, -7.0] |
 
 Mean wall time uses 355 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 86 groups.
 
@@ -84,11 +84,11 @@ Mean wall time uses 355 cases with a recorded duration on the same CPU model for
 
 | Method | Valid first pose | Within 2 Å | Mean time | Group mean | Δ vs GNINA default, pp [95% CI] |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 31/70 (44.3%) | 32/70 (45.7%) | 54.98 s | 43.1% | Reference |
-| GNINA fast | 30/70 (42.9%) | 31/70 (44.3%) | 38.61 s | 38.2% | -1.4 [-11.0, +7.8] |
-| smina | 27/70 (38.6%) | 28/70 (40.0%) | 46.13 s | 34.8% | -5.7 [-18.3, +5.8] |
-| AutoDock Vina | 24/70 (34.3%) | 24/70 (34.3%) | 58.92 s | 34.3% | -10.0 [-23.0, +3.1] |
-| QuickVina 2 | 24/70 (34.3%) | 25/70 (35.7%) | 23.43 s | 32.8% | -10.0 [-21.9, +1.6] |
+| GNINA default | 31/70 (44.3%) | 32/70 (45.7%) | 55.35 s | 43.1% | Reference |
+| GNINA fast | 30/70 (42.9%) | 31/70 (44.3%) | 39.17 s | 38.2% | -1.4 [-11.0, +7.8] |
+| smina | 27/70 (38.6%) | 28/70 (40.0%) | 47.71 s | 34.8% | -5.7 [-18.3, +5.8] |
+| AutoDock Vina | 24/70 (34.3%) | 24/70 (34.3%) | 60.51 s | 34.3% | -10.0 [-23.0, +3.1] |
+| QuickVina 2 | 24/70 (34.3%) | 25/70 (35.7%) | 23.32 s | 32.8% | -10.0 [-21.9, +1.6] |
 
 Mean wall time uses 70 cases with a recorded duration on the same CPU model for every method. Timeouts count. The intervals use 49 groups.
 
@@ -99,17 +99,17 @@ Each entry is the program’s recovery rate minus GNINA default’s, in percenta
 | Panel | Groups | Compared with GNINA default | Original, pp [95% CI] | Expanded, pp [95% CI] |
 | --- | --- | --- | --- | --- |
 | PoseX-CD human | 38 → 45 | GNINA fast | -1.7 [-4.1, +0.8] | -3.4 [-5.9, -0.9] |
-| PoseX-CD human | 38 → 45 | AutoDock Vina | -15.6 [-24.4, -7.4] | -16.0 [-23.0, -9.4] |
-| PoseX-CD human | 38 → 45 | QuickVina 2 | -17.3 [-25.9, -9.7] | -17.0 [-23.7, -10.6] |
+| PoseX-CD human | 38 → 45 | AutoDock Vina | -14.3 [-22.7, -6.4] | -15.0 [-21.8, -8.7] |
+| PoseX-CD human | 38 → 45 | QuickVina 2 | -16.0 [-25.3, -8.1] | -16.0 [-23.2, -9.5] |
 | PoseX-CD human | 38 → 45 | smina | -16.2 [-24.3, -8.8] | -16.2 [-22.4, -10.3] |
-| PoseX-CD all species | 38 → 83 | GNINA fast | -1.7 [-4.1, +0.8] | -3.2 [-5.5, -0.9] |
-| PoseX-CD all species | 38 → 83 | AutoDock Vina | -15.6 [-24.4, -7.4] | -15.3 [-21.2, -10.1] |
-| PoseX-CD all species | 38 → 83 | QuickVina 2 | -17.3 [-25.9, -9.7] | -16.1 [-21.3, -11.3] |
-| PoseX-CD all species | 38 → 83 | smina | -16.2 [-24.3, -8.8] | -16.2 [-21.4, -11.4] |
+| PoseX-CD all species | 38 → 83 | GNINA fast | -1.7 [-4.1, +0.8] | -3.6 [-6.0, -1.1] |
+| PoseX-CD all species | 38 → 83 | AutoDock Vina | -14.3 [-22.7, -6.4] | -14.5 [-20.1, -9.4] |
+| PoseX-CD all species | 38 → 83 | QuickVina 2 | -16.0 [-25.3, -8.1] | -15.8 [-21.4, -10.8] |
+| PoseX-CD all species | 38 → 83 | smina | -16.2 [-24.3, -8.8] | -16.0 [-21.1, -11.2] |
 | Wierbowski | 27 → 86 | GNINA fast | -1.1 [-5.1, +3.2] | -2.0 [-4.5, +0.5] |
 | Wierbowski | 27 → 86 | AutoDock Vina | -11.2 [-20.7, -2.3] | -12.4 [-18.0, -7.3] |
 | Wierbowski | 27 → 86 | QuickVina 2 | -11.2 [-21.1, -1.9] | -12.4 [-18.1, -7.0] |
-| Wierbowski | 27 → 86 | smina | -7.3 [-12.8, -2.2] | -11.0 [-15.6, -7.0] |
+| Wierbowski | 27 → 86 | smina | -6.2 [-11.0, -1.4] | -10.4 [-14.9, -6.6] |
 | Tide | 33 → 49 | GNINA fast | +0.0 [-12.1, +12.1] | -1.4 [-11.0, +7.8] |
 | Tide | 33 → 49 | AutoDock Vina | +0.0 [-18.2, +18.2] | -10.0 [-23.0, +3.1] |
 | Tide | 33 → 49 | QuickVina 2 | -6.1 [-24.2, +12.1] | -10.0 [-21.9, +1.6] |

@@ -1,0 +1,18 @@
+{
+  "main": {
+    "started_utc": "2026-12-24T03:41:24Z",
+    "finished_utc": "2026-12-24T08:47:11Z"
+  },
+  "astex-reverse": {
+    "started_utc": "2026-12-24T08:49:11Z",
+    "finished_utc": "2026-12-24T10:11:01Z"
+  },
+  "redocking": {
+    "started_utc": "2026-12-24T10:11:01Z",
+    "finished_utc": "2026-12-24T10:52:17Z"
+  },
+  "astex-sites": {
+    "started_utc": "2026-12-24T10:52:17Z",
+    "finished_utc": "2026-12-24T10:57:22Z"
+  }
+}

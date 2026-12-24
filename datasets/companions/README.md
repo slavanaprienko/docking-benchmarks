@@ -46,6 +46,8 @@ The box is a 24 Å cube centered on the heavy-atom centroid of the selected expe
 
 The [grouping rule](../../docking_benchmarks/companions/selection.py) joins entries sharing a UniProt accession or an exact protein sequence, including transitive links. Disjoint PDB identifiers do not rule out similar proteins or shared chemistry.
 
+The [paired results](../../results/COMPANIONS.md) compare both docking directions on the same 488 pairs. A separate [metadata check](../metadata/README.md#protein-groups) measures how many protein groups span the two redocking sources.
+
 ## Reproduce the panels
 
 Use the [Linux environments](../../docs/reproduce.md#install-the-cpu-tools). Place the two CCDC archives in `sources/` under the provider’s terms. The public archives can be downloaded and verified from the command line.

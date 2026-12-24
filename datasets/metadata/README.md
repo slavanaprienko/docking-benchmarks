@@ -18,6 +18,8 @@ The list of formal successors has two empty entries. The [notice for 2CDD](https
 
 The January snapshot predates 75 Tide endpoints. We also compared the full list with the [entry index](https://files.wwpdb.org/pub/pdb/derived_data/pdb_entry_type.txt) and [withdrawal list](https://files.wwpdb.org/pub/pdb/data/status/obsolete.dat) dated December 19, 2026. Those files accounted for all 2,789 entries, with the same eight withdrawals. These live links change over time. The fixed January list determines the reproducible flag.
 
+To compare two complete sets of scores with this rule, use `--unique-inputs` as shown in the [comparison guide](../../docs/suite.md#compare-two-runs). The [one-input table](../../results/UNIQUE.md) reports the change in recovery for each configuration.
+
 ## Protein groups
 
 The two redocking studies have disjoint PDB accessions. They can still contain the same protein. The [protein records](polymers.json) use the [January 1, 2026 wwPDB snapshot](https://www.wwpdb.org/news/news?year=2026), one mmCIF file per accession. The file for 7D6O comes from the obsolete branch. This metadata check never substitutes a structure into the benchmark.

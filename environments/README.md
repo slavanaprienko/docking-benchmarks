@@ -23,7 +23,9 @@ micromamba create -y -p "$PWD/build/evaluator" --file environments/scoring-linux
 build/evaluator/bin/python -c 'from docking_benchmarks.poses import make_evaluator; make_evaluator()'
 ```
 
-The [binary records](binaries.json) identify the downloaded Vina and GNINA releases, QuickVina source, local QuickVina builds, smina binary and Open Babel executables for the added panels and the four input repairs. The installer checks the downloaded assets before running them and records its own build in `bootstrap.json`. QuickVina builds can differ across compilers. The GNINA executable requires its CUDA libraries to load, even though the CPU commands use `--no_gpu`.
+The [single-host software record](../results/matched/software.json) includes the executable digests, version numbers and preparation packages for all ten panels and the alternate Astex boxes. The launcher scripts include the installation path, so compare the underlying GNINA asset hash across machines.
+
+The [earlier binary records](binaries.json) identify the downloaded Vina and GNINA releases, QuickVina source, local QuickVina builds, smina binary and Open Babel executables for the added panels and the four input repairs. The installer checks the downloaded assets before running them and records its own build in `bootstrap.json`. QuickVina builds can differ across compilers. The GNINA executable requires its CUDA libraries to load, even though the CPU commands use `--no_gpu`.
 
 Prefer the Ubuntu Open Babel 3.1.1 executable used for the added panels. The fallback conda-forge package labeled 3.1.1 reports 3.1.0 at runtime. All four repaired receptors produced identical PDBQT files with both binaries on the verification worker. The [dataset checks](../docs/prepare-original.md#check-a-prepared-copy) cover the upstream input files.
 

@@ -8,6 +8,7 @@ import math
 from pathlib import Path
 import shlex
 
+from .companions import COORDS, PANELS as COMPANIONS, roster
 from .cpu.launch import METHODS, engine_command
 from .fingerprints import hashes
 from .run import SUITE
@@ -32,6 +33,24 @@ def boxes(root=ROOT):
     return values
 
 
+def all_boxes(root=ROOT):
+    data = boxes(root)
+    for panel in COMPANIONS:
+        for row in roster(panel, root / "datasets/companions"):
+            key = row["target"]
+            if key in data:
+                raise ValueError(f"Repeated companion case {key}")
+            values = [json.loads(row[col]) for col in COORDS]
+            data[key] = panel, [values[:3], values[3:]]
+    return data
+
+
+def site_boxes(root=ROOT):
+    from .sites import PANEL, roster as markers
+
+    return {r["target"]: (PANEL, json.loads(r["bounds"])) for r in markers(root / "datasets")}
+
+
 def verify_boxes(root, expected):
     data = boxes(root)
     if data.keys() != expected:
@@ -52,40 +71,67 @@ def command(key, panel, bounds, method):
                                         outputs / "runs" / key / method, *bounds)))
 
 
-def show(key, methods):
-    from .leaderboard.corrections import corrected
+def show(key, methods, alternate=False):
+    from .leaderboard.matched import published
     from .leaderboard.model import Leaderboard
 
-    index = boxes()
+    index = site_boxes() if alternate else all_boxes()
     if key not in index:
-        raise ValueError(f"Unknown case {key}. See datasets/boxes.csv for valid identifiers.")
+        if alternate:
+            raise ValueError(f"{key} has no alternative Astex box. See datasets/original/astex-sites.csv.")
+        raise ValueError(f"Unknown case {key}. See datasets/boxes.csv and datasets/companions/ for identifiers.")
     panel, bounds = index[key]
-    board = corrected(Leaderboard())
+    board = published(Leaderboard())
+    if alternate:
+        board = board.sites
+    display(board, panel, key, bounds, methods)
+
+
+def display(board, panel, key, bounds, methods):
+    """Describe the registered inputs and actual calls, including any skipped launch."""
+    from .leaderboard.matched import BASE, PDBQT
+
     cohort, = (c for c in board.cohorts.values() if key in c.cases)
-    print(f"{key}   {cohort.spec['title']}   {cohort.cases[key].site}")
+    entry, case = board.entries[key], cohort.cases[key]
+    study = board.study[panel]
+    attempts = {r["engine"]: r for r in study.rows if r["case"] == key}
+    print(f"{key}   {cohort.spec['title']}   {case.site}")
+    print(f"Receptor {entry['receptor']}   reference {entry['reference']}   group {case.group}")
+    if entry["selection"] != "keep":
+        alternative = entry["representative"] or "none"
+        print(f"Included in full results. One-input selection: {entry['selection']}, retained ID {alternative}.")
     print(f"Box center {bounds[0]} Å   size {bounds[1]} Å")
-    print("Commands use bin/ for installed programs and work/ for the staged files.")
-    print("The CPU runner also applies CPU affinity, thread limits and a 300-second timeout.")
-    for method in methods:
+    print(f"Records in {BASE}/{panel}.csv   logical CPU {attempts[methods[0]]['logical_cpu']}")
+    if any(m in PDBQT for m in methods):
+        conversion = study.conversion[key]
+        prep = conversion["receptor_preparation"] if conversion["status"] == "0" else "failed"
+        print(f"Shared PDBQT conversion   {prep}   {float(conversion['seconds']):.3f} s outside the call")
+    print("Commands use bin/ for installed programs and work/ for staged files.")
+    print("The runner pins one CPU thread per call and applies a 300-second timeout.")
+    for method in sorted(methods, key=lambda m: int(attempts[m]["engine_order"])):
+        row = attempts[method]
         outcome = board.outcomes[cohort.id, "CPU", LABELS[method]][key]
-        elapsed = f"{outcome.seconds:.3f} s" if outcome.seconds is not None else "no individual time"
+        elapsed = f"{outcome.seconds:.3f} s" if outcome.seconds is not None else "no launch"
         result = "valid hit" if outcome.valid else ("within 2 Å, failed checks" if outcome.near else "miss")
         if outcome.failure:
-            result += f" ({outcome.failure} failure)"
+            result += f" ({outcome.failure} failure, {row['failure_detail']})"
         rmsd = f"{outcome.rmsd:.3f} Å" if outcome.rmsd is not None else "no RMSD"
-        print(f"\n{LABELS[method]}   {result}   {rmsd}   {elapsed}")
+        slot = int(row["engine_order"]) + 1
+        print(f"\n{slot}. {LABELS[method]}   {result}   {rmsd}   {elapsed}   status {row['status']}")
         if outcome.failed_checks:
             print("Failed or unavailable checks:", ", ".join(outcome.failed_checks))
-        print(shlex.join(command(key, panel, bounds, method)))
+        if row["command_sha256"]:
+            print(shlex.join(command(key, panel, bounds, method)))
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("case", help="Registered case identifier, e.g. 5SAK_ZRY")
     parser.add_argument("--methods", choices=METHODS, nargs="+", default=METHODS)
+    parser.add_argument("--alternate-site", action="store_true", help="Show the largest-ligand Astex repeat")
     args = parser.parse_args()
     try:
-        show(args.case, args.methods)
+        show(args.case, args.methods, args.alternate_site)
     except ValueError as exc:
         parser.error(str(exc))
 

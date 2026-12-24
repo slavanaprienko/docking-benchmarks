@@ -11,7 +11,7 @@ import unittest
 from docking_benchmarks.cpu.audit import inventory_digest, portable_command
 from docking_benchmarks.cpu.launch import engine_command
 from docking_benchmarks.evaluate import AUDIT_FIELDS, FIELDS, save
-from docking_benchmarks.receipts import join_score
+from docking_benchmarks.receipts import join_score, receptor_content
 
 
 class Evidence(unittest.TestCase):
@@ -28,6 +28,19 @@ class Evidence(unittest.TestCase):
         self.assertIn("--no_gpu", a)
         self.assertIn("A/query.sdf", a)
         self.assertNotIn("one", " ".join(a))
+
+    def test_pdbqt_names_ignore_only_the_case_directory(self):
+        name = b"REMARK  Name = root/astex/inputs/AB_CD/protein.pdb\n"
+        atom = b"ATOM      1  O   ASN A   1      10.123   0.000   0.000   -0.314 OA\n"
+        source = name + atom + name
+        alt = source.replace(b"/astex/", b"/astex-sites/")
+        reference = receptor_content(source, "AB_CD")
+        self.assertEqual(reference, receptor_content(alt, "AB_CD"))
+        for other in (alt.replace(b"AB_CD", b"ZZ_ZZ"), alt.replace(b"123", b"124"),
+                      alt.replace(b"314", b"315"), alt + b"REMARK extra\n", alt[:-1],
+                      alt.replace(b"protein.pdb", b"protein-new.pdb")):
+            self.assertNotEqual(reference, receptor_content(other, "AB_CD"))
+        self.assertNotEqual(receptor_content(source, "ZZ_ZZ"), receptor_content(alt, "ZZ_ZZ"))
 
     def test_cannot_replace_an_attempt_or_its_clock(self):
         record = dict.fromkeys(FIELDS + AUDIT_FIELDS, "")

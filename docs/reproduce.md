@@ -15,13 +15,13 @@ The checker recomputes the geometric and physical hit flags from case records, v
 
 ## Inspect a case without installing the engines
 
-Look up an identifier in [the search boxes](../datasets/boxes.csv). This command displays the registered box, outcome and command for the two GNINA configurations.
+Find an identifier in the [case index](../datasets/metadata/entries.csv). This command displays the two PDB codes, box, CPU assignment, invocation and outcome for the two GNINA configurations.
 
 ```sh
 python3 -m docking_benchmarks.case 5SAK_ZRY --methods gnina ensemble
 ```
 
-The command lines are generated from the [same function](../docking_benchmarks/cpu/launch.py) that launches the CPU programs. They show relative filenames. The runner sets the thread count, CPU affinity, timeout and environment. Historical studies did not retain every original command line. The [audits](../results/audits/README.md) identify the calls checked against the original logs.
+The command lines are generated from the [same function](../docking_benchmarks/cpu/launch.py) that launches the CPU programs. They show relative filenames. The runner sets the thread count, CPU affinity, timeout and environment. The [single-host records](../results/matched/README.md) include a digest of every launched command. A separate [historical audit](../results/audits/README.md) covers the earlier work.
 
 ## Install the CPU tools
 
@@ -69,7 +69,7 @@ Move the worker output back to the evaluator. Use a fresh file for every evaluat
   --output work/example.csv
 ```
 
-The archived QuickVina result for this case was 0.345 Å and passed all 20 checks. Small numerical changes can affect rankings. The [case records](../results/records/cpu-original.csv) contain the unrounded values and individual flags. A one-case CSV is labeled `smoke` and cannot replace a full panel.
+Small numerical changes can affect rankings. The [case records](../results/matched/posebusters.csv) contain the unrounded values and individual flags. A one-case CSV is labeled `smoke` and cannot replace a full panel.
 
 ## Run a full panel
 
@@ -118,16 +118,17 @@ Supply one `CASE.sdf` file per registered case in the receptor frame. Each file 
 
 ```sh
 "$SCORE" -m docking_benchmarks.evaluate work/example --panel posebusters \
-  --answers work/pb-answers --predictions work/predictions --name candidate \
+  --answers work/pb-answers --predictions work/predictions --name candidate --corrected \
   --case 5SAK_ZRY --output work/candidate.csv
 ```
 
-For a full panel, remove `--case` from staging and scoring. The same [first-pose rule](protocol.md) applies to external files. This route has no execution receipts and reports no runtime. Keep the prediction directory and all inputs necessary to regenerate it.
+For a full panel, remove `--case` from staging and scoring. Use `--corrected` throughout, particularly for PoseX-CD. The same [first-pose rule](protocol.md) applies to external files. This route has no execution receipts and reports no runtime. Keep the prediction directory and all inputs necessary to regenerate it.
 
 For a complete panel, write the score file as `work/scores/posebusters.csv`. Use the name from `--name` to compare another method with GNINA default on those cases.
 
 ```sh
 python3 -m docking_benchmarks.compare work/scores --panels posebusters --method candidate
+python3 -m docking_benchmarks.compare work/scores --panels posebusters --method candidate --against vina
 ```
 
-See [Compare two runs](suite.md#compare-two-runs) for comparisons with all five CPU configurations.
+The optional `--against` selector accepts `vina`, `qvina2`, `gnina`, `ensemble` or `smina`. See [Compare two runs](suite.md#compare-two-runs) for comparisons covering all five CPU configurations.

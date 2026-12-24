@@ -1,0 +1,38 @@
+{
+  "astex-reverse": {
+    "id": "astex-reverse",
+    "title": "Astex reverse cross-docking",
+    "description": "The receptor now comes from the single native structure. Each case docks a query from an alternate bound structure.",
+    "expected_cases": 488,
+    "expected_groups": 53,
+    "protocol": "astex-reverse-pb044",
+    "metric": "joint-top1",
+    "geometry_cutoff": "le",
+    "group_label": "Receptor site",
+    "roster": {
+      "path": "datasets/companions/astex-reverse/roster.csv",
+      "case_column": "target",
+      "site_column": "site",
+      "group_column": "group"
+    },
+    "reference_cpu": "GNINA default"
+  },
+  "redocking": {
+    "id": "redocking",
+    "title": "PoseX-SD redocking",
+    "description": "A separate redocking set with crystal-centered boxes and no PDB entries shared with the main panels.",
+    "expected_cases": 352,
+    "expected_groups": 313,
+    "protocol": "redocking-pb044",
+    "metric": "joint-top1",
+    "geometry_cutoff": "le",
+    "group_label": "Protein group",
+    "roster": {
+      "path": "datasets/companions/redocking/roster.csv",
+      "case_column": "target",
+      "site_column": "site",
+      "group_column": "group"
+    },
+    "reference_cpu": "GNINA default"
+  }
+}

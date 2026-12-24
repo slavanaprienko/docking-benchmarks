@@ -1,56 +1,81 @@
 # Docking benchmarks
 
-How often does a docking program put its first pose in the right place, and how long does it take? This repository compares five CPU configurations on **2,772 known-pocket cases**. It includes the case lists, preparation code, a shared runner and scorer, and the individual measurements behind the tables.
+How often does a docking program get the first pose right, and how long does it take? We ran five CPU configurations on **3,612 receptor–ligand pairs**. One [runner](docking_benchmarks/run.py) gave them the same starting structures and search boxes. One [scorer](docking_benchmarks/evaluate.py) checked every first pose.
 
-## First-pose recovery and runtime
+## First-pose recovery and time
 
-A hit requires a symmetry-aware heavy-atom RMSD of **2 Å or less** and all **20 PoseBusters checks** on the same first pose, before any separate relaxation. Every failure counts as a miss.
+The main comparison covers **2,094 original cases** and **678 additional cross-docks**. A hit requires symmetry-aware heavy-atom RMSD **≤2 Å** and all **20 PoseBusters checks** on that pose before any separate relaxation. Timeouts, invalid outputs and other failures count as misses.
 
 <!-- BEGIN RESULTS -->
-| CPU configuration | Original | Original time | Added | Added time | All cases |
+| CPU configuration | Original | Added | Combined | Mean per call | Median |
 | --- | --- | --- | --- | --- | --- |
-| GNINA default | 796/2,094 (38.0%) | 108.31 s | 260/678 (38.3%) | 91.66 s | **1,056/2,772 (38.1%)** |
-| GNINA fast | 738/2,094 (35.2%) | 74.07 s | 232/678 (34.2%) | 64.85 s | **970/2,772 (35.0%)** |
-| smina | 503/2,094 (24.0%) | 85.85 s | 156/678 (23.0%) | 75.53 s | **659/2,772 (23.8%)** |
-| AutoDock Vina | 481/2,094 (23.0%) | 87.13 s | 159/678 (23.5%) | 84.35 s | **640/2,772 (23.1%)** |
-| QuickVina 2 | 478/2,094 (22.8%) | 45.04 s | 162/678 (23.9%) | 37.18 s | **640/2,772 (23.1%)** |
+| GNINA default | 800/2,094 (38.2%) | 263/678 (38.8%) | **1,063/2,772 (38.3%)** | 52.78 s | 45.41 s |
+| GNINA fast | 744/2,094 (35.5%) | 232/678 (34.2%) | **976/2,772 (35.2%)** | 36.63 s | 29.05 s |
+| smina | 514/2,094 (24.5%) | 161/678 (23.7%) | **675/2,772 (24.4%)** | 43.26 s | 30.58 s |
+| AutoDock Vina | 501/2,094 (23.9%) | 164/678 (24.2%) | **665/2,772 (24.0%)** | 53.18 s | 29.40 s |
+| QuickVina 2 | 482/2,094 (23.0%) | 162/678 (23.9%) | **644/2,772 (23.2%)** | 22.13 s | 18.91 s |
 
-Times are means per engine call on the same **1,631 original** and **673 added** cases for all five configurations. They include startup, search, output and timeouts. Shared file conversion and evaluation are separate. The original 463 PoseX cases lack complete timings, and some added cases failed conversion. They still count toward accuracy. [Timing by CPU and dataset](results/TIMING.md).
+One AMD EPYC 9575F host ran every configuration. Times cover the same 2,766 cases for all five, including process startup, search, output and timeouts. A conversion failure counts as a miss. If one method cannot launch, we exclude that case from all five timing means. [Time by dataset, conversion costs and wall time](results/TIMING.md).
+
+## Results by dataset
+
+Expanded rows include the original cases. The last two rows are separate studies, outside the 2,772-case total. Bold marks the highest valid recovery rate in a row.
+
+| Panel | Dataset | Cases | GNINA default | GNINA fast | smina | AutoDock Vina | QuickVina 2 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Original | Astex Non-native | 1,112 | **31.0%** | 26.9% | 16.8% | 15.5% | 16.0% |
+| Original | PoseX-CD human | 463 | **43.2%** | 41.5% | 27.0% | 28.9% | 27.2% |
+| Original | PoseBusters v2 | 308 | **64.6%** | **64.6%** | 51.3% | 51.6% | 46.8% |
+| Original | Wierbowski | 178 | **24.7%** | 23.6% | 18.5% | 13.5% | 13.5% |
+| Original | Tide | 33 | **36.4%** | **36.4%** | 33.3% | **36.4%** | 30.3% |
+| Expanded | PoseX-CD all species | 926 | **42.3%** | 38.8% | 26.3% | 27.9% | 26.6% |
+| Expanded | Wierbowski | 356 | **27.0%** | 25.0% | 16.6% | 14.6% | 14.6% |
+| Expanded | Tide | 70 | **44.3%** | 42.9% | 38.6% | 34.3% | 34.3% |
+| Companion | Astex reverse | 488 | **40.8%** | 33.6% | 21.9% | 21.3% | 21.3% |
+| Companion | PoseX-SD | 352 | **48.0%** | 43.2% | 38.1% | 34.4% | 34.9% |
+
+[Original and added cases](results/CPU.md) · [Expanded results and intervals](results/EXPANDED_CPU.md) · [Companion studies](results/COMPANIONS.md) · [Recorded failures](results/FAILURES.md)
 <!-- END RESULTS -->
 
-[Results by dataset](results/OVERVIEW.md) · [Group comparisons](results/EXPANDED_CPU.md) · [Six GPU workflows on PoseX](results/GPU.md) · [Corrections](results/CORRECTIONS.md) · [Input checks](results/QUALITY.md) · [Scoring replay](results/REPLAY.md)
+## What the larger samples tell us
 
-## What the expansion adds
+Three cross-docking panels grew from **674 to 1,352 cases** in total. [PoseX-CD](docs/posex.md) adds 162 human and 301 nonhuman cases. [Wierbowski](datasets/added/README.md) adds 178 pairs from the source collection. [Tide](docs/tide.md) adds 37 cases using older receptor structures and newer experimental ligands.
 
-The original panels contain 2,094 cases. The **678 additional cross-docks** more than double the combined size of the three panels that grew, from 674 to 1,352 cases. The original, added and combined columns stay separate so a change in the case mix is visible.
+Related cases can share a protein, so doubling a panel need not double its statistical power. We resample whole receptor groups when comparing two methods. [Original and expanded intervals](results/EXPANDED_CPU.md#how-much-did-the-comparisons-narrow) show how precision changed. Each case has equal weight in the combined rate.
 
-| Dataset | Original | Added | Total | What changed |
-| --- | ---: | ---: | ---: | --- |
-| [Astex Non-native](datasets/original/README.md#astex-non-native) | 1,112 | 0 | 1,112 | Full set of alternate structures for 65 query complexes, including 235 apo receptors |
-| [PoseX-CD](docs/posex.md) | 463 | 463 | 926 | 162 more human and 301 nonhuman cases. Receptor groups grew from 38 to 83 |
-| [PoseBusters v2](docs/prepare-original.md) | 308 | 0 | 308 | The full redocking control stays fixed |
-| [Wierbowski](datasets/original/README.md#wierbowski) | 178 | 178 | 356 | The GNINA generalization subset plus more pairs from the source collection, covering 86 pockets in total |
-| [Tide](docs/tide.md) | 33 | 37 | 70 | Earlier receptors paired with later structures. Human targets grew from 33 to 49 |
+The full Astex Non-native and PoseBusters v2 sets stay intact. Two [companion panels](datasets/companions/README.md) add **840 cases**. Reversing 488 Astex pairs tests different query ligands at 53 existing sites. A separate set of 352 PoseX self-docks tests redocking in the ligand’s own receptor, with no PDB entries shared with the main panels.
 
-Two [companion panels](datasets/companions/README.md) supply **840 more test cases**. The 488 reverse Astex pairs vary the ligand at 53 existing sites. The 352 disjoint redocking cases come from PoseX self-docking. Both have separate rosters and are outside the 2,772-case total.
+## What the programs received
 
-Several cases can share a receptor or a chemical series. The [before-and-after intervals](results/EXPANDED_CPU.md#how-much-did-the-comparisons-narrow) keep related cases together when resampling. The pooled rate gives every case one vote, so Astex contributes more than Tide. Use the per-dataset results when choosing a protocol.
+For each case we supplied the same receptor, query conformer and box coordinates. GNINA and smina read PDB and SDF files. Vina and QuickVina shared a PDBQT conversion. Each call used one pinned CPU thread, seed 17, exhaustiveness 8, up to nine outputs and a 300-second limit. The experimental query pose stayed off the worker throughout docking.
 
-## What each engine sees
+The box usually comes from a different molecule bound to the receptor. Astex apo cases use matched protein residues. Both redocking panels use the experimental ligand’s center. These are [known-pocket tests](docs/protocol.md). The [six archived GPU workflows](results/GPU.md) used different site representations and batch timing, so they have a separate table.
 
-For each case the CPU runner uses the same receptor, query starting conformer and box for every configuration. A separately bound molecule usually defines the box. The worker gets the box coordinates. The experimental query pose stays with the evaluator.
+## Check the result or run your own comparison
 
-There are two exceptions to how the box is defined. Astex apo cases use matched pocket residues identified from a native structure. PoseBusters tests redocking into the ligand’s own receptor with a crystal-centered box. [The protocol](docs/protocol.md) covers engine-specific conversion, pocket alignment and timing. The GPU study uses a separate batch clock.
-
-## Reproduce a result
-
-With Python 3.11 or newer, inspect a case and verify the published tables using only the standard library. The case command shows the box, CPU settings, RMSD, physical checks and available timing. Choose any ID from the [list of search boxes](datasets/boxes.csv).
+Python 3.11 or newer can check the evidence, rebuild the tables and show the command and result for any case. No molecular software or downloads are needed for these checks.
 
 ```sh
-python3 -m docking_benchmarks.case 5SAK_ZRY
 bash benchmark.sh check
+python3 -m docking_benchmarks.case 5SAK_ZRY
 ```
 
-To run docking, follow the [one-case example](docs/reproduce.md). The [benchmark script](benchmark.sh) runs all five configurations on the eight main panels and two companion studies. Preview the CPU commands with `PREVIEW=1 WORKERS=32 bash benchmark.sh dock all`. The [full instructions](docs/suite.md) separate preparation, docking and evaluation. You can also [score predictions from another program](docs/reproduce.md#score-your-own-predictions). Download the coordinate archives from the [data providers](datasets/README.md) under their terms.
+To run docking, [install the pinned Linux tools](docs/reproduce.md#install-the-cpu-tools). Try [one case](docs/reproduce.md) or run all five methods on the original PoseX panel with the following commands.
 
-The [correction log](results/CORRECTIONS.md) pairs the [archived measurements](results/ARCHIVE.md) with the revised ones. It covers four repaired inputs and a reader fix for 18 predictions. No case was dropped.
+```bash
+bash benchmark.sh prepare posex
+WORKERS=4 bash benchmark.sh dock posex
+WORKERS=4 bash benchmark.sh score posex
+python3 -m docking_benchmarks.compare work/scores --panels posex
+```
+
+The [full procedure](docs/suite.md) covers all panels and how to send only docking inputs to a separate machine. You can also [score another program’s predictions](docs/reproduce.md#score-your-own-predictions). Obtain structure files from the [data providers](datasets/README.md) under their terms.
+
+## Audit trail
+
+- [Case records and commands](results/matched/README.md) include input and prediction fingerprints, execution times, exit codes, RMSDs and every physical check.
+- [Dataset checks](results/QUALITY.md) cover all 3,612 cases. The [one-input comparison](results/UNIQUE.md) keeps 3,599 cases after setting aside retired PDB entries and repeated inputs. A [second Astex site rule](results/SITES.md) changes 16 boxes. It leaves the main table intact.
+- [Corrections](results/CORRECTIONS.md) cover four repaired inputs and a reader fix for 18 saved predictions. No case was dropped.
+- [Repeated docking](results/REPEAT.md), [rescoring saved poses](results/REPLAY.md) and [aromatic ring symmetry](results/GEOMETRY.md) measure different sources of variation.
+
+[All results](results/README.md) · [Data and selection rules](datasets/README.md) · [Reproduction guides](docs/README.md)

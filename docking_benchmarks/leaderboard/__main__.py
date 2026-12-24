@@ -5,7 +5,7 @@ from pathlib import Path
 
 from .integrity import verify
 from .model import Leaderboard, REGISTRY, ROOT
-from .corrections import corrected
+from .matched import published
 from .report import generate, headline
 
 
@@ -19,7 +19,8 @@ def main():
     output = args.output or args.root / "results"
     board = Leaderboard(args.root, args.registry)
     verify(board)
-    documents = generate(board)
+    current = published(board)
+    documents = generate(board, current)
     if not args.output:
         readme = args.root / "README.md"
         start, end = "<!-- BEGIN RESULTS -->", "<!-- END RESULTS -->"
@@ -27,7 +28,7 @@ def main():
         if text.count(start) != 1 or text.count(end) != 1 or text.index(start) >= text.index(end):
             parser.error("README needs one results section")
         prefix, suffix = text.split(start)[0], text.split(end)[1]
-        block = headline(corrected(board))
+        block = headline(current)
         documents["../README.md"] = f"{prefix}{start}\n{block}\n{end}{suffix}"
     if args.check:
         stale = [name for name, content in documents.items() if not (output / name).is_file() or (output / name).read_text() != content]

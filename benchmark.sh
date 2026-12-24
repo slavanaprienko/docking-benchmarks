@@ -46,6 +46,7 @@ case "$phase" in
     [[ $# == 1 ]] || { usage >&2; exit 2; }
     step python3 -S -m docking_benchmarks.leaderboard --check
     step python3 -S -m unittest docking_benchmarks.leaderboard.test_leaderboard \
+      docking_benchmarks.leaderboard.test_study \
       docking_benchmarks.test_workflow docking_benchmarks.test_bundle \
       docking_benchmarks.quality.test_quality.DiagnosticsTest
     exit 0 ;;

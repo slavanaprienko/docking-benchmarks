@@ -29,13 +29,13 @@ Columns one and three of the source list identify the receptor and its marker. C
 
 ## PoseBusters v2, Tide and PoseX
 
-- **PoseBusters v2** uses the [308 identifiers](posebusters-v2-ids.txt) with the supplied receptor, reference ligand and independent starting conformer. This is the only redocking panel.
+- **PoseBusters v2** uses the [308 identifiers](posebusters-v2-ids.txt) with the supplied receptor, reference ligand and independent starting conformer. This is the redocking control among the original panels. The [companion](../companions/README.md) uses a separate source.
 - **Tide 2026** uses [one selected pair per human target](tide/ledger.csv). The PDB Chemical Component Dictionary supplies the query graph and ideal coordinates. See the [temporal selection and alignment rules](../../docs/tide.md).
-- **PoseX-CD** uses the [independent-pocket protocol](../../docs/posex.md) on 463 human cases. The receptor-bound marker defines the site once per receptor. The two CPU GNINA runs used the same cases and evaluation as the other CPU baselines. Their invocation timings are separate from the original batch measurements.
+- **PoseX-CD** uses the [independent-pocket protocol](../../docs/posex.md) on 463 human cases. The receptor-bound marker defines the site once per receptor. All five CPU configurations used the same starting structures, box dimensions and evaluator.
 
 ## Per-case records
 
-[CPU outcomes](../../results/records/cpu-original.csv) contain the five CPU configurations on Astex, Wierbowski, Tide and PoseBusters, plus both CPU GNINA configurations on PoseX. [Independent-pocket outcomes](../../results/records/posex-independent.csv) supply PoseX results for the three other CPU engines and six GPU configurations. The [leaderboard](../../results/README.md) joins those files with the three added cohorts.
+The [single-host results](../../results/matched/README.md) cover every CPU configuration, including PoseX. The [earlier CPU files](../../results/records/cpu-original.csv) and [archived PoseX workflows](../../results/records/posex-independent.csv) remain available for [repeat comparisons](../../results/REPEAT.md).
 
 In CPU outcome files, `ensemble` denotes GNINA default, `gnina` denotes GNINA fast, and `qvina2` denotes QuickVina 2. See the [timing table](../../results/TIMING.md) for processor-specific timings and the number of timed calls.
 
