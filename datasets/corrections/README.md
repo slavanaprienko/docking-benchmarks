@@ -18,6 +18,8 @@ The [repair script](../../docking_benchmarks/repair.py) checks the original file
 
 `w1975` failed both attempts to generate a starting conformer in the original preparation. The repair first discards the source conformer and constructs the query from its canonical isomeric SMILES. It embeds the heavy atoms with ETKDGv3 using seed 17. Reading the result back and assigning stereochemistry from 3D must reproduce the original isomeric graph. All five configurations receive the same new input. All five programs produced a first pose. Their RMSDs ranged from 5.49 to 7.43 Å, so all five remain misses. The internal energy check also failed for all five.
 
+RDKit 2023.09.5 on ARM64 generated this start. The same seed produced a different conformer on Linux x86-64. The [35 generated positions](w1975-start.json) are the ETKDG coordinates without an atomic graph or experimental positions. The [repair code](../../docking_benchmarks/repair.py) discards the source conformer, verifies the hash of the canonical isomeric SMILES, restores those positions, checks stereochemistry from 3D and requires the exact registered file hash. The `embed_heavy` function retains the generation recipe.
+
 ## Recreate the four reruns
 
 Use the [CPU environment](../../docs/reproduce.md#install-the-cpu-tools), [original Astex preparation](../../docs/prepare-original.md) and [Wierbowski archive](../README.md). Keep the original inputs and results intact.

@@ -2,6 +2,7 @@
 
 import argparse
 import csv
+from hashlib import sha256
 import json
 from pathlib import Path
 import shutil
@@ -49,6 +50,33 @@ def embed_heavy(smiles):
     return block
 
 
+def registered_start(smiles):
+    """Restore a synthetic, seeded ETKDGv3 start independently of the build's floating point behavior."""
+    from rdkit import Chem
+    from .fingerprints import hashes
+
+    pin = json.loads((DATA / "corrections/w1975-start.json").read_text())
+    if (pin["case"], pin["method"], pin["seed"], pin["isomeric_smiles_sha256"]) != (
+            WIERBOWSKI, "ETKDGv3", 17, sha256(smiles.encode()).hexdigest()):
+        raise ValueError("Unexpected source graph for the generated starting coordinates")
+    ligand = Chem.MolFromSmiles(smiles)
+    points = pin["generated_xyz_angstrom"]
+    if ligand is None or len(points) != ligand.GetNumAtoms():
+        raise ValueError("Starting conformer does not match the registered atom count")
+    conf = Chem.Conformer(len(points))
+    for index, point in enumerate(points):
+        conf.SetAtomPosition(index, point)
+    ligand.AddConformer(conf)
+    block = Chem.MolToMolBlock(ligand)
+    if sha256(block.encode()).hexdigest() != hashes("repairs")[f"inputs/{WIERBOWSKI}/query.sdf"]:
+        raise ValueError("Restored SDF does not match the registered start")
+    restored = Chem.MolFromMolBlock(block)
+    Chem.AssignStereochemistryFrom3D(restored, replaceExistingTags=True)
+    if Chem.MolToSmiles(restored, isomericSmiles=True) != smiles:
+        raise ValueError("Restored start changed stereochemistry")
+    return block
+
+
 def repair_wierbowski(archive, dest, answer):
     from rdkit import Chem
     from docking_benchmarks.site import site_box
@@ -61,7 +89,7 @@ def repair_wierbowski(archive, dest, answer):
         reference = Chem.SDMolSupplier(str(truth))[0]
         reference.RemoveAllConformers()
         smiles = Chem.MolToSmiles(reference, isomericSmiles=True)
-        (dest / "query.sdf").write_text(embed_heavy(smiles))
+        (dest / "query.sdf").write_text(registered_start(smiles))
         shutil.copyfile(source / row["protein_file"], dest / "protein.pdb")
         shutil.copyfile(source / row["site_file"], dest / "site.sdf")
         (dest / "box.json").write_text(json.dumps(site_box(dest / "site.sdf")))
@@ -69,12 +97,15 @@ def repair_wierbowski(archive, dest, answer):
 
 
 def prepare(astex, answers, archive, output):
+    if (astex is None) != (answers is None) or (astex is None and archive is None):
+        raise ValueError("Supply both Astex directories, the Wierbowski archive, or all three")
+    cases = (list(ASTEX) if astex is not None else []) + ([WIERBOWSKI] if archive is not None else [])
     if output.exists():
         raise ValueError("Use a new directory to preserve the original panel")
     with (DATA / "original/frozen-inputs.csv").open() as stream:
         frozen = {r["target"]: r for r in csv.DictReader(stream) if r["panel"] == "astex"}
     inference = output / "inference"
-    for case in [*ASTEX, WIERBOWSKI]:
+    for case in cases:
         dest = inference / "inputs" / case
         truth = output / "answers" / case
         dest.mkdir(parents=True)
@@ -93,16 +124,16 @@ def prepare(astex, answers, archive, output):
     with (inference / "roster.csv").open("w", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(("target", "status"))
-        writer.writerows((key, "included") for key in [*ASTEX, WIERBOWSKI])
+        writer.writerows((key, "included") for key in cases)
     fingerprints = {str(p.relative_to(inference)): digest(p) for p in sorted(inference.rglob("*")) if p.is_file()}
     (output / "input-manifest.json").write_text(json.dumps(fingerprints, indent=2) + "\n")
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--astex", required=True, type=Path)
-    parser.add_argument("--astex-answers", required=True, type=Path)
-    parser.add_argument("--archive", required=True, type=Path, help="Original crossdocked_ds_data.tar.gz")
+    parser.add_argument("--astex", type=Path)
+    parser.add_argument("--astex-answers", type=Path)
+    parser.add_argument("--archive", type=Path, help="Original crossdocked_ds_data.tar.gz")
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     prepare(args.astex, args.astex_answers, args.archive, args.output)

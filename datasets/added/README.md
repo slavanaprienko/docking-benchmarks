@@ -41,12 +41,12 @@ To reproduce metadata selection, use the immutable registration and original ros
 
 ## Prepare the inputs
 
-Use Python 3.12 with RDKit 2023.9.5, Gemmi 0.7.5, NumPy 1.26.4 and SciPy 1.13.1. Wierbowski preparation consumes the pinned [published aligned archive](https://bits.csb.pitt.edu/files/gnina1.0_paper/crossdocked_ds_data.tar.gz). Copy its selection files to a working directory before preparation.
+Set `RUN` and `SCORE` with the [Linux installer](../../docs/reproduce.md#install-the-cpu-tools). Use `SCORE` for the added Wierbowski starts. They require the Linux RDKit 2024.09.1 build, while the original Wierbowski panel uses `RUN` with RDKit 2023.09.5. Using one version for both changes the starting coordinates even with the same ETKDG seed. Wierbowski preparation consumes the pinned [published aligned archive](https://bits.csb.pitt.edu/files/gnina1.0_paper/crossdocked_ds_data.tar.gz). Copy its selection files to a working directory before preparation.
 
 ```sh
 mkdir -p build/expanded/wierbowski
 cp datasets/added/wierbowski/{selection.json,candidates.csv} build/expanded/wierbowski/
-"$RUN" -m docking_benchmarks.cpu.wierbowski prepare \
+"$SCORE" -m docking_benchmarks.cpu.wierbowski prepare \
   --archive sources/crossdocked_ds_data.tar.gz --output build/expanded/wierbowski
 ```
 
@@ -59,13 +59,14 @@ Prepare PoseX from its [published processed and source mmCIF ZIP archives](https
   --output build/expanded/posex --count 463
 ```
 
-Tide uses the frozen candidate metadata and fetches the specified RCSB structures and CCD definitions.
+Tide uses the frozen candidate metadata and fetches the specified RCSB structures and CCD definitions. The last command restores the registered SDF bond assignments for `9WFK_A1MBJ` and `9WGT_A1MBK`. It accepts changes only between single and double bonds. Atom identities, positions and stereochemical fields must stay fixed and the final file must match the registered hash.
 
 ```sh
 "$RUN" -m docking_benchmarks.tide.prepare_expansion \
   --roster datasets/added/tide/candidate-roster.json \
   --data build/tide-raw --output build/expanded/tide \
   --answers build/tide-answers --fetch
+"$SCORE" -m docking_benchmarks.tide.serialize --inputs build/expanded/tide --answers build/tide-answers
 ```
 
 ## Run and score

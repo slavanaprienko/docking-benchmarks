@@ -12,16 +12,34 @@ from .fingerprints import ENGINE_FILES
 from .run import digest
 
 
+def registered_box(path, coords):
+    """Normalize last-bit apo alignment differences only after checking the reconstructed bounds."""
+    actual = json.loads(path.read_text())
+
+    def normalized(values):
+        return [[round(float(x), 8) for x in v] for v in values]
+
+    if normalized(coords) != normalized(actual):
+        raise ValueError("Recomputed Astex search box differs from the registered bounds")
+    return json.dumps(coords)
+
+
 def stage(root, panel, output, case=None, repairs=None):
+    from docking_benchmarks.case import boxes
+    from docking_benchmarks.repair import ASTEX, WIERBOWSKI
+
     rows = validate_roster(root, panel, case, require_marker=True)
     replacements = set()
     if repairs:
         if panel not in ("astex", "wierbowski-added"):
             raise ValueError(f"No input repairs for {panel}")
-        replacements = {r["target"] for r in validate_roster(repairs, "repairs", require_marker=True)}
+        replacements = set(ASTEX) if panel == "astex" else {WIERBOWSKI}
+        for key in replacements:
+            validate_roster(repairs, "repairs", key, require_marker=True)
         for row in rows:
             if row["target"] in replacements:
                 row["status"] = "included"
+    bounds = boxes() if panel == "astex" else {}
     if output.exists():
         raise ValueError("Use an empty destination path that does not already exist")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -42,7 +60,10 @@ def stage(root, panel, output, case=None, repairs=None):
                 for name in ENGINE_FILES:
                     path = relative / name
                     source = repairs if key in replacements else root
-                    shutil.copyfile(source / path, dest / path)
+                    if name == "box.json" and panel == "astex" and row["occupied"] == "0":
+                        (dest / path).write_text(registered_box(source / path, bounds[key][1]))
+                    else:
+                        shutil.copyfile(source / path, dest / path)
                     manifest[path.as_posix()] = digest(dest / path)
         manifest["roster.csv"] = digest(dest / "roster.csv")
         settings = {"panel": panel, "preparation": "posex" if panel.startswith("posex") else "standard",

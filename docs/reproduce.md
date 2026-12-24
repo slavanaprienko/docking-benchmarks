@@ -1,6 +1,6 @@
 # Reproduce the CPU comparison
 
-Start with one case. The example uses the first PoseBusters v2 entry, `5SAK_ZRY`, so it needs one source archive. The [full suite](suite.md) uses the same runner and evaluator.
+Start with one case. The example uses the first PoseBusters v2 entry, `5SAK_ZRY`, so it needs one source archive. The [suite script](suite.md) uses the same runner and evaluator for any panel or all ten.
 
 ## Verify the published tables
 
@@ -73,6 +73,16 @@ The archived QuickVina result for this case was 0.345 Å and passed all 20 check
 
 ## Run a full panel
 
+For the current CPU protocol, select a [panel name](suite.md#run-one-panel) and run all three stages with the same name. For example, these commands reproduce the added Wierbowski panel including the repaired case. This panel requires no manual downloads.
+
+```bash
+bash benchmark.sh prepare wierbowski-added
+WORKERS=4 bash benchmark.sh dock wierbowski-added
+WORKERS=4 bash benchmark.sh score wierbowski-added
+```
+
+### Manual commands
+
 Prepare the panel in the table below. The paths in each row refer to the outputs of the linked preparation commands. Staging checks the case IDs, preparation statuses and file fingerprints. The runner reads the panel's preparation setting directly.
 
 | Panel argument | Prepared root | Evaluator answers | Preparation |
@@ -83,7 +93,7 @@ Prepare the panel in the table below. The paths in each row refer to the outputs
 | `posex` | `build/posex-original` | `sources/posex_set.zip` | [PoseX](posex.md#reproduce-the-original-inputs) |
 | `tide` | `build/tide` | `build/tide/answers` | [Tide](tide.md) |
 | `posex-added` | `build/expanded/posex` | `sources/posex_set.zip` | [Added PoseX](../datasets/added/README.md) |
-| `wierbowski-added` | `build/expanded/wierbowski` | `build/expanded/wierbowski/answers` | [Added Wierbowski](../datasets/added/README.md) |
+| `wierbowski-added` | `build/expanded/wierbowski` | `work/wierbowski-added-answers` with the [repair](suite.md#prepare-the-eight-panels) | [Added Wierbowski](../datasets/added/README.md) |
 | `tide-added` | `build/expanded/tide` | `build/tide-answers` | [Added Tide](../datasets/added/README.md) |
 | `repairs` | `work/repairs/inference` | `work/repairs/answers` | [Corrected inputs](../datasets/corrections/README.md) |
 

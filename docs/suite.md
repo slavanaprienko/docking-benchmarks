@@ -2,6 +2,27 @@
 
 Start with the [one-case test](reproduce.md). These commands use Bash and the same three variables, `PREFIX`, `RUN` and `SCORE`. The five programs share one CPU runner and one evaluation rule. The GPU results come from a separate study.
 
+## Run one panel
+
+Use a fresh checkout and [install the tools](reproduce.md#install-the-cpu-tools). Every panel has the same three commands. Here is the 463-case original PoseX comparison on four CPU lanes.
+
+```bash
+bash benchmark.sh prepare posex
+WORKERS=4 bash benchmark.sh dock posex
+WORKERS=4 bash benchmark.sh score posex
+python3 -m docking_benchmarks.compare work/scores --panels posex
+```
+
+Use one name throughout a run. Only the two Astex panels require manual downloads.
+
+| Dataset | Original | Added or companion |
+|---|---|---|
+| PoseX cross-docking | `posex` | `posex-added` |
+| Wierbowski | `wierbowski` | `wierbowski-added` |
+| Tide | `tide` | `tide-added` |
+| Astex Non-native | `astex` | `astex-reverse`, a separate direction |
+| Redocking | `posebusters` | `redocking`, a separate PoseX sample |
+
 ## One script for the full study
 
 The [entry point](../benchmark.sh) accepts `main` for the original and added panels (2,772 cases), `companions` for the two [additional studies](../datasets/companions/README.md) (840 cases), or `all`. It does not rent compute. Set `PREVIEW=1` to print the commands without downloading, preparing, running or writing anything.
@@ -23,6 +44,8 @@ WORKERS=32 bash benchmark.sh score all
 2. **Dock** on the CPU host. Give it the same code, the installed tools and only `work/inputs` from preparation. The runner uses one logical CPU per case. Pick a lane count appropriate to the host. The default is one.
 3. **Score** back on the data machine after copying `work/runs` and `work/bootstrap.json` from the CPU host. The scorer records every case in `work/scores`. The auditor checks the commands and outputs and saves portable records under `work/evidence`.
 
+The script uses the [registered software versions](../environments/README.md) for each step. The original and added Wierbowski panels require different RDKit builds for their starting conformers. The Tide expansion also requires the later SDF writer. Both interpreters are installed by the same bootstrap command.
+
 The rest of this page gives the individual commands for the main panels. Use these for inspection or a partial rerun. A fresh preparation or score pass needs new output paths. Do not run preparation twice in the same workspace.
 
 ## Prepare the eight panels
@@ -36,7 +59,7 @@ python3 -m docking_benchmarks.sources astex
 
 Use the documented output directories for [Astex, PoseBusters and Wierbowski](prepare-original.md), [PoseX](posex.md#reproduce-the-original-inputs), [Tide](tide.md#prepare-the-panel) and the [three additional panels](../datasets/added/README.md#prepare-the-inputs). The Tide commands fetch their own PDB records.
 
-The next command writes the four [repaired inputs](../datasets/corrections/README.md) to a new directory. Run it once. Only Astex and the additional Wierbowski panel need the `--repairs` argument. Staging checks the original inputs before copying the four verified replacements.
+The manual path below combines the repairs in one directory. The script keeps a separate repair directory per panel so Wierbowski can run without the Astex downloads. The next command writes the four [repaired inputs](../datasets/corrections/README.md) to a new directory. Run it once. Only Astex and the additional Wierbowski panel need the `--repairs` argument. Staging checks the original inputs before copying the four verified replacements.
 
 ```bash
 set -euo pipefail

@@ -47,6 +47,49 @@ class ThreeStages(unittest.TestCase):
             self.assertLess(mkdir, copy)
             self.assertLess(copy, prep)
 
+    def test_one_panel_does_not_request_unrelated_sources(self):
+        for panel in (*SUITE, *PANELS):
+            with self.subTest(panel=panel):
+                prepare = self.plan("prepare", panel)
+                archives = [cmd for cmd in prepare if "docking_benchmarks.sources" in cmd]
+                self.assertEqual(any("astex" in cmd for cmd in archives), panel.startswith("astex"))
+                self.assertEqual([cmd[3] for cmd in prepare if "docking_benchmarks.stage" in cmd], [panel])
+                dock = [cmd for cmd in self.plan("dock", panel) if "docking_benchmarks.run" in cmd]
+                self.assertEqual(len(dock), 1)
+                self.assertNotIn("--suite", dock[0])
+                self.assertEqual(dock[0][3], f"work/inputs/{panel}")
+                scores = [cmd for cmd in self.plan("score", panel) if "docking_benchmarks.evaluate" in cmd]
+                self.assertEqual([cmd[cmd.index("--panel") + 1] for cmd in scores], [panel])
+
+    def test_registered_environments_for_conformer_generation(self):
+        commands = self.plan("prepare")
+        calls = {cmd[2]: cmd[0] for cmd in commands if len(cmd) > 2 and cmd[1] == "-m"}
+        self.assertEqual(calls["docking_benchmarks.original.wierbowski"], "tool directory/python/bin/python")
+        for name in ("docking_benchmarks.cpu.wierbowski", "docking_benchmarks.tide.serialize"):
+            self.assertEqual(calls[name], "tool directory/evaluator/bin/python")
+
+    def test_registered_box_rounding_rejects_actual_changes(self):
+        from .stage import registered_box
+        import json
+
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "box.json"
+            expected = [[1.1, 2.2, -3.3], [20, 20, 20]]
+            path.write_text(json.dumps([[1.09999999999999, 2.2, -3.3], [20, 20, 20]]))
+            self.assertEqual(registered_box(path, expected), json.dumps(expected))
+            path.write_text(json.dumps([[1.101, 2.2, -3.3], [20, 20, 20]]))
+            with self.assertRaisesRegex(ValueError, "bounds"):
+                registered_box(path, expected)
+
+    def test_bond_writer_does_not_admit_other_changes(self):
+        from .tide.serialize import same_except_bonds
+        left = b"default\nformat\n\nheader\natom1\natom2\n  1  2  1  0\nM  END\n"
+        right = left.replace(b"  2  1  0", b"  2  2  0")
+        self.assertTrue(same_except_bonds(left, right, 2, 1))
+        for edit in (b"  1  2  3  0", b"  1  2  1  6", b"  2  1  1  0"):
+            self.assertFalse(same_except_bonds(left, left.replace(b"  1  2  1  0", edit), 2, 1))
+        self.assertFalse(same_except_bonds(left, right.replace(b"atom2", b"atom3"), 2, 1))
+
     def test_docking_uses_only_staged_files(self):
         commands = self.plan("dock")
         runs = [cmd for cmd in commands if "docking_benchmarks.run" in cmd]

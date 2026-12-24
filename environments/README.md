@@ -6,7 +6,15 @@ The [installer](../docking_benchmarks/cpu/bootstrap.sh) targets x86-64 Linux. Th
 | --- | --- | --- |
 | Prepare inputs and launch programs | [Preparation](preparation-linux-64.txt) | Python 3.12 plus the installer's pinned pip packages, including RDKit 2023.09.5, Meeko 0.6.1 and Gemmi 0.7.5 |
 | Run smina and convert receptor files | [Comparators](comparators-linux-64.txt) | smina 2020.12.10 and Open Babel |
-| Score predictions | [Scoring](scoring-linux-64.txt) | Python 3.11, PoseBusters 0.4.4, RDKit 2024.09.1, NumPy 1.26.4, pandas 2.2.3 and PyMOL 3.0.0 |
+| Score predictions and reproduce two preparation steps | [Scoring](scoring-linux-64.txt) | Python 3.11, PoseBusters 0.4.4, RDKit 2024.09.1, NumPy 1.26.4, pandas 2.2.3 and PyMOL 3.0.0 |
+
+## Reconstructing the exact starts
+
+The [suite script](../benchmark.sh) picks the interpreter per step. Original Wierbowski starts reproduce under the Linux preparation build of RDKit 2023.09.5. The 177 initial starts in the added Wierbowski set reproduce under the Linux scoring build of RDKit 2024.09.1. The remaining case uses the [registered generated conformer](../datasets/corrections/README.md#one-wierbowski-query). The Tide expansion uses the later SDF writer to recover two aromatic ring assignments. These choices reproduce the files used by the docking programs.
+
+The [stager](../docking_benchmarks/stage.py) checks the recomputed Astex apo box at eight decimal places before writing the registered center and side lengths. This removes platform-dependent rounding from the command line. Changes beyond the stated precision fail verification.
+
+## Scoring only
 
 For scoring alone, use an existing micromamba installation. Run the command from the repository root.
 
