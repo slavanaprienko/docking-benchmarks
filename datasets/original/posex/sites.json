@@ -1,0 +1,1154 @@
+{
+  "8PQ9": {
+    "component": "9JI",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 99,
+    "fit_rmsd": 0.002816705956941708,
+    "scope": "assembly",
+    "sha256": "8223c6838cf2bfd7fcb9c89b4ae3383bf3a3954b319d2f9eb1531bb256ee4753"
+  },
+  "8BM8": {
+    "component": "QT1",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 112,
+    "fit_rmsd": 0.01085916064415037,
+    "scope": "assembly",
+    "sha256": "b98ff71124899ce75236cbbf57dab03a4445e96fad7e81f690317b28959ff227"
+  },
+  "7FUQ": {
+    "component": "YUF",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 84,
+    "fit_rmsd": 0.0004971005344575336,
+    "scope": "assembly",
+    "sha256": "2c568113464662acf42ffa8321a6351d71e698e3f69b5ab96db918118109a23e"
+  },
+  "7BC9": {
+    "component": "UR4",
+    "chain": "A",
+    "residue": "509",
+    "contacts": 58,
+    "fit_rmsd": 0.0005053531300955095,
+    "scope": "assembly",
+    "sha256": "39b15175293331f0fc61d9e713f16bb6cf228be535a9b5b0375f37fbf341cb48"
+  },
+  "8SIX": {
+    "component": "ZXP",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 78,
+    "fit_rmsd": 0.0005043304335071378,
+    "scope": "assembly",
+    "sha256": "512bced82aaec77d80e88dcad364f5232c0ead717576aaa4c36662f160354d29"
+  },
+  "8V6W": {
+    "component": "YHE",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 72,
+    "fit_rmsd": 7.353923637356117e-15,
+    "scope": "assembly",
+    "sha256": "99f8121c3aebc709566c2d92d178725c2e8bed96a99c48440bf97e346bd53583"
+  },
+  "8E80": {
+    "component": "UUF",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 66,
+    "fit_rmsd": 8.739904077848187e-15,
+    "scope": "assembly",
+    "sha256": "c59d50a575e350cff33c385f1722caddfeb3ef75eb8539e9865efb989f08a574"
+  },
+  "7SI4": {
+    "component": "9JL",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 92,
+    "fit_rmsd": 0.0009715061321832583,
+    "scope": "assembly",
+    "sha256": "724bba47ada1df712b85edefab40b77b6428cb395ebc4a1a290141135c696545"
+  },
+  "7FUB": {
+    "component": "YQ3",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 86,
+    "fit_rmsd": 0.0004992292613645267,
+    "scope": "assembly",
+    "sha256": "7aa5ec8e48abb0133409930fa3a233291b54e2d1276d993bb0f31bcb6d481980"
+  },
+  "8BM2": {
+    "component": "QQC",
+    "chain": "B",
+    "residue": "1201",
+    "contacts": 94,
+    "fit_rmsd": 0.0005405017288376757,
+    "scope": "B->B",
+    "sha256": "ceecdcf581df719fa17f22fc74a095c2ed9c7756b69f9b5c666e17742cc17093"
+  },
+  "7USH": {
+    "component": "82V",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 45,
+    "fit_rmsd": 0.000491332065054271,
+    "scope": "assembly",
+    "sha256": "7b0eeb17e31cc6a7886eb72134d2e5a2bd6148f8d3cd1edcd1cde22cbc24f53f"
+  },
+  "9FY5": {
+    "component": "A1IG3",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 97,
+    "fit_rmsd": 0.01274044331324543,
+    "scope": "assembly",
+    "sha256": "b47ecb9937f482295d5a147f3568fd24c32a9889b246d9b860af7eb6b3007f23"
+  },
+  "8BIN": {
+    "component": "QRR",
+    "chain": "A",
+    "residue": "1005",
+    "contacts": 76,
+    "fit_rmsd": 0.0021608747708324575,
+    "scope": "assembly",
+    "sha256": "4c7d9240dd39aec9b0deeddab6daaca6522ea2128f37600974206d4966f8f9c1"
+  },
+  "8V74": {
+    "component": "YJQ",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 64,
+    "fit_rmsd": 0.007382655729902085,
+    "scope": "assembly",
+    "sha256": "6c4278e831d75e0516e0457524c2166e53906802fed1ef9e3ce90563fdc4a8b6"
+  },
+  "7USG": {
+    "component": "O6O",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 49,
+    "fit_rmsd": 0.00047681710982466004,
+    "scope": "assembly",
+    "sha256": "e99c83d4a4d691fa9e178c7e798dfcdc1ea0a458f2008e75b60052737f01cb79"
+  },
+  "8GD2": {
+    "component": "Z5H",
+    "chain": "B",
+    "residue": "201",
+    "contacts": 84,
+    "fit_rmsd": 0.05112012752764009,
+    "scope": "assembly",
+    "sha256": "a05d29aa15215f328867e281b4b0b25d9966aad60b0a79fcf1983f6b029214bf"
+  },
+  "7GQS": {
+    "component": "ADP",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 59,
+    "fit_rmsd": 8.807810749765527e-15,
+    "scope": "assembly",
+    "sha256": "a9431efe6c79fae67109a27c06d61a14f94088745c14fc1862254d4bc3df6f6a"
+  },
+  "8V70": {
+    "component": "YHW",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 55,
+    "fit_rmsd": 0.005330710497539568,
+    "scope": "assembly",
+    "sha256": "7a32c236b83856251418994a12c5424433ba581a2e3838512d7337bab39cb467"
+  },
+  "7R7R": {
+    "component": "AWJ",
+    "chain": "A",
+    "residue": "1501",
+    "contacts": 90,
+    "fit_rmsd": 0.0005199366778970245,
+    "scope": "assembly",
+    "sha256": "fac6a17469f30035ea9bbf520d3aaaaecbea3ff17fb914bc301d2b0349775091"
+  },
+  "7B8M": {
+    "component": "GQM",
+    "chain": "A",
+    "residue": "507",
+    "contacts": 53,
+    "fit_rmsd": 0.0004927407445372524,
+    "scope": "assembly",
+    "sha256": "83d2107d5a7f229de25cb37118eff53ad7a6c957ec4d01214e9ac1f49c81846a"
+  },
+  "8V71": {
+    "component": "YI8",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 61,
+    "fit_rmsd": 0.006304774763966803,
+    "scope": "assembly",
+    "sha256": "17818bb9990b3c3f9fbd12f5b0814fa726619c39e94860cd0f223d268d9c6000"
+  },
+  "5SFB": {
+    "component": "IK0",
+    "chain": "D",
+    "residue": "803",
+    "contacts": 79,
+    "fit_rmsd": 1.0543396115233192e-14,
+    "scope": "assembly",
+    "sha256": "c464ddef24d5d410461e436268404d19fde79f9828c9a18ca7174aef80f3a1a2"
+  },
+  "8ZU2": {
+    "component": "A1D85",
+    "chain": "A",
+    "residue": "502",
+    "contacts": 95,
+    "fit_rmsd": 0.0004938053257585252,
+    "scope": "assembly",
+    "sha256": "ba6906a20f0dc21e4eb03dc9bce57fc525e062be1ab366d8a0c87d2ee7c732b6"
+  },
+  "8BOD": {
+    "component": "QTX",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 115,
+    "fit_rmsd": 0.010345536878258989,
+    "scope": "assembly",
+    "sha256": "8afbbe4c3bc41bcd098fa95c13ca0debe7910f438853d56f3622d7a505ed4a60"
+  },
+  "7Q6V": {
+    "component": "95O",
+    "chain": "A",
+    "residue": "1204",
+    "contacts": 70,
+    "fit_rmsd": 0.0004954164592050465,
+    "scope": "assembly",
+    "sha256": "ce8f81789218f8ef1b4934c150a7eafda675ef18a65ae8fb446bc295130e9aae"
+  },
+  "8QQY": {
+    "component": "WT3",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 88,
+    "fit_rmsd": 0.0004897333211813445,
+    "scope": "assembly",
+    "sha256": "0dd799b5ff3c2279329ac9df3673ffd20906688ebcd8c126955d90038b7e6140"
+  },
+  "7S85": {
+    "component": "8IQ",
+    "chain": "A",
+    "residue": "303",
+    "contacts": 84,
+    "fit_rmsd": 0.0005114069350276607,
+    "scope": "assembly",
+    "sha256": "012bf07d28a717c2ab7b6b22c8ac02f0b4c153f4bb9965b4df4cd16f6d8894be"
+  },
+  "8B5G": {
+    "component": "P4M",
+    "chain": "AAA",
+    "residue": "503",
+    "contacts": 35,
+    "fit_rmsd": 0.0004899314368509157,
+    "scope": "AAA->A",
+    "sha256": "4e2dc580afb8418a10a48f29745b685df69a236126da21a74712c9fdad7a636a"
+  },
+  "8BPW": {
+    "component": "2V9",
+    "chain": "B",
+    "residue": "1201",
+    "contacts": 80,
+    "fit_rmsd": 0.026906942046530803,
+    "scope": "assembly",
+    "sha256": "b5477fb35fa25e5c928c3aba7b4fe3fb5c078ac9e14691e07242877cf364d0f5"
+  },
+  "7B9D": {
+    "component": "T3N",
+    "chain": "A",
+    "residue": "506",
+    "contacts": 61,
+    "fit_rmsd": 0.0005897573358785648,
+    "scope": "assembly",
+    "sha256": "18aab5bf05db089640781001874cd9c93caf428fd9fe0e7e73330ae8e35ed0f6"
+  },
+  "8V72": {
+    "component": "YIB",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 66,
+    "fit_rmsd": 0.00685044217269018,
+    "scope": "assembly",
+    "sha256": "44affc1bf1c1e1c9a06da11bc7d2b136b8033b02aeb12767ed77980693306a33"
+  },
+  "7B98": {
+    "component": "EJW",
+    "chain": "A",
+    "residue": "511",
+    "contacts": 58,
+    "fit_rmsd": 0.0004973780132397633,
+    "scope": "assembly",
+    "sha256": "ea415b572179afab3075a095bf71ce9090c506a75b4862b5457acae0f207a1d3"
+  },
+  "8BK0": {
+    "component": "QJI",
+    "chain": "A",
+    "residue": "1007",
+    "contacts": 78,
+    "fit_rmsd": 0.0005060735896201897,
+    "scope": "assembly",
+    "sha256": "799eacb1af00565c42d2c2b35e87d44fa0c3d94e5f6d23950dc373ada3a44509"
+  },
+  "7FU9": {
+    "component": "YOB",
+    "chain": "A",
+    "residue": "601",
+    "contacts": 84,
+    "fit_rmsd": 0.0005049792885362321,
+    "scope": "assembly",
+    "sha256": "e5c06726df0c5644a672b3ea967119f77b12760adf1acd7da7cf945b94877057"
+  },
+  "8SIV": {
+    "component": "ZXH",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 70,
+    "fit_rmsd": 0.0004938707442859087,
+    "scope": "assembly",
+    "sha256": "1b0918106e8cddadf050a8eeff5a631c1bf793a96d36f534685ed06ca9441803"
+  },
+  "7FTI": {
+    "component": "YMI",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 47,
+    "fit_rmsd": 1.901454934943623e-14,
+    "scope": "assembly",
+    "sha256": "e9d5e469b789e83d70c610340d9805a3d82a07620bf4dc0d188d5a6334912fa5"
+  },
+  "8U2D": {
+    "component": "UQX",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 111,
+    "fit_rmsd": 0.0010773997937563555,
+    "scope": "assembly",
+    "sha256": "b38b79a7066d7f6cd3a532da72195556fc29893d0b39dac4a8d340ac242137d0"
+  },
+  "7ENZ": {
+    "component": "LDR",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 39,
+    "fit_rmsd": 8.718700963887281e-15,
+    "scope": "assembly",
+    "sha256": "3ab976d913fa74da0fa1ce9c6803bc05101344cdce4889161f4c7e7b8b6174c3"
+  },
+  "8BOM": {
+    "component": "QU6",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 115,
+    "fit_rmsd": 0.01864277759489328,
+    "scope": "assembly",
+    "sha256": "0385807c4ec8cd1ea6eca9b1e65c05e274062008a8ac506cab1a91965e2e931b"
+  },
+  "7RXO": {
+    "component": "80E",
+    "chain": "A",
+    "residue": "302",
+    "contacts": 78,
+    "fit_rmsd": 0.0004897144208851374,
+    "scope": "assembly",
+    "sha256": "d0c1d13c053537488f2aa80a3d8bbc4470aafd437d6f59e57d0767a4ccff3a48"
+  },
+  "5SGV": {
+    "component": "IYW",
+    "chain": "A",
+    "residue": "804",
+    "contacts": 46,
+    "fit_rmsd": 0.0004991819524402567,
+    "scope": "assembly",
+    "sha256": "d9413e9232d80f9660558e28c7e064ef608cb20df1eaa0469a8bfcbfacedaf38"
+  },
+  "5SFE": {
+    "component": "WP3",
+    "chain": "C",
+    "residue": "803",
+    "contacts": 72,
+    "fit_rmsd": 0.000498505595220877,
+    "scope": "assembly",
+    "sha256": "b98fadae7054392b822c79b500420850383efff81f5ce166b5177a01a63fdd68"
+  },
+  "7FUO": {
+    "component": "YUB",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 104,
+    "fit_rmsd": 0.0005097673878360355,
+    "scope": "assembly",
+    "sha256": "f9603b5eacf16d5209e4e8260c7ebf3a871f61f57b2cc5fd753866dfac0cf5a3"
+  },
+  "7FU0": {
+    "component": "YTU",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 89,
+    "fit_rmsd": 0.0005084338181186239,
+    "scope": "assembly",
+    "sha256": "79da22d30200015a31ee986f0768f6ac46a3ac0ebedef326eeeb605727b1134b"
+  },
+  "8V6Y": {
+    "component": "YHN",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 60,
+    "fit_rmsd": 0.009396520482860079,
+    "scope": "assembly",
+    "sha256": "600c19c4fa23ee62478f9fb2edd9fa0ef6c37d2cde63a98b58c6cf17af9c4b27"
+  },
+  "7RWF": {
+    "component": "7TW",
+    "chain": "A",
+    "residue": "302",
+    "contacts": 82,
+    "fit_rmsd": 5.044334630843074e-15,
+    "scope": "assembly",
+    "sha256": "4993ff56468f9e4a97b67bdce91351c92bcb7266d1a1fe88aec499482b092dfc"
+  },
+  "8IXS": {
+    "component": "T6I",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 80,
+    "fit_rmsd": 0.0022805519917728566,
+    "scope": "assembly",
+    "sha256": "29b2fdf14902c7b8793cbfc6e1dfab8930318f4847831ffe473d2d3d0dd65d91"
+  },
+  "9GIC": {
+    "component": "A1ILQ",
+    "chain": "A",
+    "residue": "901",
+    "contacts": 93,
+    "fit_rmsd": 7.020826031518205e-14,
+    "scope": "assembly",
+    "sha256": "9872c829188da6c8ff9360998df41ffd326030ec3692b8d0b530963b7ad39926"
+  },
+  "8V73": {
+    "component": "YIG",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 78,
+    "fit_rmsd": 0.009514783877575794,
+    "scope": "assembly",
+    "sha256": "3b1b249cd3a58054bf5c153e71263aeabcead64e900881a0d9d3bdd178fb03dc"
+  },
+  "5SGW": {
+    "component": "IZ6",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 47,
+    "fit_rmsd": 0.000501793802811769,
+    "scope": "assembly",
+    "sha256": "022bcb87f259398ad90942687e95c269a6d91fafffd30d74c3e493087ad3a2ad"
+  },
+  "8ARJ": {
+    "component": "NRR",
+    "chain": "A",
+    "residue": "1501",
+    "contacts": 72,
+    "fit_rmsd": 0.0004884828541661754,
+    "scope": "assembly",
+    "sha256": "bacb4d74fd2b588c85484cd31d0e56aaf0ae9c2c3093d734dd30841753945bf5"
+  },
+  "8BXC": {
+    "component": "S4R",
+    "chain": "A",
+    "residue": "1201",
+    "contacts": 109,
+    "fit_rmsd": 0.000700406167445141,
+    "scope": "assembly",
+    "sha256": "d1faae3efd38ab0da7758db2803eaec30464f3a42cf309317e97ce43d4db9de7"
+  },
+  "5SKN": {
+    "component": "KHU",
+    "chain": "A",
+    "residue": "804",
+    "contacts": 52,
+    "fit_rmsd": 0.0004976319652795815,
+    "scope": "assembly",
+    "sha256": "bf2f8009826604cbfcd3da7edc967a820c8e2725d4e60d87f6fa121425e7c60d"
+  },
+  "8VQ3": {
+    "component": "A1AC4",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 133,
+    "fit_rmsd": 1.2949765693429842e-14,
+    "scope": "assembly",
+    "sha256": "2c13aff80d27c58de10260b36deedc89e9fcbb1df9c0ef76e613cccd4cd4ef96"
+  },
+  "7Q5O": {
+    "component": "8M6",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 47,
+    "fit_rmsd": 0.0005456010735118127,
+    "scope": "assembly",
+    "sha256": "dfd061442415ce0a96cbab6d7c6536f5060581f5d00571874641937ee7542c9d"
+  },
+  "5SIS": {
+    "component": "JSM",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 80,
+    "fit_rmsd": 0.00050097855616099,
+    "scope": "assembly",
+    "sha256": "c0927b2d1da138541e154ff5c7d858e2eb315b55f7132c9a439f24f726e0c753"
+  },
+  "7B4X": {
+    "component": "SWT",
+    "chain": "A",
+    "residue": "512",
+    "contacts": 61,
+    "fit_rmsd": 0.0006518150669347181,
+    "scope": "assembly",
+    "sha256": "bb04a0e97db7776596ff30432ae6cb0c6cd1c5441f47beedcdc5d959223d2ffc"
+  },
+  "7Q7I": {
+    "component": "9I8",
+    "chain": "A",
+    "residue": "4000",
+    "contacts": 84,
+    "fit_rmsd": 4.796491224185406e-15,
+    "scope": "assembly",
+    "sha256": "d6b517d9975cd25caa35edaab5761aa0182a859610dc0fad46b02cb6d45e151e"
+  },
+  "8GEM": {
+    "component": "ZDF",
+    "chain": "B",
+    "residue": "201",
+    "contacts": 88,
+    "fit_rmsd": 0.0023775180772417554,
+    "scope": "assembly",
+    "sha256": "78d5b3b770a6ead70d3a8b332380321bb1bf60430d79da6bde691b9f377e2308"
+  },
+  "8V6Z": {
+    "component": "YHS",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 59,
+    "fit_rmsd": 0.007272259472867664,
+    "scope": "assembly",
+    "sha256": "71ce03de104e3b30c3763004d67c5a5632c0e9dc98bf022c9fdc24eb846f53e5"
+  },
+  "9FLR": {
+    "component": "A1IDE",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 77,
+    "fit_rmsd": 0.0005012327569109087,
+    "scope": "assembly",
+    "sha256": "05d41ef7cb35ead53b8f8b667bacfa418063064e52bec81018ea7f230e6aa3b9"
+  },
+  "8PQD": {
+    "component": "9VV",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 99,
+    "fit_rmsd": 0.005462563695904946,
+    "scope": "assembly",
+    "sha256": "236404de2cc1a877c4a32db7af6e8458e31d5808e0ba65cb95770e4872cff8e6"
+  },
+  "7FU4": {
+    "component": "YMO",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 91,
+    "fit_rmsd": 0.0005054972240648731,
+    "scope": "assembly",
+    "sha256": "16e2d65c3d0063b0625736656c362aafde6512f8dadbb1b06af4f2bdc47e8990"
+  },
+  "8ZTX": {
+    "component": "A1D83",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 77,
+    "fit_rmsd": 0.0004909844671244892,
+    "scope": "assembly",
+    "sha256": "68ff39e049bc0f7c4d105369570e9100fce5c55385b9b431c4564d62faca99ae"
+  },
+  "8ZUD": {
+    "component": "A1D82",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 90,
+    "fit_rmsd": 0.0005016031235149909,
+    "scope": "assembly",
+    "sha256": "6d598e5a725973a4a8bf2861b860a656e3ac9bbb93aca58e1b14b00972a3d11e"
+  },
+  "7B8K": {
+    "component": "AXV",
+    "chain": "A",
+    "residue": "506",
+    "contacts": 58,
+    "fit_rmsd": 0.000502427751086227,
+    "scope": "assembly",
+    "sha256": "e5da2f3b2b4bc4c5c0477a246292b89b433a8c4e2ec94a893353e2db71fe7099"
+  },
+  "7SLZ": {
+    "component": "9QU",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 64,
+    "fit_rmsd": 8.593103039761159e-15,
+    "scope": "assembly",
+    "sha256": "16fa76f6ddd281e24a5dd02fc0e79506f5df3290e9d3ea2278548c0b7ac503f4"
+  },
+  "7N4R": {
+    "component": "0BG",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 72,
+    "fit_rmsd": 0.006325165059526381,
+    "scope": "assembly",
+    "sha256": "1d64f0dbf5144e2ae3a29d5ecd99d338b19757d717dad69dc3dd51a7efa7fe30"
+  },
+  "5SIM": {
+    "component": "JQL",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 80,
+    "fit_rmsd": 0.0004955110300073582,
+    "scope": "assembly",
+    "sha256": "18064f2dfe5e1ae5cfebedaf4e3352011da9753f1bae6f1d9ecb3a4f134498a6"
+  },
+  "8GEY": {
+    "component": "ZE2",
+    "chain": "B",
+    "residue": "201",
+    "contacts": 64,
+    "fit_rmsd": 0.007642436050310006,
+    "scope": "assembly",
+    "sha256": "b821b4332dfb8e1de68064d6e40a7de9419f01ac88aa2a9a1295c681f50d05ec"
+  },
+  "7PRM": {
+    "component": "81I",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 107,
+    "fit_rmsd": 0.002915923772195538,
+    "scope": "assembly",
+    "sha256": "0f622babbe1bf59d0bdab9666786cf71d1c550608f0108171ba4ac4601250ef0"
+  },
+  "8A0S": {
+    "component": "KOX",
+    "chain": "A",
+    "residue": "202",
+    "contacts": 67,
+    "fit_rmsd": 8.071321114108e-15,
+    "scope": "assembly",
+    "sha256": "0f21634eac7deb6bb0f31a21b2d219cbc8ada58f4f9f94303bb52613646d8337"
+  },
+  "7R7K": {
+    "component": "25J",
+    "chain": "A",
+    "residue": "1501",
+    "contacts": 81,
+    "fit_rmsd": 2.2818031369635288e-14,
+    "scope": "assembly",
+    "sha256": "0cc38a7507e08c4648a0d28eff5d948334eabaeb1a0fa5d9ba70d650817a52a8"
+  },
+  "7BCD": {
+    "component": "T9Z",
+    "chain": "A",
+    "residue": "507",
+    "contacts": 63,
+    "fit_rmsd": 0.0005071538358696789,
+    "scope": "assembly",
+    "sha256": "a70abd57d8fb82670aa9af87fe332866de0a568ff55d81fcfe582c07b93717e6"
+  },
+  "7U9Y": {
+    "component": "M4U",
+    "chain": "A",
+    "residue": "402",
+    "contacts": 115,
+    "fit_rmsd": 6.827803950824476e-15,
+    "scope": "assembly",
+    "sha256": "83277831ccf623eb77c8e1837f02e1e2727e63b2afe8c05eaf86d5f9a9b93e49"
+  },
+  "7FU3": {
+    "component": "YME",
+    "chain": "A",
+    "residue": "602",
+    "contacts": 51,
+    "fit_rmsd": 0.0004956222746686198,
+    "scope": "assembly",
+    "sha256": "cbde68647b89b8af42c27a3b5955e92556c934f640eb3828246d175f0a70b274"
+  },
+  "8BOI": {
+    "component": "R0O",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 127,
+    "fit_rmsd": 0.00821941224654908,
+    "scope": "assembly",
+    "sha256": "be03e83689e3853a089a334861006d7844fadab7b6e0bd68e8617d9cd21d4f03"
+  },
+  "7BCH": {
+    "component": "T9Q",
+    "chain": "A",
+    "residue": "506",
+    "contacts": 59,
+    "fit_rmsd": 0.0007336776689350666,
+    "scope": "assembly",
+    "sha256": "69593f613e507450b6847c0b02c059d423e337f58fd0d86891c4ce63540307a3"
+  },
+  "7UU0": {
+    "component": "QJ1",
+    "chain": "A",
+    "residue": "502",
+    "contacts": 40,
+    "fit_rmsd": 0.00753164538083916,
+    "scope": "assembly",
+    "sha256": "d96c53ea3d846a2bcb293a4f5c297cf9e382e43d0fc4eb71b0a17843b2653a74"
+  },
+  "8BOC": {
+    "component": "QUF",
+    "chain": "A",
+    "residue": "1001",
+    "contacts": 119,
+    "fit_rmsd": 0.0057021265458166,
+    "scope": "assembly",
+    "sha256": "5c5997ccd7c21b616882ee1fee6df1352377f741a6b38e286297e3250e3721cc"
+  },
+  "9ETQ": {
+    "component": "A1H63",
+    "chain": "A",
+    "residue": "1101",
+    "contacts": 106,
+    "fit_rmsd": 1.4220620718060343e-14,
+    "scope": "assembly",
+    "sha256": "7e9361cfee941f02ddf4b1208a31a4e09b3e7d044b6d78828d072b91f54b6a41"
+  },
+  "8PT0": {
+    "component": "ANP",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 97,
+    "fit_rmsd": 0.008478149402986695,
+    "scope": "assembly",
+    "sha256": "38de002c734f398e2dea25e4ab81261baab2ded1d52563f213af88c0ffea23e9"
+  },
+  "8PQA": {
+    "component": "98A",
+    "chain": "C",
+    "residue": "1001",
+    "contacts": 69,
+    "fit_rmsd": 0.004201410294204748,
+    "scope": "assembly",
+    "sha256": "0eeb593b5c5297ee7e724a6f814494ccba13d356d51e6ac42943b3ca8b262375"
+  },
+  "8QLQ": {
+    "component": "VY0",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 77,
+    "fit_rmsd": 0.006249870004302553,
+    "scope": "assembly",
+    "sha256": "0a28b65a57dae7307f6427b7ac389a0bdde4b52e742064623f5b1a3e0004933b"
+  },
+  "7U3J": {
+    "component": "L6U",
+    "chain": "A",
+    "residue": "402",
+    "contacts": 126,
+    "fit_rmsd": 0.0005004773440678549,
+    "scope": "assembly",
+    "sha256": "83ea88b35370d58d529a6239fbee7b8b2d3bef0fef265ec74d0a95d3046894b0"
+  },
+  "7XI0": {
+    "component": "EL0",
+    "chain": "A",
+    "residue": "1201",
+    "contacts": 94,
+    "fit_rmsd": 0.0005170994807302284,
+    "scope": "assembly",
+    "sha256": "6744ba26fd50e63748364a7cc0ab97126f6f810e51e19342f47b25404cab0f39"
+  },
+  "8VQ4": {
+    "component": "A1AC5",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 132,
+    "fit_rmsd": 0.0004935675540902739,
+    "scope": "assembly",
+    "sha256": "2fba932883fe34851f77b291383573f21cc2619234cd7012817a2ec7b10d5aef"
+  },
+  "8E81": {
+    "component": "UU6",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 75,
+    "fit_rmsd": 0.000480033597154969,
+    "scope": "assembly",
+    "sha256": "33de9ddf701a64e49096b47384cc199321e642684ea5a41a72509094fa771340"
+  },
+  "5SHO": {
+    "component": "JIC",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 72,
+    "fit_rmsd": 1.8786441324722293e-14,
+    "scope": "assembly",
+    "sha256": "abe0985ab02511028c9f99f75b197e9f796c1d8111c20403f406b3322e3b0660"
+  },
+  "7LTY": {
+    "component": "YD7",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 88,
+    "fit_rmsd": 0.007561772477563422,
+    "scope": "assembly",
+    "sha256": "5e1ec97a33327d2e4d2c77e40887b4f1805907f2018d4dcd6183419713ec4594"
+  },
+  "7N4Q": {
+    "component": "0B9",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 82,
+    "fit_rmsd": 0.00293841533461992,
+    "scope": "assembly",
+    "sha256": "96c9226d67b6f84d2b5142bc34f81ca682e4ce73d83722b2497006d2f982517c"
+  },
+  "5SI1": {
+    "component": "JKO",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 77,
+    "fit_rmsd": 0.0004989499623570866,
+    "scope": "assembly",
+    "sha256": "ba4bc1a81e8bcba952a28411044d2957608c16396a0be06ab13235556cb37ee9"
+  },
+  "8V0B": {
+    "component": "YCI",
+    "chain": "B",
+    "residue": "701",
+    "contacts": 49,
+    "fit_rmsd": 0.006819071832651188,
+    "scope": "assembly",
+    "sha256": "5090cb7b4d85a0f5c3ea2ddf3c4eee87d98cb1beccb7120c551d1560bc394cf2"
+  },
+  "8AO6": {
+    "component": "N9F",
+    "chain": "A",
+    "residue": "406",
+    "contacts": 45,
+    "fit_rmsd": 1.119366642969315e-14,
+    "scope": "assembly",
+    "sha256": "9b70893566dd15db35f0c9acd268f489477184d1cedeb36726b452b885d9e1dd"
+  },
+  "7Q6U": {
+    "component": "963",
+    "chain": "A",
+    "residue": "1204",
+    "contacts": 69,
+    "fit_rmsd": 8.975494659574866e-15,
+    "scope": "assembly",
+    "sha256": "ae5d30ad9a1ebe125b15fca13af6647316cb8d4dbbf5d6304f8ed67f46b430b6"
+  },
+  "8G65": {
+    "component": "YW9",
+    "chain": "B",
+    "residue": "301",
+    "contacts": 69,
+    "fit_rmsd": 5.846771507233673e-15,
+    "scope": "assembly",
+    "sha256": "ae364963e7b60ea94b435de49121000c163cc85c6d6f36f7f2d3894202abd7e1"
+  },
+  "8XGV": {
+    "component": "A1LVC",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 85,
+    "fit_rmsd": 0.00527159527338432,
+    "scope": "assembly",
+    "sha256": "652ade2dfb2fbf6bdfb48f005459dcfbb547cc43e2d5d0262775021806dd10e3"
+  },
+  "5SJV": {
+    "component": "K9F",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 64,
+    "fit_rmsd": 0.0005059479300459958,
+    "scope": "assembly",
+    "sha256": "e76c182e5a9174de1fd5a492ea32bc7a69c39e89d0d99ba19906bab996b70003"
+  },
+  "8AQF": {
+    "component": "NUX",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 96,
+    "fit_rmsd": 0.027184859464623446,
+    "scope": "assembly",
+    "sha256": "bb5d08854763ac3ccc1b30eefc6decc4209d2adbb5bfb7fd8d97ce3f662b6144"
+  },
+  "9GBE": {
+    "component": "A1IJ8",
+    "chain": "A",
+    "residue": "1501",
+    "contacts": 87,
+    "fit_rmsd": 0.0004877160073312086,
+    "scope": "assembly",
+    "sha256": "f83e9f2ad3173ebbbd7cd6ff02c61da5c80ca739fa1f9e54087eb5b9ab250b45"
+  },
+  "7Q6W": {
+    "component": "93L",
+    "chain": "A",
+    "residue": "1204",
+    "contacts": 79,
+    "fit_rmsd": 0.0004881456543258771,
+    "scope": "assembly",
+    "sha256": "0ad2af0f8747cd7ab18848f260975bddb8db22998c49827e776998ec61cad830"
+  },
+  "7S7A": {
+    "component": "8FI",
+    "chain": "A",
+    "residue": "302",
+    "contacts": 85,
+    "fit_rmsd": 0.010267891065224643,
+    "scope": "assembly",
+    "sha256": "899360f5f6a0e526877df90c33f6afc9ab8da96dfb69c292d85675bc78b26f09"
+  },
+  "8GEV": {
+    "component": "ZDK",
+    "chain": "B",
+    "residue": "201",
+    "contacts": 89,
+    "fit_rmsd": 0.0005067322949617179,
+    "scope": "assembly",
+    "sha256": "eec7f1020d6dc9c7138e76c0f2002328c156f4eaeae7d1a2051a44c601d886a1"
+  },
+  "5SKP": {
+    "component": "KI8",
+    "chain": "A",
+    "residue": "803",
+    "contacts": 54,
+    "fit_rmsd": 0.0004981951654735135,
+    "scope": "assembly",
+    "sha256": "9429c213165a5798c038b68c6cdf2d2a12a656f6411f06db2169a7fb67f9d3ea"
+  },
+  "7V3R": {
+    "component": "5IE",
+    "chain": "A",
+    "residue": "1401",
+    "contacts": 115,
+    "fit_rmsd": 0.0011806573180445342,
+    "scope": "assembly",
+    "sha256": "b4804c6dced8bb69f21780239fa6361af212ffc8d44beb7bfd5bbe30ca9d56cd"
+  },
+  "7XH6": {
+    "component": "JHL",
+    "chain": "A",
+    "residue": "1203",
+    "contacts": 85,
+    "fit_rmsd": 1.1649445286877835e-14,
+    "scope": "assembly",
+    "sha256": "b9c7c4f546f5f440af368f4d44c499fbca149dfbbd26b654063d9f2504da8f71"
+  },
+  "8UZV": {
+    "component": "Y9G",
+    "chain": "B",
+    "residue": "701",
+    "contacts": 51,
+    "fit_rmsd": 0.006436448928728843,
+    "scope": "assembly",
+    "sha256": "d0caf920771c551b528140c2b7063c7622a76b3f5b6cf8ef5f5f520e3975f317"
+  },
+  "8AVA": {
+    "component": "OVO",
+    "chain": "A",
+    "residue": "711",
+    "contacts": 83,
+    "fit_rmsd": 0.019403207024452997,
+    "scope": "assembly",
+    "sha256": "db0318a2dbbba6918f470072f4f1b9db45f057e18d6487496230982a7390662b"
+  },
+  "9ETR": {
+    "component": "A1H64",
+    "chain": "A",
+    "residue": "1101",
+    "contacts": 102,
+    "fit_rmsd": 0.0004983408291198941,
+    "scope": "assembly",
+    "sha256": "26d870bfa0c1c9efc530bdf94618aaf7ffe55d9628183d90cb18314475735e6f"
+  },
+  "8WTR": {
+    "component": "KV3",
+    "chain": "A",
+    "residue": "402",
+    "contacts": 84,
+    "fit_rmsd": 0.0004986623708666829,
+    "scope": "assembly",
+    "sha256": "21088f566719e4b1ec0bbc365acb7e0c48cdb99048bd0b6ea2beba1479b4aee0"
+  },
+  "7V3S": {
+    "component": "5I9",
+    "chain": "A",
+    "residue": "1401",
+    "contacts": 111,
+    "fit_rmsd": 0.004943802839094746,
+    "scope": "assembly",
+    "sha256": "03f28683890283dc74cd67dc99b90af2c6b9df4e2cce9d23cc799a5ff0e25f3a"
+  },
+  "8IVR": {
+    "component": "SIU",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 75,
+    "fit_rmsd": 0.0007004175804785628,
+    "scope": "assembly",
+    "sha256": "72b454c3d7f0470b5588c954b82bfa1e2d21c7c5c425527d1ae110aca22d188c"
+  },
+  "9INW": {
+    "component": "A1L2V",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 69,
+    "fit_rmsd": 1.2353104068866055e-14,
+    "scope": "assembly",
+    "sha256": "8bf57c0e156b9b49401068ea152cb5f4766009a9299cc6b2b02b2d088a604317"
+  },
+  "9FLQ": {
+    "component": "A1IDD",
+    "chain": "A",
+    "residue": "806",
+    "contacts": 82,
+    "fit_rmsd": 5.620083542652755e-15,
+    "scope": "assembly",
+    "sha256": "587d021550c148645867d5dae45f9de36b02a08cc3089e01dc87c77ccd8c5964"
+  },
+  "7U3H": {
+    "component": "L6O",
+    "chain": "A",
+    "residue": "301",
+    "contacts": 59,
+    "fit_rmsd": 0.01583966442210471,
+    "scope": "assembly",
+    "sha256": "aa30fb92453fa459ad6bd78ce3b72474fe2cbebdecb86cdf98790b887a2236e3"
+  },
+  "8RRQ": {
+    "component": "A1H2W",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 88,
+    "fit_rmsd": 0.0004907242856278892,
+    "scope": "assembly",
+    "sha256": "f066bcfcb9faa0c32dbccfec8dc9991b36aa1d17b67fdbf1d20eb7f2fd9c12cb"
+  },
+  "8PQF": {
+    "component": "9KI",
+    "chain": "C",
+    "residue": "1001",
+    "contacts": 112,
+    "fit_rmsd": 0.002455171912541783,
+    "scope": "assembly",
+    "sha256": "fe8c66a8f94dbbb37e6cfee358cd25e431ae46c39f8ee35e46dd23fe7ad7d538"
+  },
+  "8BI2": {
+    "component": "QR7",
+    "chain": "A",
+    "residue": "701",
+    "contacts": 76,
+    "fit_rmsd": 8.347879889328779e-15,
+    "scope": "assembly",
+    "sha256": "752bccee94e9efca1aae9c0c749b254dfeff1afaea9753b001bef18de2d240cb"
+  },
+  "7S4T": {
+    "component": "88O",
+    "chain": "A",
+    "residue": "302",
+    "contacts": 94,
+    "fit_rmsd": 0.013417028554163164,
+    "scope": "assembly",
+    "sha256": "ead71446df3be5e913d3568ed76429a62a65a3497ca84e5ffcc6701aab82af3b"
+  },
+  "7SI5": {
+    "component": "9L0",
+    "chain": "A",
+    "residue": "503",
+    "contacts": 84,
+    "fit_rmsd": 0.003648837092366549,
+    "scope": "assembly",
+    "sha256": "60972216284ef6d0e15c05e16396350f6d9994627e23dce5c7aca4815ec71deb"
+  },
+  "8WTQ": {
+    "component": "KUO",
+    "chain": "A",
+    "residue": "402",
+    "contacts": 97,
+    "fit_rmsd": 1.959664654261512e-14,
+    "scope": "assembly",
+    "sha256": "9b2dcbfde81e966638bbf64f0d92b88eae7ffc711f749c385d46eb55387f898d"
+  },
+  "8A3A": {
+    "component": "KYR",
+    "chain": "A",
+    "residue": "201",
+    "contacts": 66,
+    "fit_rmsd": 0.0005011071702863971,
+    "scope": "assembly",
+    "sha256": "3d099200c399349261922149627cc0d4bb25c06aa8563109f3a04672f6fcdea5"
+  },
+  "8RX7": {
+    "component": "A1H3S",
+    "chain": "A",
+    "residue": "707",
+    "contacts": 79,
+    "fit_rmsd": 0.0005084175513277009,
+    "scope": "assembly",
+    "sha256": "8ece3bba72bd2f790cbfccf84a56c2bd60f25a1cfa8f1caf20a815a4dffd65a0"
+  },
+  "8PST": {
+    "component": "AN2",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 65,
+    "fit_rmsd": 0.005293511702109468,
+    "scope": "assembly",
+    "sha256": "0d2077fefb9b1db84d1957d8fbd6ae6a9dac98ff79b68e29dfc7846adbc8f7d5"
+  },
+  "9MIU": {
+    "component": "A1BLJ",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 48,
+    "fit_rmsd": 0.0050187981075230466,
+    "scope": "assembly",
+    "sha256": "4dc827469fb165cde6e83b79937543dfac9539887e97f6147b1e91c65d443da3"
+  },
+  "7Q7K": {
+    "component": "9I5",
+    "chain": "A",
+    "residue": "4000",
+    "contacts": 73,
+    "fit_rmsd": 0.00051219054140631,
+    "scope": "assembly",
+    "sha256": "da098cd015f08bd570f8c59dfc6b241635da26b3a95046000d3aede7d8582877"
+  },
+  "8YLE": {
+    "component": "ACP",
+    "chain": "A",
+    "residue": "501",
+    "contacts": 66,
+    "fit_rmsd": 0.0005917329492886375,
+    "scope": "assembly",
+    "sha256": "0de06cbe6224a6585b89adb83ab0b202d827c3f326d7fd1d45bedd1202eb4963"
+  },
+  "8BZI": {
+    "component": "SJL",
+    "chain": "A",
+    "residue": "401",
+    "contacts": 107,
+    "fit_rmsd": 0.000497275514171976,
+    "scope": "assembly",
+    "sha256": "f837e140f24389974ef7107bb3722193bf156cf352c00721432d1e013f1b28b5"
+  }
+}

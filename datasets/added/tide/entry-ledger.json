@@ -1,0 +1,4620 @@
+[
+  {
+    "entry": "10AJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C4J"
+    ]
+  },
+  {
+    "entry": "10AK",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "10KA",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C9L"
+    ]
+  },
+  {
+    "entry": "10LW",
+    "status": "eligible",
+    "qualified_ccds": [
+      "RMT"
+    ]
+  },
+  {
+    "entry": "10NU",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "10NV",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "10OO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C65"
+    ]
+  },
+  {
+    "entry": "10OQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C66"
+    ]
+  },
+  {
+    "entry": "10OU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C67"
+    ]
+  },
+  {
+    "entry": "12FF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12FM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12FO",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12KZ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12LA",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12LB",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12LC",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12XE",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12YV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1DEI"
+    ]
+  },
+  {
+    "entry": "12YZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "GRG"
+    ]
+  },
+  {
+    "entry": "13DZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1DFI"
+    ]
+  },
+  {
+    "entry": "13EA",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1DFJ"
+    ]
+  },
+  {
+    "entry": "13EB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1DFK"
+    ]
+  },
+  {
+    "entry": "13SB",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "12AK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CKY"
+    ]
+  },
+  {
+    "entry": "10LX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C6V"
+    ]
+  },
+  {
+    "entry": "13SC",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SD",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SJ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SK",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "JHP"
+    ]
+  },
+  {
+    "entry": "13SM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SN",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SP",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SQ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SR",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SS",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SU",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SV",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SW",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CK",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CL",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CN",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CO",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SI",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "13SF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CP",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CQ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CS",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CT",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "14CU",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "21HO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "21KV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1E2W"
+    ]
+  },
+  {
+    "entry": "21KW",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "21LE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "22XV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1E4W"
+    ]
+  },
+  {
+    "entry": "26RW",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "27FM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "27SI",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28HS",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28HW",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28HZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28IM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28RY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28SA",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28SB",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "28SE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "29BL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J1Y"
+    ]
+  },
+  {
+    "entry": "29HZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J2N"
+    ]
+  },
+  {
+    "entry": "29IE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J2O"
+    ]
+  },
+  {
+    "entry": "29HY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J2M"
+    ]
+  },
+  {
+    "entry": "29MA",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "29MF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "29MG",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "29MJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "6S1"
+    ]
+  },
+  {
+    "entry": "29TB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J4K"
+    ]
+  },
+  {
+    "entry": "2BXV",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2F8I",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2FBR",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2FLM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2FPY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2OSF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2WTI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "WTI"
+    ]
+  },
+  {
+    "entry": "2WTJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "WTJ"
+    ]
+  },
+  {
+    "entry": "2XK9",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XK9"
+    ]
+  },
+  {
+    "entry": "30GX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J6C"
+    ]
+  },
+  {
+    "entry": "30GY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J6E"
+    ]
+  },
+  {
+    "entry": "30HP",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "30HQ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "30HS",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "30HT",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "30TX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "9JK"
+    ]
+  },
+  {
+    "entry": "30TY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2QG0",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "2FQI",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "29UY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "30UA",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1J7N"
+    ]
+  },
+  {
+    "entry": "30UB",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "31JF",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4"
+    ]
+  },
+  {
+    "entry": "31XQ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "31ZI",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "32CS",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "32DI",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "32HB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "MES"
+    ]
+  },
+  {
+    "entry": "32HC",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "32QL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KED"
+    ]
+  },
+  {
+    "entry": "32QN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KEF"
+    ]
+  },
+  {
+    "entry": "32QR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "BMV"
+    ]
+  },
+  {
+    "entry": "34EE",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "34EF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "34JX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "34JY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "34WX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "35FP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KVW"
+    ]
+  },
+  {
+    "entry": "35FS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KVY"
+    ]
+  },
+  {
+    "entry": "35FR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KVX"
+    ]
+  },
+  {
+    "entry": "33QM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KOL"
+    ]
+  },
+  {
+    "entry": "32QP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KEH"
+    ]
+  },
+  {
+    "entry": "32QO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KEG"
+    ]
+  },
+  {
+    "entry": "32QM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1KEE"
+    ]
+  },
+  {
+    "entry": "32DW",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "35UA",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "36OL",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "36OM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "36UJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1DLL"
+    ]
+  },
+  {
+    "entry": "36ZR",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "36ZT",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "37AD",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "37DK",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "37EF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "37OB",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "37OC",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "38TY",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3BM9",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3CE3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "1FN"
+    ]
+  },
+  {
+    "entry": "3CN1",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3CN2",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3CN3",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3CN4",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3CTH",
+    "status": "eligible",
+    "qualified_ccds": [
+      "319"
+    ]
+  },
+  {
+    "entry": "3CTJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "320"
+    ]
+  },
+  {
+    "entry": "3KAB",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3KCE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "3PJJ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "37DN",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "35VQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZFJ"
+    ]
+  },
+  {
+    "entry": "5PZY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "94V"
+    ]
+  },
+  {
+    "entry": "5PZV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "94G"
+    ]
+  },
+  {
+    "entry": "5PZU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "94D"
+    ]
+  },
+  {
+    "entry": "5PZS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "93Y"
+    ]
+  },
+  {
+    "entry": "5PZR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "93S"
+    ]
+  },
+  {
+    "entry": "5NEE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "5I2F",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "5HVJ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "4ZWY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "4Z1N",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "4RDD",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "4MR3",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "4M2V",
+    "status": "eligible",
+    "qualified_ccds": [
+      "BZ1"
+    ]
+  },
+  {
+    "entry": "4KV0",
+    "status": "eligible",
+    "qualified_ccds": [
+      "MB7"
+    ]
+  },
+  {
+    "entry": "4I89",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "4CFL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "8DQ"
+    ]
+  },
+  {
+    "entry": "4CFK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "LY2"
+    ]
+  },
+  {
+    "entry": "4BQG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "50Q"
+    ]
+  },
+  {
+    "entry": "4A9U",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "44LI",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "44LH",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "44AH",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1MIT"
+    ]
+  },
+  {
+    "entry": "44AD",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1MIS"
+    ]
+  },
+  {
+    "entry": "3ZZE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "6XP"
+    ]
+  },
+  {
+    "entry": "3ZGO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "5PZZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "94Y"
+    ]
+  },
+  {
+    "entry": "5Q02",
+    "status": "eligible",
+    "qualified_ccds": [
+      "95J"
+    ]
+  },
+  {
+    "entry": "5Q03",
+    "status": "eligible",
+    "qualified_ccds": [
+      "95M"
+    ]
+  },
+  {
+    "entry": "5Q06",
+    "status": "eligible",
+    "qualified_ccds": [
+      "95V"
+    ]
+  },
+  {
+    "entry": "5Q07",
+    "status": "eligible",
+    "qualified_ccds": [
+      "95Y"
+    ]
+  },
+  {
+    "entry": "5Q08",
+    "status": "eligible",
+    "qualified_ccds": [
+      "967"
+    ]
+  },
+  {
+    "entry": "5Q09",
+    "status": "eligible",
+    "qualified_ccds": [
+      "96A"
+    ]
+  },
+  {
+    "entry": "5Q0A",
+    "status": "eligible",
+    "qualified_ccds": [
+      "96D"
+    ]
+  },
+  {
+    "entry": "5Q0B",
+    "status": "eligible",
+    "qualified_ccds": [
+      "96J"
+    ]
+  },
+  {
+    "entry": "5UT1",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6B2C",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6DXG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "HGJ"
+    ]
+  },
+  {
+    "entry": "6G3C",
+    "status": "eligible",
+    "qualified_ccds": [
+      "EKT"
+    ]
+  },
+  {
+    "entry": "6OUJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "N7V"
+    ]
+  },
+  {
+    "entry": "6PNM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6PNO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6RVF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6RVL",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6U4Q",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6U4T",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6VKG",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6YNE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6YNF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6PNN",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "5Q05",
+    "status": "eligible",
+    "qualified_ccds": [
+      "95S"
+    ]
+  },
+  {
+    "entry": "6YNL",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6YNM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "6YQN",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7H9U",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7HB9",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I7Z",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I80",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I85",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I86",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I87",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I88",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8A",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8B",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8D",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8E",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8F",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8G",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8I",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8H",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8C",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I89",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I84",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I83",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I82",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I7Y",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8IDH",
+    "status": "eligible",
+    "qualified_ccds": [
+      "OWO"
+    ]
+  },
+  {
+    "entry": "8DHF",
+    "status": "eligible",
+    "qualified_ccds": [
+      "T6L"
+    ]
+  },
+  {
+    "entry": "8C0Q",
+    "status": "eligible",
+    "qualified_ccds": [
+      "SWU"
+    ]
+  },
+  {
+    "entry": "8B5Y",
+    "status": "eligible",
+    "qualified_ccds": [
+      "P8O"
+    ]
+  },
+  {
+    "entry": "7UR3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "OJ3"
+    ]
+  },
+  {
+    "entry": "7SSM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "B7L"
+    ]
+  },
+  {
+    "entry": "7PWU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "89H"
+    ]
+  },
+  {
+    "entry": "7OYO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7KW1",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7KVZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7KVX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7JYQ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I9I",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1B6J"
+    ]
+  },
+  {
+    "entry": "7I9G",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I9D",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1B6M"
+    ]
+  },
+  {
+    "entry": "7I97",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8R",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8Q",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8P",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8O",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8N",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8M",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8L",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8K",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "7I8J",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8ITX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "SXP"
+    ]
+  },
+  {
+    "entry": "8K4K",
+    "status": "eligible",
+    "qualified_ccds": [
+      "VE2"
+    ]
+  },
+  {
+    "entry": "8Q2R",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ITJ"
+    ]
+  },
+  {
+    "entry": "8Q38",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8Q3G",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8QMZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "W6O"
+    ]
+  },
+  {
+    "entry": "8QN0",
+    "status": "eligible",
+    "qualified_ccds": [
+      "WJ5"
+    ]
+  },
+  {
+    "entry": "8QTJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "WUI"
+    ]
+  },
+  {
+    "entry": "8QTK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "WX9"
+    ]
+  },
+  {
+    "entry": "8RAK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "YMH"
+    ]
+  },
+  {
+    "entry": "8RRJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1H2U"
+    ]
+  },
+  {
+    "entry": "8S04",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S16",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S17",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S18",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S1A",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S1B",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S75",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4"
+    ]
+  },
+  {
+    "entry": "8S88",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S19",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S15",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8S14",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8QTG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "WUQ"
+    ]
+  },
+  {
+    "entry": "8Q4N",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8OKQ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8SBT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZUY"
+    ]
+  },
+  {
+    "entry": "8TT8",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8U52",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8VZ5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1AEM",
+      "PE4"
+    ]
+  },
+  {
+    "entry": "8W11",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1AET",
+      "PE4"
+    ]
+  },
+  {
+    "entry": "8XCE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8YQD",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8Z37",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8ZCI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4"
+    ]
+  },
+  {
+    "entry": "8ZO0",
+    "status": "eligible",
+    "qualified_ccds": [
+      "GNP"
+    ]
+  },
+  {
+    "entry": "8ZV7",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XBA"
+    ]
+  },
+  {
+    "entry": "9BAK",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9BL0",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9BR3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ARO"
+    ]
+  },
+  {
+    "entry": "9BY4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "Q6K"
+    ]
+  },
+  {
+    "entry": "9C17",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9CSL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "IPE"
+    ]
+  },
+  {
+    "entry": "9D63",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9D64",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9D8M",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZFJ"
+    ]
+  },
+  {
+    "entry": "9C16",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ATI"
+    ]
+  },
+  {
+    "entry": "9BKN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1AQK"
+    ]
+  },
+  {
+    "entry": "8ZAZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "8W3D",
+    "status": "eligible",
+    "qualified_ccds": [
+      "TZ0"
+    ]
+  },
+  {
+    "entry": "8VZ3",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9D8N",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9D8O",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZFJ"
+    ]
+  },
+  {
+    "entry": "9DF1",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9DF2",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IMS"
+    ]
+  },
+  {
+    "entry": "9DF3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IMS"
+    ]
+  },
+  {
+    "entry": "9DF4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1A4E"
+    ]
+  },
+  {
+    "entry": "9DF8",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZFJ"
+    ]
+  },
+  {
+    "entry": "9DFB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZFJ"
+    ]
+  },
+  {
+    "entry": "9DMM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9E5D",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9E5F",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9E9I",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9EHA",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9EK5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BLD"
+    ]
+  },
+  {
+    "entry": "9F2E",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9F2F",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9F84",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IAP"
+    ]
+  },
+  {
+    "entry": "9F85",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9FB3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IB0",
+      "PG6"
+    ]
+  },
+  {
+    "entry": "9FDX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9F15",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9EW8",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1H7Q"
+    ]
+  },
+  {
+    "entry": "9E9H",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9DEX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9DDU",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9FF6",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9FF8",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9FHA",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9FQH",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IEW"
+    ]
+  },
+  {
+    "entry": "9FQP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IEZ"
+    ]
+  },
+  {
+    "entry": "9FQS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IE0"
+    ]
+  },
+  {
+    "entry": "9FRD",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IEZ"
+    ]
+  },
+  {
+    "entry": "9FRU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IBW"
+    ]
+  },
+  {
+    "entry": "9FZR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IHC"
+    ]
+  },
+  {
+    "entry": "9G5H",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9G6A",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IJC"
+    ]
+  },
+  {
+    "entry": "9G6T",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9G6U",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1II1"
+    ]
+  },
+  {
+    "entry": "9GHR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ILN",
+      "MES"
+    ]
+  },
+  {
+    "entry": "9GHV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ILI",
+      "MES"
+    ]
+  },
+  {
+    "entry": "9GL7",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IMS"
+    ]
+  },
+  {
+    "entry": "9GL8",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IMT"
+    ]
+  },
+  {
+    "entry": "9GL9",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IMT"
+    ]
+  },
+  {
+    "entry": "9GNS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4"
+    ]
+  },
+  {
+    "entry": "9GZH",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9H0V",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9H2T",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IR3"
+    ]
+  },
+  {
+    "entry": "9GHU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ILK",
+      "MES"
+    ]
+  },
+  {
+    "entry": "9FZS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IHD"
+    ]
+  },
+  {
+    "entry": "9FQI",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9H2W",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9H5X",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9H5Y",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HDS",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HDT",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HDU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XMP"
+    ]
+  },
+  {
+    "entry": "9HDW",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HDZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HGV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IUR"
+    ]
+  },
+  {
+    "entry": "9HGW",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IUS"
+    ]
+  },
+  {
+    "entry": "9HGY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IUU"
+    ]
+  },
+  {
+    "entry": "9HIL",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HMC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IWC"
+    ]
+  },
+  {
+    "entry": "9HMD",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IWD"
+    ]
+  },
+  {
+    "entry": "9HO8",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOA",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOD",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "OMP"
+    ]
+  },
+  {
+    "entry": "9HOG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOH",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HMR",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HGU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IUQ"
+    ]
+  },
+  {
+    "entry": "9HDY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HDX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "TMP"
+    ]
+  },
+  {
+    "entry": "9HVU",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HVT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IXW"
+    ]
+  },
+  {
+    "entry": "9HVS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "UEP"
+    ]
+  },
+  {
+    "entry": "9HQY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HQS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HQR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HQQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HPR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U6M"
+    ]
+  },
+  {
+    "entry": "9HP6",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HP5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HP4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HP2",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HP1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HP0",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOR",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HOQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HOJ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HVV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U6M"
+    ]
+  },
+  {
+    "entry": "9HW1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9HW8",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9HY0",
+    "status": "eligible",
+    "qualified_ccds": [
+      "U5P"
+    ]
+  },
+  {
+    "entry": "9I4H",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1IZ5"
+    ]
+  },
+  {
+    "entry": "9I4W",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9I7Y",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9IAP",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9IAW",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9IAY",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9IB4",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9IB5",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9II5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1D9F"
+    ]
+  },
+  {
+    "entry": "9INN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1D9T"
+    ]
+  },
+  {
+    "entry": "9INO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1D9U"
+    ]
+  },
+  {
+    "entry": "9INQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "CIT",
+      "A1D9W"
+    ]
+  },
+  {
+    "entry": "9JJS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1D9T"
+    ]
+  },
+  {
+    "entry": "9JJZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ECA"
+    ]
+  },
+  {
+    "entry": "9JRP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EC7"
+    ]
+  },
+  {
+    "entry": "9JRU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ECZ"
+    ]
+  },
+  {
+    "entry": "9JT4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EC0"
+    ]
+  },
+  {
+    "entry": "9JT6",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9JYO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9JT5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EC3"
+    ]
+  },
+  {
+    "entry": "9IVB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1L3A"
+    ]
+  },
+  {
+    "entry": "9KF0",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KEZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KEY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KEW",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KES",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8",
+      "A1EFC"
+    ]
+  },
+  {
+    "entry": "9KEQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KEL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KEC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KEB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8",
+      "A1EE8"
+    ]
+  },
+  {
+    "entry": "9KE9",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KE7",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KE5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZ6",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZ4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE4"
+    ]
+  },
+  {
+    "entry": "9JZ3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JZ2",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JYV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JYT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JYS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JYR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9JYP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "P33"
+    ]
+  },
+  {
+    "entry": "9KFC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1AYA",
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KGO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KL4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1L53"
+    ]
+  },
+  {
+    "entry": "9KPN",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9KX1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KX7",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KX9",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXD",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8",
+      "53E"
+    ]
+  },
+  {
+    "entry": "9KXE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXF",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXH",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EVL",
+      "PE4"
+    ]
+  },
+  {
+    "entry": "9KXL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KXK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KG9",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KFZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9KFH",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PE8"
+    ]
+  },
+  {
+    "entry": "9NJN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BYS"
+    ]
+  },
+  {
+    "entry": "9NIS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BYK"
+    ]
+  },
+  {
+    "entry": "9NF2",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9ND5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BXA"
+    ]
+  },
+  {
+    "entry": "9NAD",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9N4C",
+    "status": "eligible",
+    "qualified_ccds": [
+      "GSP"
+    ]
+  },
+  {
+    "entry": "9N4A",
+    "status": "eligible",
+    "qualified_ccds": [
+      "GNP"
+    ]
+  },
+  {
+    "entry": "9N44",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9MYF",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1AE5"
+    ]
+  },
+  {
+    "entry": "9MSS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BYO"
+    ]
+  },
+  {
+    "entry": "9MSR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BRC"
+    ]
+  },
+  {
+    "entry": "9MB3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ND0"
+    ]
+  },
+  {
+    "entry": "9M4O",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BIJ"
+    ]
+  },
+  {
+    "entry": "9M4M",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1L8J"
+    ]
+  },
+  {
+    "entry": "9M3N",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EMT"
+    ]
+  },
+  {
+    "entry": "9M23",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1L8D"
+    ]
+  },
+  {
+    "entry": "9M22",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9M1X",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9LWY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EMB"
+    ]
+  },
+  {
+    "entry": "9LSO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9LSN",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9LNY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9LMZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9LHF",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ELW"
+    ]
+  },
+  {
+    "entry": "9L6A",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9NTP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1B6E"
+    ]
+  },
+  {
+    "entry": "9NZM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9O0N",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9O0O",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9O0R",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9O0S",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9O3M",
+    "status": "eligible",
+    "qualified_ccds": [
+      "7V7"
+    ]
+  },
+  {
+    "entry": "9O63",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9O69",
+    "status": "eligible",
+    "qualified_ccds": [
+      "4WI"
+    ]
+  },
+  {
+    "entry": "9ODR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CAV"
+    ]
+  },
+  {
+    "entry": "9OGI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CA7"
+    ]
+  },
+  {
+    "entry": "9OU0",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9OU4",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9OUI",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9OUJ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9P0V",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9P45",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9PFM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "SWL"
+    ]
+  },
+  {
+    "entry": "9PLY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9PFL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CH2"
+    ]
+  },
+  {
+    "entry": "9P0T",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9OU3",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9OU2",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9OS3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C4U"
+    ]
+  },
+  {
+    "entry": "9OGJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CA6"
+    ]
+  },
+  {
+    "entry": "9PSV",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9PSW",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CKV"
+    ]
+  },
+  {
+    "entry": "9PSX",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CKW"
+    ]
+  },
+  {
+    "entry": "9PSY",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9PT1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CK0"
+    ]
+  },
+  {
+    "entry": "9PT3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CK1"
+    ]
+  },
+  {
+    "entry": "9PZF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9PZY",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Q1N",
+    "status": "eligible",
+    "qualified_ccds": [
+      "EI2"
+    ]
+  },
+  {
+    "entry": "9Q1O",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Q45",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Q4A",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1COG"
+    ]
+  },
+  {
+    "entry": "9Q4B",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1COH"
+    ]
+  },
+  {
+    "entry": "9Q4C",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1COI"
+    ]
+  },
+  {
+    "entry": "9Q5G",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Q5X",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQT"
+    ]
+  },
+  {
+    "entry": "9Q5Y",
+    "status": "eligible",
+    "qualified_ccds": [
+      "B3P",
+      "A1CQR"
+    ]
+  },
+  {
+    "entry": "9Q5Z",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQS",
+      "B3P"
+    ]
+  },
+  {
+    "entry": "9Q62",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQQ",
+      "B3P"
+    ]
+  },
+  {
+    "entry": "9Q64",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQV"
+    ]
+  },
+  {
+    "entry": "9Q66",
+    "status": "eligible",
+    "qualified_ccds": [
+      "B3P",
+      "A1CQP"
+    ]
+  },
+  {
+    "entry": "9Q6I",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQX"
+    ]
+  },
+  {
+    "entry": "9Q5S",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1COU"
+    ]
+  },
+  {
+    "entry": "9Q5R",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1COT"
+    ]
+  },
+  {
+    "entry": "9PT0",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CKZ"
+    ]
+  },
+  {
+    "entry": "9Q6J",
+    "status": "eligible",
+    "qualified_ccds": [
+      "B3P",
+      "A1CQ0"
+    ]
+  },
+  {
+    "entry": "9Q6K",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQZ",
+      "B3P"
+    ]
+  },
+  {
+    "entry": "9Q6L",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQY",
+      "B3P"
+    ]
+  },
+  {
+    "entry": "9Q6X",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CQ1",
+      "B3P"
+    ]
+  },
+  {
+    "entry": "9QAM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "CPF"
+    ]
+  },
+  {
+    "entry": "9QAN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "X92"
+    ]
+  },
+  {
+    "entry": "9QAO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "X93"
+    ]
+  },
+  {
+    "entry": "9QAP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I5A"
+    ]
+  },
+  {
+    "entry": "9QAR",
+    "status": "eligible",
+    "qualified_ccds": [
+      "X92",
+      "1PE"
+    ]
+  },
+  {
+    "entry": "9QAS",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4",
+      "X93"
+    ]
+  },
+  {
+    "entry": "9QAT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I5A",
+      "P6G"
+    ]
+  },
+  {
+    "entry": "9QAU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4",
+      "X94"
+    ]
+  },
+  {
+    "entry": "9QAV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4",
+      "EAL"
+    ]
+  },
+  {
+    "entry": "9QBA",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I41"
+    ]
+  },
+  {
+    "entry": "9QBU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I5L"
+    ]
+  },
+  {
+    "entry": "9QBV",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I5F"
+    ]
+  },
+  {
+    "entry": "9QDZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I6F"
+    ]
+  },
+  {
+    "entry": "9QHZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "AGS"
+    ]
+  },
+  {
+    "entry": "9QI4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ANP"
+    ]
+  },
+  {
+    "entry": "9QQX",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QRO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QTC",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QY7",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QPU",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1I9A"
+    ]
+  },
+  {
+    "entry": "9QAQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "X94"
+    ]
+  },
+  {
+    "entry": "9QYF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QYK",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QZI",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9R3L",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9R3M",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9R3O",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RFQ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RMO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JIA"
+    ]
+  },
+  {
+    "entry": "9RP6",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JIC"
+    ]
+  },
+  {
+    "entry": "9RT3",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RTI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "AGS"
+    ]
+  },
+  {
+    "entry": "9RUR",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RUS",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RZO",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JKA"
+    ]
+  },
+  {
+    "entry": "9RZP",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JJ9"
+    ]
+  },
+  {
+    "entry": "9S18",
+    "status": "eligible",
+    "qualified_ccds": [
+      "FLC"
+    ]
+  },
+  {
+    "entry": "9S1B",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JKU"
+    ]
+  },
+  {
+    "entry": "9S1I",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JKW"
+    ]
+  },
+  {
+    "entry": "9S3X",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RFT",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RDF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9RAL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JDV"
+    ]
+  },
+  {
+    "entry": "9R3H",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QZH",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9QYE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "AR6"
+    ]
+  },
+  {
+    "entry": "9SXG",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SXF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SXE",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SWH",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SUN",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JP8"
+    ]
+  },
+  {
+    "entry": "9SUK",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SSB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "ZED"
+    ]
+  },
+  {
+    "entry": "9SSA",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SS9",
+    "status": "eligible",
+    "qualified_ccds": [
+      "PG4",
+      "MCO"
+    ]
+  },
+  {
+    "entry": "9SS8",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JPY",
+      "PG4"
+    ]
+  },
+  {
+    "entry": "9SS7",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JPY"
+    ]
+  },
+  {
+    "entry": "9SLX",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SLW",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SLV",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SLU",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9S9Q",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JMR"
+    ]
+  },
+  {
+    "entry": "9S9P",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JMR"
+    ]
+  },
+  {
+    "entry": "9S9O",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JMR"
+    ]
+  },
+  {
+    "entry": "9S9N",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JMP"
+    ]
+  },
+  {
+    "entry": "9S9M",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JMO"
+    ]
+  },
+  {
+    "entry": "9S9L",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JMS"
+    ]
+  },
+  {
+    "entry": "9S95",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9S94",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9S89",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9S6M",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JL2"
+    ]
+  },
+  {
+    "entry": "9SXJ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SYO",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9SZZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JQW"
+    ]
+  },
+  {
+    "entry": "9T04",
+    "status": "eligible",
+    "qualified_ccds": [
+      "FLC"
+    ]
+  },
+  {
+    "entry": "9T08",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JSO"
+    ]
+  },
+  {
+    "entry": "9T0B",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JSO"
+    ]
+  },
+  {
+    "entry": "9T0D",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JSR"
+    ]
+  },
+  {
+    "entry": "9T1O",
+    "status": "eligible",
+    "qualified_ccds": [
+      "5OG"
+    ]
+  },
+  {
+    "entry": "9T1Q",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JSR"
+    ]
+  },
+  {
+    "entry": "9T2V",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JS8"
+    ]
+  },
+  {
+    "entry": "9T3Q",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JS8"
+    ]
+  },
+  {
+    "entry": "9T3V",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JTG"
+    ]
+  },
+  {
+    "entry": "9T3W",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JTF"
+    ]
+  },
+  {
+    "entry": "9T6K",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JT6"
+    ]
+  },
+  {
+    "entry": "9TBM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TBR",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TBW",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TC0",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TC2",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TC5",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TF9",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFA",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFB",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFC",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9T3M",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFD",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFE",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFF",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFG",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFH",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFI",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFJ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFK",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFL",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TFM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TH7",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TKT",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TM5",
+    "status": "eligible",
+    "qualified_ccds": [
+      "35R"
+    ]
+  },
+  {
+    "entry": "9TMT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JWV"
+    ]
+  },
+  {
+    "entry": "9TMY",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JW0"
+    ]
+  },
+  {
+    "entry": "9TN1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JWY"
+    ]
+  },
+  {
+    "entry": "9TN3",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1JWY"
+    ]
+  },
+  {
+    "entry": "9TT2",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9TTA",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U2P",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U5T",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U7G",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EOH"
+    ]
+  },
+  {
+    "entry": "9U7S",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EOJ"
+    ]
+  },
+  {
+    "entry": "9U8J",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U50",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U8L",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U8T",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U8U",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U95",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U97",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9U99",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9UG4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1L84"
+    ]
+  },
+  {
+    "entry": "9UHC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EPE"
+    ]
+  },
+  {
+    "entry": "9UHI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EPF"
+    ]
+  },
+  {
+    "entry": "9UJ1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EPD"
+    ]
+  },
+  {
+    "entry": "9USB",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9V6G",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ERC",
+      "A1ERA"
+    ]
+  },
+  {
+    "entry": "9V6P",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ERF"
+    ]
+  },
+  {
+    "entry": "9VCZ",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9VE2",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9VGT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ESV"
+    ]
+  },
+  {
+    "entry": "9VLC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ESK"
+    ]
+  },
+  {
+    "entry": "9VLE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ESM"
+    ]
+  },
+  {
+    "entry": "9VLJ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ESP"
+    ]
+  },
+  {
+    "entry": "9VLM",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ESP"
+    ]
+  },
+  {
+    "entry": "9VLD",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ESL"
+    ]
+  },
+  {
+    "entry": "9VDF",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ERX"
+    ]
+  },
+  {
+    "entry": "9V84",
+    "status": "eligible",
+    "qualified_ccds": [
+      "9N8"
+    ]
+  },
+  {
+    "entry": "9V6W",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ERK"
+    ]
+  },
+  {
+    "entry": "9V6I",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1ERB"
+    ]
+  },
+  {
+    "entry": "9VNG",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9VOD",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9VOE",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9VOF",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9VON",
+    "status": "eligible",
+    "qualified_ccds": [
+      "CC9"
+    ]
+  },
+  {
+    "entry": "9VZG",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9W28",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9W29",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9W2L",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EVI"
+    ]
+  },
+  {
+    "entry": "9WFK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1MBJ"
+    ]
+  },
+  {
+    "entry": "9WGT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1MBK"
+    ]
+  },
+  {
+    "entry": "9WPB",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9WR8",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1BYK"
+    ]
+  },
+  {
+    "entry": "9WUQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1MCB"
+    ]
+  },
+  {
+    "entry": "9WYI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "4N4"
+    ]
+  },
+  {
+    "entry": "9XAM",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XB3",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XB7",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XBZ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XDS",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XB0",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9WNN",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9WN5",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9W1A",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1EUM"
+    ]
+  },
+  {
+    "entry": "9VOM",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9YE1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CVR"
+    ]
+  },
+  {
+    "entry": "9YDG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CU7"
+    ]
+  },
+  {
+    "entry": "9Y76",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Y5X",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Y5D",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CSM"
+    ]
+  },
+  {
+    "entry": "9Y5B",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CSL"
+    ]
+  },
+  {
+    "entry": "9Y5A",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CSK",
+      "PG4"
+    ]
+  },
+  {
+    "entry": "9Y53",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CSF"
+    ]
+  },
+  {
+    "entry": "9Y4Q",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CR9"
+    ]
+  },
+  {
+    "entry": "9Y3M",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CR8"
+    ]
+  },
+  {
+    "entry": "9Y3K",
+    "status": "eligible",
+    "qualified_ccds": [
+      "RW2"
+    ]
+  },
+  {
+    "entry": "9XZZ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "B3P",
+      "2P6"
+    ]
+  },
+  {
+    "entry": "9XZE",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XLU"
+    ]
+  },
+  {
+    "entry": "9XZD",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XLH"
+    ]
+  },
+  {
+    "entry": "9XZC",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XM9"
+    ]
+  },
+  {
+    "entry": "9XZB",
+    "status": "eligible",
+    "qualified_ccds": [
+      "XM3"
+    ]
+  },
+  {
+    "entry": "9XYL",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CRK"
+    ]
+  },
+  {
+    "entry": "9XYK",
+    "status": "eligible",
+    "qualified_ccds": [
+      "B3P",
+      "A1CRL"
+    ]
+  },
+  {
+    "entry": "9XV1",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1E1G"
+    ]
+  },
+  {
+    "entry": "9XTK",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XJT",
+    "status": "eligible",
+    "qualified_ccds": [
+      "P7M"
+    ]
+  },
+  {
+    "entry": "9XJQ",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1E0I"
+    ]
+  },
+  {
+    "entry": "9XHG",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XF8",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9XF7",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9YE4",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CVQ"
+    ]
+  },
+  {
+    "entry": "9YMN",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9YMO",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9YMP",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9YMR",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Z6D",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C13"
+    ]
+  },
+  {
+    "entry": "9ZBG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C1D"
+    ]
+  },
+  {
+    "entry": "9ZLG",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C24"
+    ]
+  },
+  {
+    "entry": "9ZLI",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C24"
+    ]
+  },
+  {
+    "entry": "9ZO9",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9ZS0",
+    "status": "no_qualified_ligand",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9Z5Z",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1C05"
+    ]
+  },
+  {
+    "entry": "9YV2",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CZA"
+    ]
+  },
+  {
+    "entry": "9YMQ",
+    "status": "source_disagreement",
+    "qualified_ccds": []
+  },
+  {
+    "entry": "9YK2",
+    "status": "eligible",
+    "qualified_ccds": [
+      "A1CXJ"
+    ]
+  }
+]

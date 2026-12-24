@@ -1,0 +1,20 @@
+# Data and evaluation
+
+[Results by dataset](../results/OVERVIEW.md) · [Timing](../results/TIMING.md) · [GPU comparison](../results/GPU.md)
+
+| Task | Start here |
+|---|---|
+| Test the five CPU configurations on one case | [Reproduction guide](reproduce.md) |
+| Run the full CPU comparison | [All eight panels](suite.md) |
+| Check that each invocation used the expected arguments | [Execution audits](../results/audits/README.md) |
+| Understand the 38 corrected measurements | [Repairs and rescoring](../datasets/corrections/README.md) |
+| Find the source datasets and usage terms | [Data sources](../datasets/README.md) |
+| Identify the 2,094 original cases | [Case list](../datasets/original/cohorts.csv) and [methods](../datasets/original/README.md) |
+| Rebuild the 678 additional cross-docks | [Expansion guide](../datasets/added/README.md) |
+| Check pocket selection and alignment | [PoseX](posex.md) and [Tide](tide.md) |
+| Score a first pose | [Evaluation protocol](protocol.md) |
+| Recompute results from per-case records | [Leaderboard](../results/README.md) |
+
+The original CPU records use two formats. [CPU outcomes](../results/records/cpu-original.csv) covers Astex, PoseBusters, Wierbowski, Tide and the two CPU GNINA configurations on PoseX. The [independent-pocket records](../results/records/posex-independent.csv) supply the other three CPU configurations and the six GPU runs on the same PoseX cases. The added [PoseX](../results/records/posex-added.csv), [Wierbowski](../results/records/wierbowski-added.csv) and [Tide](../results/records/tide-added.csv) files each contain all five CPU configurations.
+
+Use the case identifier within its dataset to join predictions. Treat a missing prediction as a miss. A missing record in a purportedly complete results file is a data error.

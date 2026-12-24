@@ -1,0 +1,3131 @@
+{
+  "entries": [
+    "9HOJ",
+    "9HOL",
+    "9HOM",
+    "9HOO",
+    "9HOQ",
+    "9HOR",
+    "9HOU",
+    "9HOV",
+    "9HOX",
+    "9HOY",
+    "9HOZ",
+    "9HP0",
+    "9HP1",
+    "9HP2",
+    "9HP4",
+    "9HP5",
+    "9HP6",
+    "9HPR",
+    "9HQQ",
+    "9HQR",
+    "9HQS",
+    "9HQY",
+    "9HVS",
+    "9HVT",
+    "9HVU"
+  ],
+  "fetched": "2026-12-23T23:25:26.648270+00:00",
+  "result": {
+    "data": {
+      "entries": [
+        {
+          "rcsb_id": "9HVU",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-15T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.15
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1717
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "502",
+                    "asym_id": "G"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.889,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.849,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "SO4"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "SO4",
+                  "type": "non-polymer",
+                  "formula": "O4 S",
+                  "formula_weight": 96.063,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 5
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "[O-]S(=O)(=O)[O-]"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.918,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "A1IXU"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "A1IXU",
+                  "type": "non-polymer",
+                  "formula": "C12 H17 N2 O9 P",
+                  "formula_weight": 364.245,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 24
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "CC(=C)C1=CC(=O)NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "F"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.978,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.978,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.973,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.973,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HVT",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-15T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.3
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.17298
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "504",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.843,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.924,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "SO4"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "SO4",
+                  "type": "non-polymer",
+                  "formula": "O4 S",
+                  "formula_weight": 96.063,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 5
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "[O-]S(=O)(=O)[O-]"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.961,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "A1IXW"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "A1IXW",
+                  "type": "non-polymer",
+                  "formula": "C12 H19 N2 O9 P",
+                  "formula_weight": 366.261,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 24
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "CC(C)C1=CC(=O)NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.989,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HVS",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-15T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.3
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1685
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "504",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.782,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.899,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "SO4"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "SO4",
+                  "type": "non-polymer",
+                  "formula": "O4 S",
+                  "formula_weight": 96.063,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 5
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "[O-]S(=O)(=O)[O-]"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.922,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "UEP"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "UEP",
+                  "type": "non-polymer",
+                  "formula": "C11 H17 N2 O9 P",
+                  "formula_weight": 352.234,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 23
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "CCC1=CC(=O)NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.986,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HQY",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-08T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.07
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.139
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.992,
+                      "average_occupancy": 0.89,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "602",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.993,
+                      "average_occupancy": 0.92,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "601",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.901,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HQS",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-08T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.1
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1398
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "GOL"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "GOL",
+                  "type": "non-polymer",
+                  "formula": "C3 H8 O3",
+                  "formula_weight": 92.094,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 6
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C(C(CO)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.577,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.864,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.991,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HQR",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-08T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.2
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1415
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.655,
+                      "average_occupancy": 0.87,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.9,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.993,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HQQ",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-08T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.15
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1505
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.639,
+                      "average_occupancy": 0.95,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.994,
+                      "average_occupancy": 0.96,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HPR",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-07-08T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.1
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.15
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.567,
+                      "average_occupancy": 0.82,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U6M"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U6M",
+                  "type": "non-polymer",
+                  "formula": "C10 H15 N2 O9 P",
+                  "formula_weight": 338.208,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 22
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "CC1=CC(=O)NC(=O)N1[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.991,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HP6",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.5
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1882
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.981,
+                      "average_occupancy": 0.87,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.927,
+                      "average_occupancy": 0.86,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HP5",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.0
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1481
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.994,
+                      "average_occupancy": 0.92,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HP4",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.1
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1468
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.794,
+                      "average_occupancy": 1.0,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.993,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HP2",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.0
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1464
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.827,
+                      "average_occupancy": 1.0,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.845,
+                      "average_occupancy": 1.0,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.989,
+                      "average_occupancy": 0.96,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HP1",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.7
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1904
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.545,
+                      "average_occupancy": 0.5,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.976,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HP0",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.44
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.191
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.858,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.858,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.733,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.733,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOZ",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.4
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1993
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.799,
+                      "average_occupancy": 1.0,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "601",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.886,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.886,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.897,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.897,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOY",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.2
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1498
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.987,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.987,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOX",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              2.0
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.2475
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.993,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.983,
+                      "average_occupancy": 0.99,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOV",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              0.92
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1372
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.997,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.778,
+                      "average_occupancy": 1.0,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOU",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.2
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1751
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "GOL"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "GOL",
+                  "type": "non-polymer",
+                  "formula": "C3 H8 O3",
+                  "formula_weight": 92.094,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 6
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C(C(CO)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.774,
+                      "average_occupancy": 0.77,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.994,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.835,
+                      "average_occupancy": 1.0,
+                      "completeness": 0.875,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOR",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.3
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1677
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "OMP"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "OMP",
+                  "type": "non-polymer",
+                  "formula": "C10 H13 N2 O11 P",
+                  "formula_weight": 368.191,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 24
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=C(N(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.92,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    },
+                    {
+                      "RSCC": 0.92,
+                      "average_occupancy": 0.5,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOQ",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              0.93
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1232
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "SO4"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "SO4",
+                  "type": "non-polymer",
+                  "formula": "O4 S",
+                  "formula_weight": 96.063,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 5
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "[O-]S(=O)(=O)[O-]"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.78,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.647,
+                      "average_occupancy": 0.92,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.996,
+                      "average_occupancy": 0.94,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOO",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              0.83
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1208
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.997,
+                      "average_occupancy": 0.93,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOM",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.1
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1473
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "CO2"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "CO2",
+                  "type": "non-polymer",
+                  "formula": "C O2",
+                  "formula_weight": 44.01,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 3
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C(=O)=O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "505",
+                    "asym_id": "F"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.836,
+                      "average_occupancy": 0.48,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "SO4"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "SO4",
+                  "type": "non-polymer",
+                  "formula": "O4 S",
+                  "formula_weight": 96.063,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 5
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "[O-]S(=O)(=O)[O-]"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "504",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.901,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.839,
+                      "average_occupancy": 0.77,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.936,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "B"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.994,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOL",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.2
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1488
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.508,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.993,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.989,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "rcsb_id": "9HOJ",
+          "rcsb_accession_info": {
+            "initial_release_date": "2026-06-24T00:00:00Z"
+          },
+          "rcsb_entry_info": {
+            "resolution_combined": [
+              1.15
+            ]
+          },
+          "refine": [
+            {
+              "ls_R_factor_R_free": 0.1618
+            }
+          ],
+          "polymer_entities": [
+            {
+              "rcsb_entity_source_organism": [
+                {
+                  "ncbi_taxonomy_id": 9606
+                }
+              ],
+              "rcsb_polymer_entity_container_identifiers": {
+                "uniprot_ids": [
+                  "P11172"
+                ],
+                "auth_asym_ids": [
+                  "A",
+                  "B"
+                ]
+              }
+            }
+          ],
+          "nonpolymer_entities": [
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "OMP"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "OMP",
+                  "type": "non-polymer",
+                  "formula": "C10 H13 N2 O11 P",
+                  "formula_weight": 368.191,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 24
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=C(N(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "503",
+                    "asym_id": "H"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.983,
+                      "average_occupancy": 0.18,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "503",
+                    "asym_id": "E"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.976,
+                      "average_occupancy": 0.27,
+                      "completeness": 1.0,
+                      "alt_id": "A"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "PRO"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "PRO",
+                  "type": "L-peptide linking",
+                  "formula": "C5 H9 N O2",
+                  "formula_weight": 115.13,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 8
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1C[C@H](NC1)C(=O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "502",
+                    "asym_id": "G"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.946,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "502",
+                    "asym_id": "D"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.966,
+                      "average_occupancy": 1.0,
+                      "completeness": 1.0,
+                      "alt_id": null
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "rcsb_nonpolymer_entity_container_identifiers": {
+                "nonpolymer_comp_id": "U5P"
+              },
+              "nonpolymer_comp": {
+                "chem_comp": {
+                  "id": "U5P",
+                  "type": "non-polymer",
+                  "formula": "C9 H13 N2 O9 P",
+                  "formula_weight": 324.181,
+                  "pdbx_release_status": "REL"
+                },
+                "rcsb_chem_comp_info": {
+                  "atom_count_heavy": 21
+                },
+                "rcsb_chem_comp_descriptor": {
+                  "SMILES_stereo": "C1=CN(C(=O)NC1=O)[C@H]2[C@@H]([C@@H]([C@H](O2)COP(=O)(O)O)O)O"
+                }
+              },
+              "nonpolymer_entity_instances": [
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "B",
+                    "auth_seq_id": "501",
+                    "asym_id": "F"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.999,
+                      "average_occupancy": 0.86,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                },
+                {
+                  "rcsb_nonpolymer_entity_instance_container_identifiers": {
+                    "auth_asym_id": "A",
+                    "auth_seq_id": "501",
+                    "asym_id": "C"
+                  },
+                  "rcsb_nonpolymer_instance_validation_score": [
+                    {
+                      "RSCC": 0.998,
+                      "average_occupancy": 0.77,
+                      "completeness": 1.0,
+                      "alt_id": "B"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

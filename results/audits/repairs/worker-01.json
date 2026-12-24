@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "preparation": "standard",
+  "worker_manifest_sha256": "27d938ee82ffb3a8cb84d16f3c82fb331806657a09397e6b7027454634881fe0",
+  "worker_configuration_sha256": "62f114bfa8b076836207cb3f67dad723c692140a1a105d12a3418aece09947da",
+  "roster_sha256": "d5717ff09aed795ad75f66ed3708d48fc17c582a32446087e100bd27c6d1ab31",
+  "roster_verified": true,
+  "cases": [
+    "1OF1_1E2I",
+    "1OF1_1E2K",
+    "1OF1_1P7C",
+    "w1975"
+  ],
+  "case_count": 4,
+  "cpu_model": "AMD EPYC 9654 96-Core Processor",
+  "architecture": "x86_64",
+  "lanes": 4,
+  "methods": [
+    "vina",
+    "qvina2",
+    "gnina",
+    "ensemble",
+    "smina"
+  ],
+  "binary_sha256": {
+    "vina": "f31f774f723bba7bbe6e9d1c47577020eea9a8da16424284c043d22593570644",
+    "qvina2": "596f45df454fe620e998f809868324a585df28b402e4350c69c73a55e00d91f0",
+    "gnina": "73fec883029c824fc63683d613dcfc37586e7bb2f6514554428016e892ea2016",
+    "ensemble": "73fec883029c824fc63683d613dcfc37586e7bb2f6514554428016e892ea2016",
+    "smina": "21db6eb2853bc411f2a734ee372d539cd41405db57e51aae39e250d7ad9c15f8"
+  },
+  "bootstrap_sha256": "f93cf1e55b59aea1fb07197ddf8697ba50352c1b3c7af9cd4f4d0822972102e0",
+  "bootstrap_verified": true,
+  "artifact_checks": {
+    "input_verified": 16,
+    "command_and_box_verified": 20,
+    "prediction_verified": 20,
+    "pdbqt_verified": 8,
+    "pdbqt_map_verified": 8
+  },
+  "receipt_count": 20,
+  "receipt_inventory_sha256": "4b4d1a8593e4ca1e5767c2052e76c8418e90ff89cecb9fa6fa7f774177fc2c7a",
+  "prediction_count": 20,
+  "prediction_inventory_sha256": "fc699ec7ab73861fc02ee605ad5331e0daaa242765229ebcf80f3e6f9e80035f",
+  "score_count": 0,
+  "score_inventory_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "pdbqt_receipt_count": 4,
+  "pdbqt_receipt_inventory_sha256": "960fed327f9bfe64a5076893a157729e1a65daeae4977bedc0f2579a7071239e",
+  "shard": "worker-01",
+  "frozen_roster_sha256": "d5717ff09aed795ad75f66ed3708d48fc17c582a32446087e100bd27c6d1ab31",
+  "frozen_inputs_sha256": "14494aad9bcd8b4a64adc46f4a7cbbd10366912c36b261472f73abd990733d8d"
+}

@@ -1,0 +1,48 @@
+{
+  "format": "original-cohorts-v1",
+  "frozen_inputs_sha256": "5b0e7e25a2732c9fb5b9c79faff954945bf4c9b42c4d88257e712b2b949e0c43",
+  "frozen_references_sha256": "8ab89d6eda580f1d00db7b82e6087cf5208cb34c7c56fbd6222a5cf066dd5db1",
+  "source_files": {
+    "astex_diverse_set.tar.gz": {
+      "sha256": "e3cff1519d717bde4c3f92412ad5e63db7d09457de93da75d69a691d27c5b20a",
+      "url": "https://www.ccdc.cam.ac.uk/support-and-resources/downloads/",
+      "manual": true
+    },
+    "astex_non_native_set.tar.gz": {
+      "sha256": "5d1c5949a12c69931c8cb36567cb1c5ff6c23702caea6100d5edfa591b7b3eb9",
+      "url": "https://www.ccdc.cam.ac.uk/support-and-resources/downloads/",
+      "manual": true
+    },
+    "posebusters_paper_data.zip": {
+      "sha256": "495a8f432ee5612c0dfa3cc582829f112bfca3c29dddc2db2c3a8dc7609e721c",
+      "provider_md5": "f004ac7c4e68317b5348497d2bb6bee6",
+      "url": "https://zenodo.org/records/8278563/files/posebusters_paper_data.zip"
+    },
+    "crossdocked_ds_data.tar.gz": {
+      "sha256": "166ade36ad9a761c797bd4c85bfca19125b24dd3da4584e60d79ebe69c380f02",
+      "url": "https://bits.csb.pitt.edu/files/gnina1.0_paper/crossdocked_ds_data.tar.gz"
+    },
+    "ds_cd_input_pairs.txt": {
+      "sha256": "751146cdd7964f2d05cc94f8013bb6310431fd04b8f21d63e2535f5e0fdc5ee9",
+      "url": "https://raw.githubusercontent.com/gnina/models/0207e0250ac7066d4d2b137d2735487608ee6e5a/data/Gnina1.0/ds_cd_input_pairs.txt"
+    },
+    "cd_not_training.txt": {
+      "url": "https://raw.githubusercontent.com/gnina/models/0207e0250ac7066d4d2b137d2735487608ee6e5a/data/Gnina1.0/cd_not_training.txt",
+      "sha256": "076d93ff501af55286a30b9c24d9f18926a8cc394b75290a4aed8faced9843ae",
+      "verification": "The pinned list must select exactly the frozen 178-case subset from the pinned pair list."
+    },
+    "posex_set.zip": {
+      "sha256": "66e2314ddcd9eea769a8fb000ffe21be5d6bbf799eb3ebe288ad657490eae186",
+      "url": "https://huggingface.co/datasets/CataAI/PoseX/resolve/1132b55332a0fcb8abfbe8d8d5cabfb35e03c6f0/posex_set.zip"
+    },
+    "posex_cif.zip": {
+      "sha256": "9fab878c2c972825b149e0ee88596f07cacc78bd540b654259ae124d97d7dcc6",
+      "url": "https://huggingface.co/datasets/CataAI/PoseX/resolve/1132b55332a0fcb8abfbe8d8d5cabfb35e03c6f0/posex_cif.zip"
+    }
+  },
+  "original_roster_sha256": {
+    "astex.csv": "bf8654fe169578764daafe1753ac168e959a978435dbb75205728416518f8148",
+    "subset.csv": "8358d4441fb50f6aaeac22624de67ec364fa0083ee5c672c9fadfc9774efc188",
+    "posebusters-v2-ids.txt": "a69a7b6b9a5a52531933078ef983e6c069e3a987a1d7a733bd7d72cbe1793de6"
+  }
+}

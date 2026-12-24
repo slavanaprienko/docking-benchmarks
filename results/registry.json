@@ -1,0 +1,473 @@
+{
+  "version": 1,
+  "cohorts": [
+    {
+      "id": "astex",
+      "title": "Astex Non-native",
+      "expected_cases": 1112,
+      "expected_groups": 65,
+      "description": "Alternative receptor cross-docking, 877 occupied and 235 apo receptors.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "native query complex",
+      "roster": {
+        "path": "datasets/original/astex.csv",
+        "case_columns": [
+          "query",
+          "receptor"
+        ],
+        "group_column": "query",
+        "site_column": "site",
+        "site_values": {
+          "1": "occupied",
+          "0": "apo"
+        }
+      },
+      "reference_cpu": "GNINA default"
+    },
+    {
+      "id": "posex",
+      "title": "PoseX-CD Human 463 \u2014 Independent Pocket",
+      "expected_cases": 463,
+      "expected_groups": 38,
+      "description": "A different bound molecule defines the site. The pinned verifier aligns the pocket proteins.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "PoseX receptor group",
+      "roster": {
+        "path": "datasets/original/cohorts.csv",
+        "filter": {
+          "panel": "PoseX-CD"
+        },
+        "case_column": "target",
+        "site": "independent",
+        "group_lookup": {
+          "path": "results/records/posex-independent.csv",
+          "filter": {
+            "engine": "AutoDock Vina"
+          },
+          "case_column": "case",
+          "group_column": "group"
+        }
+      },
+      "reference_cpu": "GNINA default",
+      "reference_gpu": "GNINA"
+    },
+    {
+      "id": "posebusters",
+      "title": "PoseBusters v2",
+      "expected_cases": 308,
+      "description": "Crystal-receptor redocking, supplied independent ligand conformers and a crystal-centered box.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "roster": {
+        "path": "datasets/original/cohorts.csv",
+        "filter": {
+          "panel": "PoseBusters-v2"
+        },
+        "case_column": "target",
+        "site": "crystal-centered"
+      },
+      "reference_cpu": "GNINA default"
+    },
+    {
+      "id": "wierbowski",
+      "title": "Wierbowski generalization subset",
+      "expected_cases": 178,
+      "expected_groups": 27,
+      "description": "Published GNINA 1.0 generalization subset with separately bound site ligand.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "pocket",
+      "roster": {
+        "path": "datasets/original/subset.csv",
+        "case_column": "target",
+        "group_column": "pocket",
+        "site": "independent"
+      },
+      "reference_cpu": "GNINA default"
+    },
+    {
+      "id": "tide",
+      "title": "Tide 2026",
+      "expected_cases": 33,
+      "expected_groups": 33,
+      "description": "One pair per human target with a 2025 receptor and a different 2026 reference structure.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "target",
+      "roster": {
+        "path": "datasets/original/cohorts.csv",
+        "filter": {
+          "panel": "Tide-2026"
+        },
+        "case_column": "target",
+        "group_column": "target",
+        "site": "independent"
+      },
+      "reference_cpu": "GNINA default"
+    },
+    {
+      "id": "wierbowski-extension",
+      "title": "Wierbowski extension",
+      "description": "Additional frozen cross-docking pairs beyond the original 178-case subset.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "pocket",
+      "roster": {
+        "path": "datasets/added/wierbowski/roster.csv",
+        "case_column": "target",
+        "group_column": "pocket",
+        "site": "independent"
+      },
+      "reference_cpu": "GNINA default",
+      "disjoint_from": [
+        "wierbowski"
+      ],
+      "expected_cases": 178,
+      "expected_groups": 84
+    },
+    {
+      "id": "posex-extension-human",
+      "title": "PoseX human extension",
+      "description": "Additional frozen human cross-docking cases, separate from the original 463.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "PoseX receptor group",
+      "roster": {
+        "path": "datasets/added/posex/roster.csv",
+        "filter": {
+          "cohort": "human"
+        },
+        "case_column": "target",
+        "group_column": "group",
+        "site": "independent"
+      },
+      "reference_cpu": "GNINA default",
+      "reference_gpu": "GNINA",
+      "disjoint_from": [
+        "posex"
+      ],
+      "expected_cases": 162,
+      "expected_groups": 7
+    },
+    {
+      "id": "posex-extension-nonhuman",
+      "title": "PoseX nonhuman extension",
+      "description": "Additional frozen nonhuman cross-docking cases with verified taxonomy.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "PoseX receptor group",
+      "roster": {
+        "path": "datasets/added/posex/roster.csv",
+        "filter": {
+          "cohort": "nonhuman"
+        },
+        "case_column": "target",
+        "group_column": "group",
+        "site": "independent"
+      },
+      "reference_cpu": "GNINA default",
+      "reference_gpu": "GNINA",
+      "disjoint_from": [
+        "posex",
+        "posex-extension-human"
+      ],
+      "expected_cases": 301,
+      "expected_groups": 39
+    },
+    {
+      "id": "tide-extension",
+      "title": "Tide extension",
+      "description": "Additional temporally eligible cross-docking pairs, separate from Tide 2026.",
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1",
+      "geometry_cutoff": "le",
+      "group_label": "UniProt accession",
+      "roster": {
+        "path": "datasets/added/tide/roster.csv",
+        "case_column": "target",
+        "group_column": "group",
+        "site": "independent"
+      },
+      "reference_cpu": "GNINA default",
+      "disjoint_from": [
+        "tide"
+      ],
+      "expected_cases": 37,
+      "expected_groups": 18
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpu-published-comparators",
+      "path": "results/records/cpu-original.csv",
+      "format": "cpu",
+      "backend": "CPU",
+      "cohort_column": "panel",
+      "cohort_map": {
+        "Astex": "astex",
+        "PoseX-CD": "posex",
+        "PoseBusters-v2": "posebusters",
+        "Wierbowski": "wierbowski",
+        "Tide-2026": "tide"
+      },
+      "engine_column": "engine",
+      "engine_map": {
+        "ensemble": "GNINA default",
+        "gnina": "GNINA fast",
+        "vina": "AutoDock Vina",
+        "qvina2": "QuickVina 2",
+        "smina": "smina"
+      },
+      "timing": "original-cpu-invocation",
+      "hardware_column": "cpu",
+      "expected": {
+        "astex": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ],
+        "posex": [
+          "GNINA default",
+          "GNINA fast"
+        ],
+        "posebusters": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ],
+        "wierbowski": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ],
+        "tide": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ]
+      }
+    },
+    {
+      "id": "posex-independent",
+      "path": "results/records/posex-independent.csv",
+      "format": "flags",
+      "cohort": "posex",
+      "backend_column": "backend",
+      "engine_column": "engine",
+      "engine_map": {},
+      "expected": {
+        "posex": [
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina",
+          "GNINA",
+          "Uni-Dock",
+          "Vina-GPU 2.1",
+          "AutoDock-GPU",
+          "Uni-Dock 2",
+          "SurfDock"
+        ]
+      }
+    },
+    {
+      "id": "wierbowski-extension-cpu",
+      "path": "results/records/wierbowski-added.csv",
+      "format": "cpu",
+      "cohort_column": "panel",
+      "cohort_map": {
+        "Wierbowski-extension": "wierbowski-extension"
+      },
+      "backend": "CPU",
+      "engine_column": "engine",
+      "engine_map": {
+        "ensemble": "GNINA default",
+        "gnina": "GNINA fast",
+        "vina": "AutoDock Vina",
+        "qvina2": "QuickVina 2",
+        "smina": "smina"
+      },
+      "timing": "extension-invocation",
+      "hardware_column": "cpu",
+      "expected": {
+        "wierbowski-extension": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ]
+      }
+    },
+    {
+      "id": "posex-extension-cpu",
+      "path": "results/records/posex-added.csv",
+      "format": "cpu",
+      "cohort_column": "panel",
+      "cohort_map": {
+        "PoseX-extension-human": "posex-extension-human",
+        "PoseX-extension-nonhuman": "posex-extension-nonhuman"
+      },
+      "backend": "CPU",
+      "engine_column": "engine",
+      "engine_map": {
+        "ensemble": "GNINA default",
+        "gnina": "GNINA fast",
+        "vina": "AutoDock Vina",
+        "qvina2": "QuickVina 2",
+        "smina": "smina"
+      },
+      "timing": "extension-invocation",
+      "hardware_column": "cpu",
+      "expected": {
+        "posex-extension-human": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ],
+        "posex-extension-nonhuman": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ]
+      }
+    },
+    {
+      "id": "tide-extension-cpu",
+      "path": "results/records/tide-added.csv",
+      "format": "cpu",
+      "cohort_column": "panel",
+      "cohort_map": {
+        "Tide-extension": "tide-extension"
+      },
+      "backend": "CPU",
+      "engine_column": "engine",
+      "engine_map": {
+        "ensemble": "GNINA default",
+        "gnina": "GNINA fast",
+        "vina": "AutoDock Vina",
+        "qvina2": "QuickVina 2",
+        "smina": "smina"
+      },
+      "timing": "extension-invocation",
+      "hardware_column": "cpu",
+      "expected": {
+        "tide-extension": [
+          "GNINA default",
+          "GNINA fast",
+          "AutoDock Vina",
+          "QuickVina 2",
+          "smina"
+        ]
+      }
+    }
+  ],
+  "engine_backends": {
+    "GNINA": "GPU",
+    "Uni-Dock": "GPU",
+    "Vina-GPU 2.1": "GPU",
+    "AutoDock-GPU": "GPU",
+    "Uni-Dock 2": "GPU",
+    "SurfDock": "GPU"
+  },
+  "pools": [
+    {
+      "title": "Original known-pocket CPU cohorts",
+      "backend": "CPU",
+      "cohorts": [
+        "astex",
+        "posex",
+        "posebusters",
+        "wierbowski",
+        "tide"
+      ],
+      "protocol": "known-pocket-pb044",
+      "metric": "joint-top1"
+    }
+  ],
+  "reported_timing": "results/records/posex-gpu-batch-timing.csv",
+  "expanded_cpu": {
+    "title": "Expanded known-pocket CPU cohorts",
+    "backend": "CPU",
+    "protocol": "known-pocket-pb044",
+    "metric": "joint-top1",
+    "reference": "GNINA default",
+    "engines": [
+      "GNINA default",
+      "GNINA fast",
+      "AutoDock Vina",
+      "QuickVina 2",
+      "smina"
+    ],
+    "expected_original_cases": 2094,
+    "expected_added_cases": 678,
+    "families": [
+      {
+        "title": "Astex Non-native",
+        "original": "astex",
+        "added": []
+      },
+      {
+        "title": "PoseX-CD all species",
+        "original": "posex",
+        "added": [
+          "posex-extension-human",
+          "posex-extension-nonhuman"
+        ],
+        "added_labels": [
+          "Added human",
+          "Added nonhuman"
+        ],
+        "subtotals": [
+          {
+            "title": "All human",
+            "cohorts": [
+              "posex",
+              "posex-extension-human"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "PoseBusters v2",
+        "original": "posebusters",
+        "added": []
+      },
+      {
+        "title": "Wierbowski",
+        "original": "wierbowski",
+        "added": [
+          "wierbowski-extension"
+        ]
+      },
+      {
+        "title": "Tide",
+        "original": "tide",
+        "added": [
+          "tide-extension"
+        ]
+      }
+    ]
+  }
+}

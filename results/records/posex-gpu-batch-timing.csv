@@ -1,0 +1,7 @@
+cohort,engine,backend,hardware,timing,seconds,source
+posex,GNINA,GPU,NVIDIA H100 shared host,batch seconds per successful output,8.55,Archived independent-pocket GPU throughput summary
+posex,Uni-Dock,GPU,NVIDIA H100 shared host,batch seconds per successful output,3.22,Archived independent-pocket GPU throughput summary
+posex,Vina-GPU 2.1,GPU,NVIDIA H100 shared host,batch seconds per successful output,3.99,Archived independent-pocket GPU throughput summary
+posex,AutoDock-GPU,GPU,NVIDIA H100 shared host,batch seconds per successful output,2.65,Archived independent-pocket GPU throughput summary
+posex,Uni-Dock 2,GPU,NVIDIA H100 shared host,batch seconds per successful output,2.94,Archived independent-pocket GPU throughput summary
+posex,SurfDock,GPU,NVIDIA H100 shared host,batch seconds per successful output,3.02,Archived independent-pocket GPU throughput summary

@@ -1,0 +1,19 @@
+panel,batch,site,case,cpu,engine,status,seconds,rmsd_angstrom,within_2A,valid_top1,evaluation_error,mol_pred_loaded,mol_true_loaded,mol_cond_loaded,sanitization,molecular_formula,molecular_bonds,tetrahedral_chirality,double_bond_stereochemistry,bond_lengths,bond_angles,internal_steric_clash,aromatic_ring_flatness,double_bond_flatness,internal_energy,minimum_distance_to_protein,minimum_distance_to_organic_cofactors,minimum_distance_to_inorganic_cofactors,volume_overlap_with_protein,volume_overlap_with_organic_cofactors,volume_overlap_with_inorganic_cofactors
+PoseX-extension-nonhuman,corrected,independent,7WA2_BEN,AMD EPYC 7702P 64-Core Processor,ensemble,0,48.11524937581271,0.7276374707839677,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7WA2_BEN,AMD EPYC 7702P 64-Core Processor,gnina,0,14.214767917059362,0.5571659656990307,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7WA2_BEN,AMD EPYC 7702P 64-Core Processor,smina,0,7.290391044691205,0.5573673673818929,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVU_BCZ,AMD EPYC 9965 192-Core Processor,ensemble,0,73.09359769895673,0.5676211960224113,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVU_BCZ,AMD EPYC 9965 192-Core Processor,gnina,0,50.398063596338034,0.5676211960224113,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVU_BCZ,AMD EPYC 9965 192-Core Processor,smina,0,57.703963465988636,0.5446486098952882,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVU_ZMR,AMD EPYC 7702P 64-Core Processor,ensemble,0,107.64558894652873,1.02798010427372,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVU_ZMR,AMD EPYC 7702P 64-Core Processor,gnina,0,71.50000826921314,1.02798010427372,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVU_ZMR,AMD EPYC 7702P 64-Core Processor,smina,0,78.94458696153015,6.413059642906672,0,0,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVV_BCZ,AMD EPYC 7702P 64-Core Processor,ensemble,0,101.8706820840016,1.3884870168953531,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVV_BCZ,AMD EPYC 7702P 64-Core Processor,gnina,0,69.39161563571543,0.9242857171657051,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVV_BCZ,AMD EPYC 7702P 64-Core Processor,smina,0,87.24512085132301,0.8546026722350595,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVW_ZMR,AMD EPYC 7702P 64-Core Processor,ensemble,0,117.63200586754829,0.9462870761216082,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVW_ZMR,AMD EPYC 7702P 64-Core Processor,gnina,0,77.99807448592037,0.9462870761216082,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,7XVW_ZMR,AMD EPYC 7702P 64-Core Processor,smina,0,100.32427258044481,4.491973304200747,0,0,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,9BOM_RKX,AMD EPYC 7702P 64-Core Processor,ensemble,0,49.2307919152081,0.6855289755828249,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,9BOM_RKX,AMD EPYC 7702P 64-Core Processor,gnina,0,17.359285658225417,0.6855289755828249,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1
+PoseX-extension-nonhuman,corrected,independent,9BOM_RKX,AMD EPYC 7702P 64-Core Processor,smina,0,11.286835975013673,1.5870672223260796,1,1,,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1

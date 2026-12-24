@@ -1,0 +1,19 @@
+{
+  "inputs/1OF1_1E2I/box.json": "942123398dc6eb8be07bca3908d8180d469eabc1a0ad8c81806003dece8eb057",
+  "inputs/1OF1_1E2I/protein.pdb": "60a5395ac513771ce44aa74e8dfb95d4c8fdd4dfc4490cfbafcb6e94117d4373",
+  "inputs/1OF1_1E2I/query.sdf": "786410d1a17cd16998a2c2e0d5c02a206ee9f030dc99013c6f1be0c5de961a20",
+  "inputs/1OF1_1E2I/site.sdf": "bb771cfd2b5741dab6573770999a6d863a73e7807a813f772b28c9bcfaeca603",
+  "inputs/1OF1_1E2K/box.json": "cc75dd5b12347630ccc2033adb1d6b9dc987734c73231d6a064c23d5019abd9e",
+  "inputs/1OF1_1E2K/protein.pdb": "5a4654289d368c71ce439c5a184b9b54250d209314f5591237d2494f1c9d9085",
+  "inputs/1OF1_1E2K/query.sdf": "786410d1a17cd16998a2c2e0d5c02a206ee9f030dc99013c6f1be0c5de961a20",
+  "inputs/1OF1_1E2K/site.sdf": "2bb71ba9fe7b84d5eaee93c067d7996e0ada72461e57d1b9be3b58e5fb0bc6a1",
+  "inputs/1OF1_1P7C/box.json": "187fedca2cd2640908d040a40460cc9f79285c682f1f448b224f0fea99f32bc0",
+  "inputs/1OF1_1P7C/protein.pdb": "038d097a38b4aa98f38b08788339b9307471b3a65881d7a47343fbdfb7089028",
+  "inputs/1OF1_1P7C/query.sdf": "786410d1a17cd16998a2c2e0d5c02a206ee9f030dc99013c6f1be0c5de961a20",
+  "inputs/1OF1_1P7C/site.sdf": "92a42893d00fbc8be535e8343ab5258174a11a21dd3e46e4b47122a4bdcce630",
+  "inputs/w1975/box.json": "bdafd4968dd4578dbf060e07def0aa7551cf6958434c0bef205b50ed20f0f5e7",
+  "inputs/w1975/protein.pdb": "0e341ad25e216b5e25fc077730f60da4204853316f6f1259866f83d386ff5b6a",
+  "inputs/w1975/query.sdf": "6bdf9a8708cf93f1db3547933e4ce72f3c23812f1f4bea7c01d995955d28b600",
+  "inputs/w1975/site.sdf": "50ce06fe6e621df34101cb8c1ce53dee3e169483e07a75245e4604830270b5cd",
+  "roster.csv": "d5717ff09aed795ad75f66ed3708d48fc17c582a32446087e100bd27c6d1ab31"
+}
