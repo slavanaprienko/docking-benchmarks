@@ -37,6 +37,16 @@ class ThreeStages(unittest.TestCase):
                 self.assertIn("--corrected", cmd)
                 self.assertIn("--answers", cmd)
 
+    def test_stages_registered_wierbowski_selection_before_preparation(self):
+        for study in ("main", "all"):
+            commands = self.plan("prepare", study)
+            mkdir = commands.index(["mkdir", "-p", "build/expanded/wierbowski"])
+            copy = commands.index(["cp", "datasets/added/wierbowski/selection.json",
+                                   "datasets/added/wierbowski/candidates.csv", "build/expanded/wierbowski/"])
+            prep = next(i for i, cmd in enumerate(commands) if "docking_benchmarks.cpu.wierbowski" in cmd)
+            self.assertLess(mkdir, copy)
+            self.assertLess(copy, prep)
+
     def test_docking_uses_only_staged_files(self):
         commands = self.plan("dock")
         runs = [cmd for cmd in commands if "docking_benchmarks.run" in cmd]

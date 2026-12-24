@@ -79,6 +79,8 @@ prepare_main() {
   step "$run" -m docking_benchmarks.independent.prepare_expansion \
     --candidates datasets/added/posex/candidates.json --processed sources/posex_set.zip \
     --raw sources/posex_cif.zip --output build/expanded/posex --count 463
+  step mkdir -p build/expanded/wierbowski
+  step cp datasets/added/wierbowski/selection.json datasets/added/wierbowski/candidates.csv build/expanded/wierbowski/
   step "$run" -m docking_benchmarks.cpu.wierbowski prepare \
     --archive sources/crossdocked_ds_data.tar.gz --output build/expanded/wierbowski
   step "$run" -m docking_benchmarks.tide.fetch
