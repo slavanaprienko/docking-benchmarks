@@ -47,4 +47,35 @@ The last two columns count cases where every reference centroid is outside the b
 
 The [methods and rerun command](../docs/quality.md) describe the tests. 38 cases merit a closer look. The diagnostic could not place all references in 27 cases. In 11 cases the closest reference centroid was more than 2 Å outside the box. We found no heavy-atom connectivity mismatches or identical sets of starting distances.
 
+## PDB identifiers and repeated inputs
+
+The [case index](../datasets/metadata/entries.csv) links all predictions to 2,789 distinct PDB entries. The January 2026 archive lists 8 retired codes. We keep the benchmark files intact. Substituting the successor could change the coordinates.
+
+| Case | Retired PDB ID | Withdrawal date | Listed successor |
+| --- | --- | --- | --- |
+| `7D6O_MTE` | 7D6O | 2023-08-16 | None listed |
+| `1YWR_1P38` | 1P38 | 2017-02-22 | 5UOJ |
+| `2BSM_2CDD` | 2CDD | 2012-05-30 | None listed |
+| `1LPZ_1KYE` | 1KYE | 2010-04-07 | 3LIW |
+| `1PMN_1PMQ` | 1PMQ | 2015-05-06 | 4Z9L |
+| `1KZK_2NMW` | 2NMW | 2010-11-17 | 3OXC |
+| `1KE5_2C5P` | 2C5P | 2009-06-09 | 2WEV |
+| `1N46_2H6W` | 2H6W | 2009-04-28 | 3GWS |
+
+The next table groups cases with byte-identical receptors, query starts and boxes. The last column compares the registered experimental reference files. Distinct experimental measurements can share one docking input.
+
+| One-input representative | Other cases with these inputs | Reference files |
+| --- | --- | --- |
+| `1KZK_1NPA` | `1KZK_1NPW` | Same |
+| `2BSM_2BT0` | `2BSM_2CDD` | Same |
+| `9HOO_U5P` | `9HOQ_U5P`, `9HOV_U5P` | Different |
+| `9ZLG_A1C24` | `9ZLI_A1C24` | Different |
+| `w2977` | `w2981` | Different |
+
+The [one-input view](../datasets/metadata/README.md) sets aside 8 cases with retired identifiers and 5 further repeats. It retains 3,599 cases without using a reference pose or predicted outcome for selection.
+
+## Shared proteins in the redocking panels
+
+The 308 PoseBusters entries and 352 PoseX self-docks have no PDB codes in common. Grouping records by deposited protein accessions or identical sequences gives 573 groups across both panels. Of these, 38 contain entries from both sources. [Grouping rules](../datasets/metadata/README.md#protein-groups) · [Membership](../datasets/metadata/redocking-groups.csv).
+
 The [correction log](CORRECTIONS.md) covers the input and reader problems fixed for the CPU study.

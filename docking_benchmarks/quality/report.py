@@ -79,6 +79,49 @@ def site_check(root):
     return counts
 
 
+def metadata_sections(root):
+    from .structures import summary, verify
+    from ..fingerprints import reference_hashes
+    from ..leaderboard.report import table
+
+    records, groups = verify(root / "datasets")
+    facts = summary(records, groups)
+    retired = [[f"`{r['case']}`", r["obsolete"], r["withdrawn"], r["successors"] or "None listed"]
+               for r in records if r["obsolete"]]
+    refs = reference_hashes(root / "datasets")
+    matches = {}
+    for row in records:
+        if int(row["identical_inputs"]) > 1:
+            matches.setdefault(row["representative"], []).append(row["case"])
+    duplicate_rows = []
+    for keeper, names in sorted(matches.items()):
+        require(keeper in names, f"Missing representative for {names}")
+        same = len({refs[k] for k in names}) == 1
+        duplicate_rows.append([f"`{keeper}`", ", ".join(f"`{k}`" for k in sorted(names) if k != keeper),
+                               "Same" if same else "Different"])
+    count = facts["selected"]
+    return [
+        "## PDB identifiers and repeated inputs",
+        f"The [case index](../datasets/metadata/entries.csv) links all predictions to {facts['structures']:,} "
+        f"distinct PDB entries. The January 2026 archive lists {facts['obsolete']} retired codes. "
+        "We keep the benchmark files intact. Substituting the successor could change the coordinates.",
+        table(["Case", "Retired PDB ID", "Withdrawal date", "Listed successor"], retired),
+        "The next table groups cases with byte-identical receptors, query starts and boxes. "
+        "The last column compares the registered experimental reference files. Distinct experimental "
+        "measurements can share one docking input.",
+        table(["One-input representative", "Other cases with these inputs", "Reference files"], duplicate_rows),
+        "The [one-input view](../datasets/metadata/README.md) sets aside "
+        f"{count['retired']} cases with retired identifiers and {count['repeat']} further repeats. "
+        f"It retains {count['keep']:,} cases without using a reference pose or predicted outcome for selection.",
+        "## Shared proteins in the redocking panels",
+        "The 308 PoseBusters entries and 352 PoseX self-docks have no PDB codes in common. "
+        f"Grouping records by deposited protein accessions or identical sequences gives {facts['joint']} "
+        f"groups across both panels. Of these, {facts['both_panels']} contain entries from both sources. "
+        "[Grouping rules](../datasets/metadata/README.md#protein-groups) · "
+        "[Membership](../datasets/metadata/redocking-groups.csv).",
+    ]
+
+
 def report(root):
     from ..leaderboard.report import document, table
 
@@ -130,5 +173,6 @@ def report(root):
         f"a closer look. The diagnostic could not place all references in {total['incomplete']} cases. "
         f"In {total['distant']} cases the closest reference centroid was more than 2 Å outside the box. "
         "We found no heavy-atom connectivity mismatches or identical sets of starting distances.",
+        *metadata_sections(root),
         "The [correction log](CORRECTIONS.md) covers the input and reader problems fixed for the CPU study."
     ])

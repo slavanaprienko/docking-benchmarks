@@ -8,6 +8,35 @@ from .report import tally
 
 
 class DiagnosticsTest(unittest.TestCase):
+    def test_input_selection_ignores_case_order_and_excludes_retired_first(self):
+        from .structures import choose
+
+        items = [dict(panel="example", case=k, obsolete="1XXX" if k in ("A", "D") else "")
+                 for k in ("A", "C", "B", "D")]
+        hashes = {"A": 1, "B": 1, "C": 1, "D": 2}
+        for records in (items, list(reversed(items))):
+            result = choose(records, hashes)
+            selected = {r["case"]: (r["selection"], r["representative"]) for r in result}
+            self.assertEqual(selected, {"A": ("retired", "B"), "C": ("repeat", "B"),
+                                        "B": ("keep", "B"), "D": ("retired", "")})
+        with self.assertRaisesRegex(ValueError, "crosses panels"):
+            choose([dict(items[0], panel="other"), *items[1:]], hashes)
+
+    def test_archive_inventory_and_redocking_groups(self):
+        from .structures import summary, verify
+
+        records, groups = verify()
+        counts = summary(records, groups)
+        self.assertEqual(len(records), 3612)
+        self.assertEqual(counts["structures"], 2789)
+        self.assertEqual(counts["selected"], {"keep": 3599, "retired": 8, "repeat": 5})
+        self.assertEqual(counts["panel_groups"], {"posebusters": 293, "redocking": 318})
+        self.assertEqual((counts["joint"], counts["both_panels"]), (573, 38))
+        self.assertEqual(len({r["case"] for r in groups}), 660)
+        identical = {r["case"]: r for r in records if int(r["identical_inputs"]) > 1}
+        self.assertEqual(len(identical), 11)
+        self.assertEqual(identical["2BSM_2CDD"]["representative"], "2BSM_2BT0")
+
     def test_site_uses_size_then_smallest_file_number(self):
         from ..sites import choose
 

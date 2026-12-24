@@ -18,6 +18,8 @@ The [box table](boxes.csv) contains one row per case, in the same order used by 
 
 The [dataset audit](../results/QUALITY.md) checks all 3,612 starting structures against the references. It also tests a [second way to locate the Astex pocket](../docs/sites.md). The [case-level flags](quality.csv) remain visible even when the audit finds no problem.
 
+The [PDB entry index](metadata/entries.csv) identifies both structures in every case. The [metadata audit](metadata/README.md) lists retired identifiers, repeated docking inputs and shared proteins across the two redocking collections.
+
 ## Obtain the sources
 
 With Python 3.11 or newer and curl, run the following commands from the repository root. Omit `--fetch` to check a local copy. Existing files with the wrong digest fail verification and are left in place.
