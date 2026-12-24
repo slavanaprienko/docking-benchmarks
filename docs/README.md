@@ -5,7 +5,10 @@
 | Task | Start here |
 |---|---|
 | Test the five CPU configurations on one case | [Reproduction guide](reproduce.md) |
-| Run the full CPU comparison | [All eight panels](suite.md) |
+| Run the full CPU comparison | [Eight main panels and two companion studies](suite.md) |
+| Isolate the CPU worker from the reference data | [Pack the docking inputs](suite.md#send-only-the-docking-inputs) |
+| Check ligand identity, starting geometry and pocket locations | [Dataset checks](../results/QUALITY.md) and [alternative Astex boxes](sites.md) |
+| Check the scorer independently of search | [Replay of the saved poses](replay.md) |
 | Check that each invocation used the expected arguments | [Execution audits](../results/audits/README.md) |
 | Understand the 38 corrected measurements | [Repairs and rescoring](../datasets/corrections/README.md) |
 | Find the source datasets and usage terms | [Data sources](../datasets/README.md) |

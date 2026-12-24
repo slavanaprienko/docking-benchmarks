@@ -46,6 +46,36 @@ WORKERS=32 bash benchmark.sh score all
 
 The script uses the [registered software versions](../environments/README.md) for each step. The original and added Wierbowski panels require different RDKit builds for their starting conformers. The Tide expansion also requires the later SDF writer. Both interpreters are installed by the same bootstrap command.
 
+## Send only the docking inputs
+
+The optional [packing command](../docking_benchmarks/bundle.py) makes a private, runnable archive for a separate CPU worker. Use the same panel name for packing and docking. The command verifies the roster and input fingerprints before copying the files.
+
+On the preparation machine, after `bash benchmark.sh prepare all`, run
+
+```bash
+bash benchmark.sh pack all
+```
+
+Copy only `work/worker-all.tar.gz` to a fresh Linux worker. Compare the file's SHA-256 with the value printed by the pack command. Extract it into an empty directory. The archive contains the launch scripts, installation recipes, search boxes, receptor and query files, rosters and fingerprints. It contains no test answers, historical results, site ligands or scoring code. The coordinate files remain subject to the providers’ terms.
+
+```bash
+mkdir cpu-worker
+tar -xzf worker-all.tar.gz -C cpu-worker
+cd cpu-worker
+sha256sum --quiet -c WORKER.sha256
+export PREFIX="$PWD/build/tools"
+bash docking_benchmarks/cpu/bootstrap.sh "$PREFIX" 4
+WORKERS=32 bash benchmark.sh dock all
+tar -czf predictions.tar.gz work/bootstrap.json work/runs
+```
+
+Return `predictions.tar.gz` to the preparation machine. From the same checkout used for preparation, with no previous files under `work/runs`, run
+
+```bash
+tar -xzf predictions.tar.gz
+WORKERS=32 bash benchmark.sh score all
+```
+
 The rest of this page gives the individual commands for the main panels. Use these for inspection or a partial rerun. A fresh preparation or score pass needs new output paths. Do not run preparation twice in the same workspace.
 
 ## Prepare the eight panels

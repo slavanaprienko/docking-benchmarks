@@ -6,13 +6,14 @@ cd "$(dirname "$0")"
 usage() {
   cat <<'HELP'
 Usage: bash benchmark.sh check
-       bash benchmark.sh {prepare|dock|score} {main|companions|all|PANEL}
+       bash benchmark.sh {prepare|pack|dock|score} {main|companions|all|PANEL}
 
 Main panels: posex posex-added tide tide-added wierbowski wierbowski-added posebusters astex
 Companions: astex-reverse redocking
 Optional sensitivity check: astex-sites (prepare astex first)
 Preparing either Astex panel needs both CCDC archives in sources/.
 
+The optional pack step writes work/worker-STUDY.tar.gz with only docking inputs and tools.
 Set PREFIX to the installed tools directory (default build/tools).
 Set WORKERS to the allocated CPU lanes (default 1, study 32).
 Set PREVIEW=1 to print commands without running them.
@@ -44,9 +45,11 @@ case "$phase" in
   check)
     [[ $# == 1 ]] || { usage >&2; exit 2; }
     step python3 -S -m docking_benchmarks.leaderboard --check
-    step python3 -S -m unittest docking_benchmarks.leaderboard.test_leaderboard docking_benchmarks.test_workflow
+    step python3 -S -m unittest docking_benchmarks.leaderboard.test_leaderboard \
+      docking_benchmarks.test_workflow docking_benchmarks.test_bundle \
+      docking_benchmarks.quality.test_quality.DiagnosticsTest
     exit 0 ;;
-  prepare|dock|score) ;;
+  prepare|pack|dock|score) ;;
   *) usage >&2; exit 2 ;;
 esac
 [[ $# == 2 && "$workers" =~ ^[1-9][0-9]*$ ]] || { usage >&2; exit 2; }
@@ -62,6 +65,10 @@ case "$study" in
     done
     [[ ${#panels[@]} == 1 ]] || { usage >&2; exit 2; } ;;
 esac
+if [[ "$phase" == pack ]]; then
+  step python3 -S -m docking_benchmarks.bundle "${panels[@]}" --output "work/worker-$study.tar.gz"
+  exit 0
+fi
 if [[ "$preview" == 0 ]]; then
   if [[ ! -x "$run" || ( "$phase" != dock && ! -x "$score" ) ]]; then
     echo "Install the CPU environments first (docs/reproduce.md)." >&2

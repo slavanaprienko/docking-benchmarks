@@ -90,6 +90,20 @@ class ThreeStages(unittest.TestCase):
             self.assertFalse(same_except_bonds(left, left.replace(b"  1  2  1  0", edit), 2, 1))
         self.assertFalse(same_except_bonds(left, right.replace(b"atom2", b"atom3"), 2, 1))
 
+    def test_worker_archive_only_includes_requested_panels(self):
+        for study, expected in (("main", list(SUITE)), ("companions", list(PANELS)),
+                                ("all", [*SUITE, *PANELS]), ("astex-sites", ["astex-sites"])):
+            self.assertEqual(self.plan("pack", study), [
+                ["python3", "-S", "-m", "docking_benchmarks.bundle", *expected,
+                 "--output", f"work/worker-{study}.tar.gz"]])
+
+    def test_alternative_marker_has_no_extra_reference(self):
+        commands = self.plan("score", "astex-sites")
+        score = next(c for c in commands if "docking_benchmarks.evaluate" in c)
+        self.assertEqual(score[score.index("--answers") + 1], "work/astex-answers")
+        self.assertEqual(score[score.index("--workers") + 1], "16")
+        self.assertEqual(len([c for c in self.plan("dock", "astex-sites") if "docking_benchmarks.run" in c]), 1)
+
     def test_docking_uses_only_staged_files(self):
         commands = self.plan("dock")
         runs = [cmd for cmd in commands if "docking_benchmarks.run" in cmd]
