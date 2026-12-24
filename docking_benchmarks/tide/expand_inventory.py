@@ -46,12 +46,14 @@ def save(path, data):
     temp.replace(path)
 
 
-def pdbe_snapshot(path):
+def pdbe_snapshot(path, *, offline=False):
     if path.is_file():
         data = json.loads(path.read_text())
         if data["query"] != QUERY or data["fields"] != FIELDS or len(data["docs"]) != data["numFound"]:
             raise ValueError("Unexpected PDBe snapshot")
         return data["docs"]
+    if offline:
+        raise FileNotFoundError(f"Missing PDBe metadata snapshot {path}")
     docs, expected = [], None
     while expected is None or len(docs) < expected:
         result = request(PDBE, dict(q=QUERY, fl=FIELDS, start=len(docs), rows=1000, wt="json", sort="pdb_id asc,entity_id asc"))["response"]
@@ -111,7 +113,7 @@ def potentially_paired(records, cutoff):
     return sorted(candidates)
 
 
-def rcsb_snapshot(entries, directory):
+def rcsb_snapshot(entries, directory, *, offline=False):
     directory.mkdir(exist_ok=True)
     for offset in range(0, len(entries), 25):
         batch = entries[offset:offset + 25]
@@ -120,6 +122,8 @@ def rcsb_snapshot(entries, directory):
         path = directory / name
         if path.is_file():
             receipt = json.loads(path.read_text())
+        elif offline:
+            raise FileNotFoundError(f"Missing RCSB metadata batch {path.name}")
         else:
             result = request(RCSB, dict(query=query))
             if result.get("errors"):
@@ -238,6 +242,7 @@ def main(argv=None):
     parser.add_argument("--inventory", type=Path, required=True, help="Archived PDBe/SIFTS candidates.tsv")
     parser.add_argument("--exclusions", type=Path, action="append", required=True, help="Endpoint group JSONs from PoseX expansion")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--offline", action="store_true", help="Require the exact cached metadata batches")
     parser.add_argument("--cutoff", default="2026-01-01")
     parser.add_argument("--count", type=int, default=500)
     parser.add_argument("--per-target", type=int, default=8)
@@ -247,7 +252,7 @@ def main(argv=None):
         parser.error("Use positive caps")
     args.output.mkdir(parents=True, exist_ok=True)
     blocked = {entry for path in args.exclusions for ids in json.loads(path.read_text()).values() for entry in ids}
-    docs = pdbe_snapshot(args.output / "pdbe-2025plus.json")
+    docs = pdbe_snapshot(args.output / "pdbe-2025plus.json", offline=args.offline)
     inventory_ledger = []
     with args.inventory.open() as stream:
         records = entry_rows(docs, list(csv.DictReader(stream, delimiter="\t")), blocked, inventory_ledger)
@@ -256,7 +261,7 @@ def main(argv=None):
     inventory_ledger.extend(dict(entry=entry, source="temporal_pairing", status="metadata_pending" if entry in preliminary else "no_temporal_pair")
                             for entry in sorted(records))
     ligands, ledger, seen = [], [], set()
-    for metadata in rcsb_snapshot(entries, args.output / "rcsb-metadata"):
+    for metadata in rcsb_snapshot(entries, args.output / "rcsb-metadata", offline=args.offline):
         entry = metadata["rcsb_id"]
         seen.add(entry)
         qualified, status = ligand_quality(records[entry], metadata)

@@ -8,6 +8,7 @@ from docking_benchmarks.case import verify_boxes
 from docking_benchmarks.companions.verify import verify_companions
 from docking_benchmarks.cpu.launch import METHODS
 from docking_benchmarks.fingerprints import reference_hashes
+from docking_benchmarks.tide.roster import verify_original
 
 from .model import read_rows
 
@@ -22,7 +23,7 @@ def verify_digests(root):
     expected = {file.relative_to(root).as_posix()
                 for part in ("datasets", "environments", "results")
                 for file in (root / part).rglob("*")
-                if file.is_file() and file.suffix in {".csv", ".json", ".sha256", ".txt"}}
+                if file.is_file() and file.suffix in {".csv", ".json", ".sha256", ".tsv", ".txt"}}
     for line in index.read_text().splitlines():
         fingerprint, path = line.split("  ", 1)
         if path not in expected or sha(root / path) != fingerprint:
@@ -77,6 +78,7 @@ def verify_audit(root, dataset):
 def verify(board):
     verify_digests(board.root)
     original = board.root / "datasets/original"
+    verify_original(original / "tide")
     source = json.loads((original / "sources.json").read_text())
     rosters = {**source["original_roster_sha256"], "frozen-inputs.csv": source["frozen_inputs_sha256"],
                "frozen-references.csv": source["frozen_references_sha256"]}

@@ -1,36 +1,59 @@
 # Tide 2026 · Human temporal cross-docking
 
-Can a CPU engine place a different ligand in a human protein structure released the previous year? The primary endpoint is physically valid top-1 recovery before relaxation. This is a new retrospective panel constructed here. It measures transfer across structures and ligands. Protein families and chemical series can recur in training.
+Can a docking program place a new ligand in a protein structure released before the ligand’s experimental pose? In the original panel each receptor came from 2025 and each query structure from 2026. The expansion allows a 2026 receptor if it predates the query.
 
-## Population and freeze
+| Selection | Candidate pairs | Cases | UniProt accessions |
+| --- | ---: | ---: | ---: |
+| [Original](../datasets/original/tide/ledger.csv) | 48 | 33 | 33 |
+| [Added](../datasets/added/tide/ledger.json) | 121 | 37 | 18 |
+| [Combined](../results/EXPANDED_CPU.md#tide) | 169 | 70 | 49 |
 
-Use the archived PDBe/SIFTS human X-ray inventory (resolution ≤2.5 Å, R-free 0.05–0.30, one protein entity, selected organic ligand components). Its SHA-256 is a4837237c3c5bc11c174aec18088042f37dc397622e3e182e082dcd498264706. The candidate CSV SHA-256 is 675cf142abfae7c19ad564dd415a7473f496d00e3fbc43f645984f8d1bed8e71.
+Two accessions appear in both sets. The [paired analysis](../results/EXPANDED_CPU.md) keeps all the cases from each accession together. Proteins and chemical series can recur in a model’s training data.
 
-Use chain A, one candidate component per entry, the same UniProt accession, different CCD codes and different canonical isomeric heavy-atom graphs. Select one 2025 receptor A and one 2026 reference B per accession. Sort eligible CCD-code pairs by A resolution, R-free and entry ID, then the same keys for B. Take the first. Never replace rejected pairs.
+## How the cases were selected
 
-Keep the first model, chain A, standard protein residues, blank or A alternate locations and positive occupancy. Remove waters, ions and other components. Require a complete heavy-atom copy of each ligand in chain A, taking the first complete copy. Use CCD atom names. Require readable ideal graphs, matching elements, and a connected query. Exclude the fixed PDB IDs in [the original exclusion list](../datasets/original/tide/original-excluded-endpoints.txt). Require at least eight shared C-alpha atoms with matching author number, insertion code and residue type within 10 Å of any A ligand atom in A. Least-squares fit B onto A using those C-alpha atoms. Require local fit RMSD ≤2 Å and transformed ligand centroids within 6 Å. These checks establish the same site before any predictions. Save the complete exclusion ledger and hashes before running engines.
+The [source inventory](../datasets/original/tide/inventory.tsv) has 22,104 chain and component records from 11,376 structures. It combines public [PDBe](https://www.ebi.ac.uk/pdbe/), [SIFTS](https://www.ebi.ac.uk/pdbe/docs/sifts/) and [RCSB PDB](https://www.rcsb.org/) metadata. A row records a potential ligand in an entry. It does not establish contact with that protein chain.
 
-## Information boundary
+The inventory covers human X-ray structures with one protein entity, resolution ≤2.5 Å, R-free 0.05–0.30 and one mapped UniProt accession. The source screen restricted ligand mass to 180–650 Da, checked component definitions and used publication and protein descriptions to select entries relevant to medicinal chemistry. The `research_context` column flags a title match. The pair selector does not use that flag. Reproduction starts from the recorded inventory because live annotations change.
 
-Supply A protein, the heavy positions and elements of A's site marker, and B chemistry with ideal CCD geometry. No B protein, observed B coordinates, B-dependent box, similarity-selected templates, external histories or fitted test weights. Box engines use the midpoint of A's axis-aligned ligand bounds and widths max(20 Å, span + 8 Å) per axis. Use identical query stereochemistry and protonation inputs before format conversion. No post-docking relaxation or manual pose selection.
+**Original panel.** Use chain A, one candidate component per entry and different Chemical Component Dictionary (CCD) codes for the two ligands. For each accession, order eligible pairs by the 2025 receptor’s resolution, R-free and entry ID, then by the same fields for the 2026 reference. Take the first pair. Check [excluded PDB IDs](../datasets/original/tide/original-excluded-endpoints.txt) and structural eligibility. A rejected pair has no replacement.
 
-## CPU measurements
+**Expansion.** The [selection code](../docking_benchmarks/tide/expand_inventory.py) combines the inventory with a [later PDBe snapshot](../datasets/added/tide/pdbe-2025plus.json) and [31 RCSB metadata batches](../datasets/added/tide/rcsb-metadata/). It checks ligand quality and specifies an earlier receptor, a different ligand, and limits on repeated accessions and scaffolds. See the [thresholds](../datasets/added/README.md#frozen-selection) and [all candidate pairs](../datasets/added/tide/candidate-roster.json).
 
-Compare AutoDock Vina 1.2.7, QuickVina 2.1 (0d064d4) and GNINA 1.3.3 with --cnn fast --cnn_scoring rescore --no_gpu. Use exhaustiveness 8 for the three comparators, nine requested modes, seed 17, one CPU thread and no accelerator. Record additional variants separately. Limit each invocation to 300 seconds.
+The 13,068 excluded PDB IDs can be reconstructed from the [frozen exclusion list](../datasets/added/posex/training-endpoints.json) and all groups without the `legacy_` prefix in the [benchmark index](../datasets/added/posex/benchmark-endpoints.json). The [offline check](../docking_benchmarks/selection.py) must reproduce the 121 pairs, the complete decision logs and the metadata checksums.
 
-Run serially, with the same CPU allocation and thread environment. Rotate engine order by accession index. Start a fresh process per query. Time wall seconds from prepared per-engine input through process exit including model loading and pose output. Report mean per attempt, coverage and common-success mean. Separately identify conversions outside this clock. Separate hardware or translation layers get separate tables. Never combine a timing from one host with an accuracy from another.
+## What the programs received
 
-## Scoring
+We used the earlier protein, an ideal CCD conformer of the new ligand and a box. For each axis, the center is the midpoint of the earlier ligand’s extrema. The side length is `max(20 Å, span + 8 Å)`. The site ligand stays with the preparer. The experimental coordinates of the new ligand and its protein stay with the evaluator.
 
-Reconstruct the first returned pose in query atom order. Compare to the transformed B ligand without any ligand fit, using symmetry-aware heavy-atom RMSD ≤2 Å and the same 20 PoseBusters checks as the PoseX comparison against receptor A. Report geometry alone as secondary. Count all failures on the frozen roster as misses. Pair by target and bootstrap 20,000 target resamples with seed 17 for differences. No stopping early, removing losses, or changing defaults after scoring. Report this cohort independently of PoseX.
+For each structure we use the first model, chain A, standard protein residues, positive occupancy and blank or A alternate locations. We omit hydrogens, water, ions and other components from the protein. We require a complete heavy-atom copy of each ligand with matching atom names and elements, a connected query and different canonical isomeric graphs.
+
+To place the reference in the earlier receptor’s frame, match Cα atoms by residue type, number and insertion code within 10 Å of the earlier ligand. Require at least eight matches. Fit the later protein onto the earlier one by least squares. Keep cases with local fit RMSD ≤2 Å and transformed ligand centroids within 6 Å of each other. These checks happen before any docking.
+
+All five configurations use the [same CPU protocol](protocol.md#cpu-settings). Each case runs the five calls in sequence on one CPU lane. Different cases can run in parallel. Score the first pose without fitting the predicted ligand or applying a separate relaxation. Every failed attempt counts as a miss. Differences in the tables use 10,000 paired resamples of UniProt accessions with seed 17.
+
+## Reproduce the selection
+
+With Python 3.11 or newer, rebuild the original candidate list and compare every byte. Both commands work offline.
+
+```sh
+python3 -S -m docking_benchmarks.tide.roster | cmp - datasets/original/tide/candidates.csv
+bash benchmark.sh check
+```
+
+To check both selections, use the [preparation environment](reproduce.md#install-the-cpu-tools). The command also verifies the PoseX expansion. RDKit can warn about rejected source records. The check fails if any selection or decision log differs.
+
+```sh
+"$RUN" -m docking_benchmarks.selection
+```
 
 ## Prepare the panel
 
-The [candidate table](../datasets/original/tide/candidates.csv) is frozen. With Python 3.12 and the preparation environment from the [installation instructions](reproduce.md#install-the-cpu-tools), run
+The [candidate table](../datasets/original/tide/candidates.csv) fixes the original 48 pairs. To fetch their structures and generate the first panel, run
 
 ```sh
 "$RUN" -m docking_benchmarks.tide.fetch
 "$RUN" -m docking_benchmarks.tide.prepare
 ```
 
-The preparation writes independent inputs, answers, a ledger and file manifest under `build/tide/`. Compare the regenerated ledger and digests to the committed [ledger](../datasets/original/tide/ledger.csv) and [manifest](../datasets/original/tide/manifest.sha256). Use only the prepared inference inputs for docking, and preserve answers for scoring on a separate evaluator. Use the [shared staging and evaluation commands](reproduce.md#run-a-full-panel) with the panel name `tide`.
+Compare the regenerated ledger and digests in `build/tide/` to the [recorded decisions](../datasets/original/tide/ledger.csv) and [file manifest](../datasets/original/tide/manifest.sha256). The [full procedure](suite.md) handles staging, docking and scoring. Use `tide` for the original panel and `tide-added` for the expansion.

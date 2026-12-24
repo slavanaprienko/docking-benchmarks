@@ -107,7 +107,8 @@ def main(argv=None):
             parser.error("Frozen exclusions require the original registration and roster hashes")
     train = {name: set(ids) for name, ids in json.loads((frozen / "training-endpoints.json").read_text()).items()}
     current = {name: set(ids) for name, ids in json.loads((frozen / "benchmark-endpoints.json").read_text()).items()}
-    train.setdefault("additional_training", set()).update(pdb(line) for path in args.additional_training for line in path.read_text().split())
+    if args.additional_training:
+        train["additional_training"] = {pdb(line) for path in args.additional_training for line in path.read_text().split()}
     rows, ledger = select(registration, old_keys, union(train), union(current), args.count)
     args.output.mkdir(parents=True)
     write_groups(args.output / "training-endpoints.json", train)

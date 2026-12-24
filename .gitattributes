@@ -3,3 +3,4 @@
 *.json -text
 *.sha256 -text
 *.txt -text
+*.tsv -text whitespace=cr-at-eol

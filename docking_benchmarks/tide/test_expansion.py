@@ -1,9 +1,13 @@
-"""Synthetic regression checks for the independent expansion protocols."""
+"""Regression checks for the selection rules and frozen metadata."""
 
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 
+from docking_benchmarks import selection
 from docking_benchmarks.independent.expand_roster import classify
 from docking_benchmarks.independent.prepare_expansion import fit
 from docking_benchmarks.tide.expand_inventory import pair
@@ -11,6 +15,20 @@ from docking_benchmarks.tide.prepare_expansion import transform
 
 
 class ExpansionTests(unittest.TestCase):
+    def test_frozen_selections_replay_without_network(self):
+        with TemporaryDirectory() as tmp, patch("docking_benchmarks.tide.expand_inventory.request",
+                                               side_effect=AssertionError("Network access")):
+            selection.posex(Path(tmp) / "posex")
+            selection.tide(Path(tmp) / "tide")
+
+    def test_offline_replay_rejects_missing_sources(self):
+        from docking_benchmarks.tide.expand_inventory import pdbe_snapshot, rcsb_snapshot
+        with TemporaryDirectory() as tmp:
+            with self.assertRaisesRegex(FileNotFoundError, "Missing PDBe"):
+                pdbe_snapshot(Path(tmp) / "missing.json", offline=True)
+            with self.assertRaisesRegex(FileNotFoundError, "Missing RCSB"):
+                list(rcsb_snapshot(["1AAA"], Path(tmp), offline=True))
+
     def test_posex_verified_nonhuman_scope_and_mutation_exclusion(self):
         protein = dict(local_taxids=["123"], sifts_taxids=["123"], uniprot=["P01234"])
         entries = {name: dict(proteins=[protein]) for name in ("1AAA", "1AAB")}

@@ -39,6 +39,16 @@ To reproduce metadata selection, use the immutable registration and original ros
   --pairs sources/ds_cd_input_pairs.txt --output build/selection-wierbowski
 ```
 
+### Verify all three selections
+
+The [selection check](../../docking_benchmarks/selection.py) rebuilds candidate lists in a temporary directory and compares them with the registered files. It needs the preparation environment and the [Wierbowski pairs](https://github.com/gnina/models/blob/0207e0250ac7066d4d2b137d2735487608ee6e5a/data/Gnina1.0/ds_cd_input_pairs.txt). It reads no structures, predictions or scores and makes no network requests.
+
+```sh
+"$RUN" -m docking_benchmarks.selection --pairs sources/ds_cd_input_pairs.txt
+```
+
+Without `--pairs`, the command checks only PoseX-CD and Tide. These checks stop at the metadata stage. Reproducing the final case lists also requires preparing the structures below.
+
 ## Prepare the inputs
 
 Set `RUN` and `SCORE` with the [Linux installer](../../docs/reproduce.md#install-the-cpu-tools). Use `SCORE` for the added Wierbowski starts. They require the Linux RDKit 2024.09.1 build, while the original Wierbowski panel uses `RUN` with RDKit 2023.09.5. Using one version for both changes the starting coordinates even with the same ETKDG seed. Wierbowski preparation consumes the pinned [published aligned archive](https://bits.csb.pitt.edu/files/gnina1.0_paper/crossdocked_ds_data.tar.gz). Copy its selection files to a working directory before preparation.
