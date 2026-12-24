@@ -4,16 +4,17 @@ import argparse
 import csv
 import json
 import math
+import re
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from .cpu.audit import audit_worker, frozen_inputs, inventory_digest, portable_command, require
+from .cpu.audit import audit_worker, frozen_inputs, inventory_digest, portable_command, require, valid_sha
 from .cpu.launch import METHODS
 from .evaluate import AUDIT_FIELDS, FIELDS, validate_roster
 from .leaderboard.model import read_rows
 from .run import digest
 
-TRACE = ("logical_cpu", "engine_order", "command_sha256", "prediction_sha256", "receipt_sha256")
+TRACE = ("logical_cpu", "engine_order", "command_sha256", "prediction_sha256", "receipt_sha256", "failure_detail")
 CONVERSION = ("case", "status", "seconds", "receptor_preparation", "protein_sha256", "query_sha256",
               "receipt_sha256")
 
@@ -23,6 +24,63 @@ def write_csv(path, fields, records):
         writer = csv.DictWriter(stream, fields, lineterminator="\n")
         writer.writeheader()
         writer.writerows(records)
+
+
+def installation(path):
+    """Keep executable hashes and normalized version numbers. Drop local paths and host names."""
+    data = json.loads(path.read_text())
+    names = ("vina", "qvina2", "smina", "gnina", "obabel")
+    wanted = {"tools/" + k for k in names}
+    wanted.update({"assets/gnina-1.3.3", "assets/vina-1.2.7", "assets/qvina-source.tar.gz", "bin/smina"})
+    files = {"/".join(Path(k).parts[-2:]): v for k, v in data["sha256"].items()}
+    require(wanted <= files.keys() and all(valid_sha(files[k]) for k in wanted), "Missing software fingerprints")
+    versions = {}
+    for name in names:
+        match = re.search(r"\b[vV]?(\d+\.\d+(?:\.\d+)?)\b", data["versions"][name])
+        require(match is not None, f"Unknown version string for {name}")
+        versions[name] = match.group(1)
+    packages = {}
+    for line in data["versions"]["python"].splitlines():
+        # Ignore machine-specific records such as packages installed from a local URL.
+        match = re.fullmatch(r"(rdkit|numpy|pillow|scipy|gemmi|meeko)==([0-9.]+)", line, re.I)
+        if match:
+            packages[match.group(1).lower()] = match.group(2)
+    require(re.fullmatch(r"\d+\.\d+\.\d+", data["python"]), "Unexpected Python version")
+    return dict(bootstrap_sha256=digest(path), versions=versions, python=data["python"],
+                preparation=packages, sha256={k: files[k] for k in sorted(wanted)})
+
+
+def publish_installation(directory, temporary, bootstrap):
+    """Concurrent panel jobs on the same host must agree on the software."""
+    target = directory / "software.json"
+    path = temporary / "software.json"
+    path.write_text(json.dumps(installation(bootstrap), sort_keys=True, indent=2) + "\n")
+    try:
+        target.hardlink_to(path)
+    except FileExistsError:
+        require(target.read_bytes() == path.read_bytes(), "Different installations in one evidence directory")
+
+
+def detail(result, score, path):
+    """Use a limited vocabulary. Never publish worker log text or exception paths."""
+    if not result["attempted"]:
+        return "conversion"
+    if result["status"] == 124:
+        return "timeout"
+    if result["status"] == 126:
+        return "no_output"
+    if result["status"] != 0:
+        log = path.parent / "log"
+        if log.is_file():
+            text = log.read_text(errors="replace")[-4096:]
+            if re.search(r"['\"](?:G|CG)[0-9]+['\"] is not a valid AutoDock type", text):
+                return "pdbqt_ring_type"
+            if "is not a valid AutoDock type" in text:
+                return "other_atom_type"
+        return "nonzero_exit"
+    if score["evaluation_error"] or not score["rmsd_angstrom"]:
+        return "unscored"
+    return ""
 
 
 def join_score(score, result, path):
@@ -35,7 +93,8 @@ def join_score(score, result, path):
     row = {name: score[name] for name in FIELDS + AUDIT_FIELDS}
     row.update(logical_cpu=result["logical_cpu"], engine_order=result["engine_order"],
                command_sha256=inventory_digest(portable_command(result["command"])) if result["attempted"] else "",
-               prediction_sha256=result.get("prediction_sha256", ""), receipt_sha256=digest(path))
+               prediction_sha256=result.get("prediction_sha256", ""), receipt_sha256=digest(path),
+               failure_detail=detail(result, score, path))
     return row
 
 
@@ -63,7 +122,11 @@ def collect(inputs, worker, scores, bootstrap, output):
     roster = {row["target"]: row for row in rows}
     keys, _, audit = audit_worker(worker, roster, fingerprints, preparation, None, bootstrap, inputs, True)
     require(set(keys) == roster.keys(), "A single complete panel is required")
-    hardware = json.loads((worker / "manifest.json").read_text())["hardware"]
+    manifest = json.loads((worker / "manifest.json").read_text())
+    hardware = manifest["hardware"]
+    audit["logical_cpus"] = sorted(map(int, hardware["lanes"]))
+    audit["input_inventory_sha256"] = inventory_digest(manifest["inputs"])
+    audit["settings"] = {k: manifest[k] for k in ("seed", "threads", "timeout")}
     audit["physical_cores"] = len({tuple(v) for v in hardware["lanes"].values()})
     audit["panel"] = panel
     required = {(key, engine) for key in keys for engine in METHODS}
@@ -88,6 +151,7 @@ def collect(inputs, worker, scores, bootstrap, output):
         write_csv(root / targets[0], FIELDS + AUDIT_FIELDS + TRACE, rows)
         write_csv(root / targets[1], CONVERSION, conversions)
         (root / targets[2]).write_text(json.dumps(audit, sort_keys=True, indent=2) + "\n")
+        publish_installation(output, root, bootstrap)
         for name in targets:
             (output / name).hardlink_to(root / name)
     print(f"Verified {panel}: {len(rows)} outcomes, {len(conversions)} shared conversions")

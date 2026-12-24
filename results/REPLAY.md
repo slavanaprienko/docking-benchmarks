@@ -56,7 +56,18 @@ The table compares two RMSD calculations on the same predicted coordinates. The 
 | GPU · Uni-Dock 2 | 463 | 0 | 0 | 144 | 9 | 124 | 133 | 9 | 0 |
 | GPU · Vina-GPU 2.1 | 437 | 26 | 0 | 142 | 11 | 125 | 136 | 11 | 0 |
 
-## Every changed decision or check
+## Repaired inputs
+
+A separate check covers the four repaired inputs. The 20 [replayed records](records/repair-replay.csv) use the predictions from the [repair runs](records/repaired-inputs.csv). These are repeat cases outside the 16,638 attempts above.
+
+| Repaired input | Attempts | Previous hits | Replay hits | Changed decisions | Changed checks |
+| --- | --- | --- | --- | --- | --- |
+| 1OF1_1E2I | 5 | 3 | 3 | 0 | 0 |
+| 1OF1_1E2K | 5 | 5 | 5 | 0 | 0 |
+| 1OF1_1P7C | 5 | 5 | 5 | 0 | 0 |
+| w1975 | 5 | 0 | 0 | 0 | 0 |
+
+## Every changed decision or check in the initial replay
 
 RMSD differed by more than 0.0001 Å on 789 poses. This table lists only cases where the geometric decision, the joint decision or one of the physical checks changed.
 

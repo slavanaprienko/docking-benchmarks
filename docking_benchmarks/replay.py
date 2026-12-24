@@ -120,6 +120,40 @@ def compare(root):
     return counts, changed
 
 
+def repaired_cases(root):
+    """Check the same coordinates again for the separate, four-input repair experiment."""
+    from .leaderboard.report import table
+
+    def index(path):
+        values = {}
+        for row in read_rows(root, path):
+            pair = row["case"], row["engine"]
+            require(pair not in values, f"Repeated repair replay at {pair}")
+            decision(row)
+            values[pair] = row
+        return values
+
+    earlier = index("results/records/repaired-inputs.csv")
+    replay = index("results/records/repair-replay.csv")
+    require(earlier.keys() == replay.keys() and len(replay) == 20, "Incomplete repair replay")
+    by_case = defaultdict(Counter)
+    for (case, method), old in earlier.items():
+        now = replay[case, method]
+        require(all(old[name] == now[name] for name in ("panel", "site", "batch", "cpu", "status", "seconds")),
+                f"Run identity changed for {case}/{method}")
+        a, b = decision(old), decision(now)
+        require(a[2] == b[2], f"Unexpected scoring failure for {case}/{method}")
+        c = by_case[case]
+        c["n"] += 1
+        c["previous"] += a[1]
+        c["current"] += b[1]
+        c["changed"] += a[1] != b[1]
+        c["checks"] += any(old[flag] != now[flag] for flag in FLAGS)
+    return table(["Repaired input", "Attempts", "Previous hits", "Replay hits", "Changed decisions", "Changed checks"],
+                 [[case, *[c[k] for k in ("n", "previous", "current", "changed", "checks")]]
+                  for case, c in sorted(by_case.items())])
+
+
 def report(root):
     from .leaderboard.report import document, table
 
@@ -166,7 +200,12 @@ def report(root):
         "held fixed. Both hit counts use only pairs with both measurements. A change in RMSD here means "
         "more than 0.0001 Å. This check does not replace the registered result.",
         sensitivity_table({k: c for k, c in sorted(counts.items()) if " · " in k}),
-        "## Every changed decision or check",
+        "## Repaired inputs",
+        "A separate check covers the four repaired inputs. The 20 [replayed records](records/repair-replay.csv) "
+        "use the predictions from the [repair runs](records/repaired-inputs.csv). These are repeat cases "
+        "outside the 16,638 attempts above.",
+        repaired_cases(root),
+        "## Every changed decision or check in the initial replay",
         f"RMSD differed by more than 0.0001 Å on {total['rmsd']:,} poses. This table lists only cases where "
         "the geometric decision, the joint decision or one of the physical checks changed.",
         table(["Input", "Case", "Previous Å", "Replay Å", "Valid top 1", "Changed checks"], changes),

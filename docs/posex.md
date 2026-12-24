@@ -9,7 +9,9 @@ How often does a docking engine recover the position of a new molecule when a st
 3. Use that same site for every query against this receptor. No site component had the same component code as its query. Each engine receives the supplied cross-docking receptor and an independent starting conformer of the query. The experimental query coordinates stay outside pose generation and ranking.
 4. Freeze the first output before evaluation. Score the pose exactly as returned. Never select another pose based on the result.
 
-Every engine has the same source of pocket information, the separately bound molecule in the receptor structure. Box-based workflows use the search bounds computed from these positions, with axis midpoints and widths max(20 Å, span + 8 Å). The evaluation compares complete docking workflows using the structural information available for that pocket. A controlled box-only experiment would measure search and scoring with the numerical pocket inputs held identical.
+The five CPU configurations get **identical numerical boxes**. Each axis uses the midpoint of the site coordinates and a width of `max(20 Å, span + 8 Å)`. The [CPU worker](suite.md#send-only-the-docking-inputs) receives the receptor, query start and box. The site molecule stays on the preparation machine.
+
+The [historical GPU study](../results/GPU.md) used the same source of site information, with different ways of passing it to the programs. SurfDock took the site points directly. This changes what the method can infer about pocket shape. Use the CPU table for a controlled comparison with identical bounds.
 
 ## How engines use the site
 

@@ -3,6 +3,7 @@
 import copy
 import csv
 import importlib.util
+import json
 from pathlib import Path
 import tempfile
 import unittest
@@ -43,6 +44,47 @@ class Evidence(unittest.TestCase):
                                  ("cpu", "different"), ("engine", "gnina")]:
                 with self.subTest(field=field), self.assertRaises(ValueError):
                     join_score(dict(record, **{field: value}), receipt, path)
+
+    def test_public_installer_record_omits_paths_and_binds_the_software(self):
+        from .receipts import installation, publish_installation
+
+        files = ("tools/vina", "tools/qvina2", "tools/smina", "tools/obabel", "tools/gnina",
+                 "assets/gnina-1.3.3", "assets/vina-1.2.7", "assets/qvina-source.tar.gz", "comparators/bin/smina")
+        names = {"vina": "AutoDock Vina v1.2.7", "qvina2": "QuickVina 2.1 (24 Dec, 2017)",
+                 "smina": "smina 2020.12.10", "gnina": "gnina v1.3.3", "obabel": "Open Babel 3.1.1",
+                 "python": "meeko==0.6.1\npackage @ file:private-data\npillow==13.0.0"}
+        data = {"versions": names, "sha256": {"private-data/" + p: "c" * 64 for p in files}, "python": "3.12.16"}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            bootstrap = root / "bootstrap.json"
+            bootstrap.write_text(json.dumps(data))
+            software = installation(bootstrap)
+            self.assertNotIn("private-data", json.dumps(software))
+            self.assertEqual(software["preparation"], {"meeko": "0.6.1", "pillow": "13.0.0"})
+            self.assertEqual(software["versions"]["smina"], "2020.12.10")
+            for order in ("a", "b", "c"):
+                (root / order).mkdir()
+            publish_installation(root, root / "a", bootstrap)
+            publish_installation(root, root / "b", bootstrap)
+            data["python"] = "3.12.17"
+            bootstrap.write_text(json.dumps(data))
+            with self.assertRaisesRegex(ValueError, "Different installations"):
+                publish_installation(root, root / "c", bootstrap)
+
+    def test_failure_categories_do_not_export_log_content(self):
+        from .receipts import detail
+
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "result.json"
+            error = dict(attempted=True, status=1)
+            for atom, reason in [("CG0", "pdbqt_ring_type"), ("G2", "pdbqt_ring_type"), ("Yb", "other_atom_type")]:
+                (path.parent / "log").write_text(f"private-data '{atom}' is not a valid AutoDock type")
+                self.assertEqual(detail(error, {}, path), reason)
+            self.assertEqual(detail(dict(error, status=124), {}, path), "timeout")
+            self.assertEqual(detail(dict(error, status=126), {}, path), "no_output")
+            self.assertEqual(detail(dict(error, attempted=False), {}, path), "conversion")
+            self.assertEqual(detail(dict(error, status=0), {"evaluation_error": "evaluation_failure"}, path),
+                             "unscored")
 
     def test_optional_columns_do_not_change_primary_values(self):
         row = dict.fromkeys(FIELDS, "")
