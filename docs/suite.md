@@ -1,6 +1,29 @@
-# Run all 2,772 cases
+# Reproduce the CPU comparisons
 
 Start with the [one-case test](reproduce.md). These commands use Bash and the same three variables, `PREFIX`, `RUN` and `SCORE`. The five programs share one CPU runner and one evaluation rule. The GPU results come from a separate study.
+
+## One script for the full study
+
+The [entry point](../benchmark.sh) accepts `main` for the original and added panels (2,772 cases), `companions` for the two [additional studies](../datasets/companions/README.md) (840 cases), or `all`. It does not rent compute. Set `PREVIEW=1` to print the commands without downloading, preparing, running or writing anything.
+
+```bash
+bash benchmark.sh check
+PREVIEW=1 WORKERS=32 bash benchmark.sh dock all
+```
+
+Use a clean checkout, the [installed tools](reproduce.md#install-the-cpu-tools) and the two CCDC archives in `sources/`. The default tools directory is `build/tools`. Export `PREFIX` if you installed elsewhere. Preparation downloads and checks the remaining sources. Run the three stages separately.
+
+```bash
+bash benchmark.sh prepare all
+WORKERS=32 bash benchmark.sh dock all
+WORKERS=32 bash benchmark.sh score all
+```
+
+1. **Prepare** on the data machine. Keep `work/`, `build/` and `sources/` here. Each staged case in `work/inputs` has a query, receptor and box.
+2. **Dock** on the CPU host. Give it the same code, the installed tools and only `work/inputs` from preparation. The runner uses one logical CPU per case. Pick a lane count appropriate to the host. The default is one.
+3. **Score** back on the data machine after copying `work/runs` and `work/bootstrap.json` from the CPU host. The scorer records every case in `work/scores`. The auditor checks the commands and outputs and saves portable records under `work/evidence`.
+
+The rest of this page gives the individual commands for the main panels. Use these for inspection or a partial rerun. A fresh preparation or score pass needs new output paths. Do not run preparation twice in the same workspace.
 
 ## Prepare the eight panels
 

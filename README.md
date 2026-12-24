@@ -48,9 +48,9 @@ With Python 3.11 or newer, inspect a case and verify the published tables using 
 
 ```sh
 python3 -m docking_benchmarks.case 5SAK_ZRY
-python3 -m docking_benchmarks.leaderboard --check
+bash benchmark.sh check
 ```
 
-To run docking, follow the [one-case example](docs/reproduce.md). The [full suite](docs/suite.md) runs the same five configurations on all eight panels. You can also [score predictions from another program](docs/reproduce.md#score-your-own-predictions). Download the coordinate archives from the [data providers](datasets/README.md) under their terms.
+To run docking, follow the [one-case example](docs/reproduce.md). The [benchmark script](benchmark.sh) runs all five configurations on the eight main panels and two companion studies. Preview the CPU commands with `PREVIEW=1 WORKERS=32 bash benchmark.sh dock all`. The [full instructions](docs/suite.md) separate preparation, docking and evaluation. You can also [score predictions from another program](docs/reproduce.md#score-your-own-predictions). Download the coordinate archives from the [data providers](datasets/README.md) under their terms.
 
 The [correction log](results/CORRECTIONS.md) pairs the [archived measurements](results/ARCHIVE.md) with the revised ones. It covers four repaired inputs and a reader fix for 18 predictions. No case was dropped.
