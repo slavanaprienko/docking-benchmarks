@@ -25,7 +25,7 @@ ADDITIONS = DATA / "added"
 POSEX_SHA256 = "66e2314ddcd9eea769a8fb000ffe21be5d6bbf799eb3ebe288ad657490eae186"
 PANELS = {
     **COMPANIONS,
-    "repairs": "Repaired inputs",
+    "repairs": "Repaired inputs", "astex-sites": "Astex-largest-marker",
     "astex": "Astex", "posebusters": "PoseBusters-v2", "tide": "Tide-2026",
     "wierbowski": "Wierbowski", "posex": "PoseX-CD",
     "posex-added": "PoseX-extension", "wierbowski-added": "Wierbowski-extension",
@@ -36,15 +36,18 @@ FIELDS = ("panel", "batch", "site", "case", "cpu", "engine", "status", "seconds"
           "rmsd_angstrom", "within_2A", "valid_top1", "evaluation_error", *FLAGS)
 
 
-def frozen_rows(panel):
+def frozen_rows(panel, data=DATA):
+    if panel == "astex-sites":
+        from .sites import roster
+        return [dict(r, status="included", occupied="1") for r in roster(data)]
     if panel in COMPANIONS:
-        return companion_roster(panel)
+        return companion_roster(panel, data / "companions")
     if panel == "repairs":
-        rows = [r for r in frozen_rows("astex") if r["target"] in ASTEX]
+        rows = [r for r in frozen_rows("astex", data) if r["target"] in ASTEX]
         return rows + [{"target": WIERBOWSKI, "status": "included", "panel": "Wierbowski-extension"}]
     if panel.endswith("-added"):
-        return read_roster(ADDITIONS / panel.removesuffix("-added") / "roster.csv")
-    with (DATA / "original/cohorts.csv").open() as stream:
+        return read_roster(data / "added" / panel.removesuffix("-added") / "roster.csv")
+    with (data / "original/cohorts.csv").open() as stream:
         return [row for row in csv.DictReader(stream) if row["panel"] == PANELS[panel]]
 
 
@@ -151,7 +154,7 @@ def evaluate_one(args, row, method, evaluator, posex):
     if args.panel == "posex-added":
         panel += "-" + row["cohort"]
     site = SITES.get(args.panel, "independent")
-    if panel == "Astex":
+    if panel in ("Astex", "Astex-largest-marker"):
         site = "occupied" if row["occupied"] == "1" else "apo"
     elif args.panel == "posebusters":
         site = "crystal-centered"

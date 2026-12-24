@@ -2,7 +2,7 @@
 
 # Failures by dataset and method
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md)
+[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
 
 All recorded failures count as misses. Preparation failures precede the engine call. An unsuccessful call or a timeout is a docking failure. A prediction that the scorer cannot read or evaluate is an evaluation failure. A missing physical check fails the joint test even if the geometry can still be scored. A missing record makes the evidence incomplete. [Correction history](CORRECTIONS.md).
 

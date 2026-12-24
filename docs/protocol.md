@@ -54,7 +54,7 @@ Scoring checks the PoseX archive and the [reference fingerprints](../datasets/RE
 
 ## What was replayed
 
-The original measurements come from several runs. The shared runner exposes their CPU command settings in one place. The tables recompute success from every stored RMSD and set of physical flags, including historical records. Replaying a saved prediction checks the scorer. Running the engine again also tests input reconstruction and search. Neither step guarantees bitwise agreement between machines. See the [environment notes](../environments/README.md) for the observed platform difference.
+The original measurements come from several runs. The shared runner exposes their CPU command settings in one place. The tables recompute success from every stored RMSD and set of physical flags, including historical records. The [replay study](../results/REPLAY.md) checks the scorer by evaluating saved predictions again. Running the engine again also tests input reconstruction and search. Neither step guarantees bitwise agreement between machines. See the [environment notes](../environments/README.md) for the observed platform difference.
 
 ## Aromatic bond assignments
 

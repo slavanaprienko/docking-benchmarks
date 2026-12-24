@@ -2,7 +2,7 @@
 
 # Docking benchmark results
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md)
+[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
 
 These tables include the [documented corrections](CORRECTIONS.md). The [original measurements](ARCHIVE.md) use the same cases and denominators.
 

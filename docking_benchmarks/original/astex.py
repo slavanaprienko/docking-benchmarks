@@ -111,7 +111,7 @@ def local_alignment(native_atoms, receptor_atoms, ligand_points):
 
 
 def marker_molecule(data):
-    """Make a bondless, heavy-atom site marker from ligand001.pdb only."""
+    """Make a bondless, heavy-atom site marker from one receptor-bound ligand file."""
     builder = Chem.RWMol()
     points = []
     for line in data.decode().splitlines():

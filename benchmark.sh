@@ -10,6 +10,7 @@ Usage: bash benchmark.sh check
 
 Main panels: posex posex-added tide tide-added wierbowski wierbowski-added posebusters astex
 Companions: astex-reverse redocking
+Optional sensitivity check: astex-sites (prepare astex first)
 Preparing either Astex panel needs both CCDC archives in sources/.
 
 Set PREFIX to the installed tools directory (default build/tools).
@@ -50,6 +51,7 @@ case "$phase" in
 esac
 [[ $# == 2 && "$workers" =~ ^[1-9][0-9]*$ ]] || { usage >&2; exit 2; }
 case "$study" in
+  astex-sites) panels=(astex-sites) ;;
   main) panels=("${main[@]}") ;;
   companions) panels=("${companions[@]}") ;;
   all) panels=("${main[@]}" "${companions[@]}") ;;
@@ -115,6 +117,10 @@ prepare_panel() {
       step python3 -m docking_benchmarks.sources --fetch posebusters
       step "$run" -m docking_benchmarks.original.posebusters --archive sources/posebusters_paper_data.zip \
         --inputs "$source" --answers work/posebusters-answers --require-exact ;;
+    astex-sites)
+      step "$run" -m docking_benchmarks.sites --archive sources/astex_non_native_set.tar.gz \
+        --inputs work/inputs/astex --output work/inputs/astex-sites
+      return ;;
     astex)
       step "$run" -m docking_benchmarks.original.astex \
         --diverse sources/astex_diverse_set.tar.gz --non-native sources/astex_non_native_set.tar.gz \
@@ -141,6 +147,7 @@ score_panel() {
   local panel=$1 answers="work/$1-answers"
   case "$panel" in
     posex|posex-added) answers=sources/posex_set.zip ;;
+    astex-sites) answers=work/astex-answers ;;
     tide) answers=build/tide/answers ;;
     tide-added) answers=build/tide-answers ;;
     astex-reverse|redocking) answers="work/prepared/$panel/answers" ;;
@@ -183,5 +190,6 @@ case "$phase" in
   score)
     # Limit scorer processes to the size of the smallest registered panel.
     if (( workers > 33 )); then workers=33; fi
+    if [[ "$study" == astex-sites && "$workers" -gt 16 ]]; then workers=16; fi
     for panel in "${panels[@]}"; do score_panel "$panel"; done ;;
 esac

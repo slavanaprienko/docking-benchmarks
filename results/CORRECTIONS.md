@@ -2,7 +2,7 @@
 
 # What changed after input and scoring checks?
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md)
+[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
 
 The case list stayed fixed. Four repaired inputs required 20 new engine calls. A separate correction to the PoseX reader affected 18 previously unreadable SDF predictions. Both changes apply to every affected case, including every new miss. Counts below are changes in valid first poses.
 

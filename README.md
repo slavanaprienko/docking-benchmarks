@@ -18,7 +18,7 @@ A hit requires a symmetry-aware heavy-atom RMSD of **2 Å or less** and all **20
 Times are means per engine call on the same **1,631 original** and **673 added** cases for all five configurations. They include startup, search, output and timeouts. Shared file conversion and evaluation are separate. The original 463 PoseX cases lack complete timings, and some added cases failed conversion. They still count toward accuracy. [Timing by CPU and dataset](results/TIMING.md).
 <!-- END RESULTS -->
 
-[Results by dataset](results/OVERVIEW.md) · [Group comparisons](results/EXPANDED_CPU.md) · [Six GPU workflows on PoseX](results/GPU.md) · [Corrections](results/CORRECTIONS.md)
+[Results by dataset](results/OVERVIEW.md) · [Group comparisons](results/EXPANDED_CPU.md) · [Six GPU workflows on PoseX](results/GPU.md) · [Corrections](results/CORRECTIONS.md) · [Input checks](results/QUALITY.md) · [Scoring replay](results/REPLAY.md)
 
 ## What the expansion adds
 

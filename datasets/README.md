@@ -16,6 +16,8 @@ The [companion panels](companions/README.md) add 488 reverse Astex pairs and 352
 
 The [box table](boxes.csv) contains one row per case, in the same order used by the CPU runner within each panel. The six numbers are the center and full side lengths in ångströms, in the receptor coordinate frame. The checker reconstructs each box and compares its SHA-256 digest with the registered input.
 
+The [dataset audit](../results/QUALITY.md) checks all 3,612 starting structures against the references. It also tests a [second way to locate the Astex pocket](../docs/sites.md). The [case-level flags](quality.csv) remain visible even when the audit finds no problem.
+
 ## Obtain the sources
 
 With Python 3.11 or newer and curl, run the following commands from the repository root. Omit `--fetch` to check a local copy. Existing files with the wrong digest fail verification and are left in place.

@@ -14,6 +14,16 @@ ENGINE_FILES = ("protein.pdb", "query.sdf", "box.json")
 
 
 def hashes(panel, *, data=DATA):
+    if panel == "astex-sites":
+        from .sites import roster
+        base = {**hashes("astex", data=data), **hashes("repairs", data=data)}
+        values = {}
+        for row in roster(data):
+            prefix = f"inputs/{row['target']}/"
+            values[prefix + "box.json"] = row["box_sha256"]
+            for file in ("protein.pdb", "query.sdf"):
+                values[prefix + file] = base[prefix + file]
+        return values
     if panel in COMPANIONS:
         return {f"inputs/{r['target']}/{name}": r[name + "_sha256"]
                 for r in companion_roster(panel, data / "companions") for name in ENGINE_FILES}

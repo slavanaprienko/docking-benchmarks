@@ -178,6 +178,63 @@ class EvidenceTest(unittest.TestCase):
                     self.assertTrue((base / target).exists(), f"Broken link {source.name}: {target}")
 
 
+
+class ReplayTest(unittest.TestCase):
+    def test_archive_closes_over_every_attempt(self):
+        from docking_benchmarks.replay import compare
+
+        counts, differences = compare(ROOT)
+        archived = sum(c["n"] for name, c in counts.items() if " · " not in name)
+        sdf = [c for name, c in counts.items() if " · " in name]
+        self.assertEqual(archived, 12471)
+        self.assertEqual(len(sdf), 9)
+        self.assertTrue(all(c["n"] == 463 for c in sdf))
+        self.assertEqual(sum(c["failed"] for c in sdf), 54)
+        for c in counts.values():
+            self.assertEqual(c["replay"] - c["original"], c["gained"] - c["lost"])
+        for c in sdf:
+            self.assertEqual(c["paired"] + c["unavailable"] + c["missing"], c["n"])
+            self.assertEqual(c["aromatic"] - c["standard"], c["aromatic_gained"] - c["aromatic_lost"])
+        self.assertEqual(sum(a[1] != b[1] for *_, a, b, _ in differences),
+                         sum(c["gained"] + c["lost"] for c in counts.values()))
+
+    def test_misses_cannot_be_rescued_by_missing_checks(self):
+        from docking_benchmarks.replay import decision
+        from docking_benchmarks.sensitivity import sensitivity
+
+        row = dict.fromkeys(FLAGS, "1")
+        row.update(status="0", rmsd_angstrom="2.1", within_2A="0", valid_top1="0",
+                   aromatic_rmsd_angstrom="1.7", aromatic_valid_top1="1", aromatic_error="")
+        self.assertEqual(decision(row), (False, False, False))
+        self.assertEqual(sensitivity(row)["aromatic_gained"], 1)
+        row["bond_angles"] = ""
+        with self.assertRaisesRegex(ValueError, "alternative"):
+            sensitivity(row)
+        row["aromatic_valid_top1"] = "0"
+        self.assertEqual(sensitivity(row)["aromatic_gained"], 0)
+        row.update(status="124", rmsd_angstrom="")
+        with self.assertRaisesRegex(ValueError, "missing pose"):
+            sensitivity(row)
+        row.update(aromatic_rmsd_angstrom="", aromatic_valid_top1="")
+        self.assertEqual(sensitivity(row), {"missing": 1})
+
+    def test_unavailable_secondary_never_replaces_a_primary_hit(self):
+        from docking_benchmarks.replay import decision
+        from docking_benchmarks.sensitivity import sensitivity
+
+        row = dict.fromkeys(FLAGS, "1")
+        row.update(status="0", rmsd_angstrom="2", within_2A="1", valid_top1="1",
+                   aromatic_rmsd_angstrom="", aromatic_valid_top1="", aromatic_error="unavailable")
+        self.assertEqual(decision(row), (True, True, False))
+        self.assertEqual(sensitivity(row), {"unavailable": 1})
+        row["aromatic_error"] = ""
+        with self.assertRaisesRegex(ValueError, "explicit failure"):
+            sensitivity(row)
+        row.update(status="1")
+        with self.assertRaisesRegex(ValueError, "successful evaluation"):
+            decision(row)
+
+
 class FrozenRosterTest(unittest.TestCase):
     def setUp(self):
         self.directory = tempfile.TemporaryDirectory()

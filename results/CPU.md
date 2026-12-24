@@ -2,7 +2,7 @@
 
 # CPU results on the original panels and additions
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md)
+[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
 
 A valid top-1 pose has symmetry-aware heavy-atom RMSD ≤2 Å and passes all 20 PoseBusters 0.4.4 physical checks on that same first output pose. Every frozen case counts toward the denominator. Preparation, docking and evaluator failures count as misses. Missing receipts indicate incomplete evidence.
 

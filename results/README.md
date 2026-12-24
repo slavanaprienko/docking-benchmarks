@@ -10,6 +10,8 @@
 | Which cases and groups are included? | [Case lists and group definitions](COHORTS.md) |
 | What failed before a pose could be scored? | [Failures by stage](FAILURES.md) |
 | Did the corrections affect the results? | [Changes by program](CORRECTIONS.md) and [measurements before corrections](ARCHIVE.md) |
+| How often did the search box miss the reference? | [Dataset checks and alternative sites](QUALITY.md) |
+| Does scoring the saved coordinates again change any decisions? | [Replay of 16,638 archived attempts](REPLAY.md) |
 | What was checked against the recorded commands? | [Execution audits](audits/README.md) |
 | How did six GPU workflows perform on the 463 human PoseX cases? | [GPU results](GPU.md) |
 

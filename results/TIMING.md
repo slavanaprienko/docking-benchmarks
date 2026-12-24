@@ -2,7 +2,7 @@
 
 # Benchmark timing by hardware and study
 
-[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md)
+[Overview](OVERVIEW.md) · [CPU](CPU.md) · [Expanded CPU](EXPANDED_CPU.md) · [GPU](GPU.md) · [Cohorts](COHORTS.md) · [Timing](TIMING.md) · [Failures](FAILURES.md) · [Corrections](CORRECTIONS.md) · [Replay](REPLAY.md) · [Dataset checks](QUALITY.md)
 
 CPU invocation durations are grouped by benchmark, engine, CPU and measurement study. They include process startup, engine-side preparation, search and output, with recorded timeouts included. Shared input generation and evaluation are outside these measurements. Some historical independent-pocket CPU results have accuracy receipts without invocation times. Timing measurements across different hardware and execution scopes are reported separately.
 
