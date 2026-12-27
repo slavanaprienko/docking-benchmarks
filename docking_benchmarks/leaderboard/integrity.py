@@ -23,7 +23,8 @@ def verify_digests(root):
     expected = {file.relative_to(root).as_posix()
                 for part in ("datasets", "environments", "results")
                 for file in (root / part).rglob("*")
-                if file.is_file() and file.suffix in {".csv", ".json", ".sha256", ".tsv", ".txt"}}
+                if file.is_file() and (file.suffix in {".csv", ".json", ".sha256", ".tsv", ".txt"}
+                                       or file.name.endswith(".jsonl.gz"))}
     for line in index.read_text().splitlines():
         fingerprint, path = line.split("  ", 1)
         if path not in expected or sha(root / path) != fingerprint:

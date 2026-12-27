@@ -1,0 +1,7 @@
+{
+  "components": 3280,
+  "dictionary": "https://files.wwpdb.org/pub/pdb/data/monomers/components.cif.gz",
+  "dictionary_sha256": "25d21514bfe1785ca4f75db07a73dde29a93f4b6f0e648c2dd506b85485cdac7",
+  "mmcif": "https://files.rcsb.org/download/{}.cif.gz",
+  "structures": 3676
+}

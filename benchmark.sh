@@ -6,9 +6,10 @@ cd "$(dirname "$0")"
 usage() {
   cat <<'HELP'
 Usage: bash benchmark.sh check
-       bash benchmark.sh {prepare|pack|dock|score} {main|companions|all|PANEL}
+       bash benchmark.sh {prepare|pack|dock|score} {original|added|main|companions|all|PANEL}
 
 Main panels: posex posex-added tide tide-added wierbowski wierbowski-added posebusters astex
+Use original for the five historical benchmarks. Added includes Headwaters training cases.
 Companions: astex-reverse redocking
 Optional sensitivity check: astex-sites (prepare astex first)
 Preparing either Astex panel needs both CCDC archives in sources/.
@@ -37,6 +38,8 @@ prefix=${PREFIX:-"$PWD/build/tools"}
 run="$prefix/python/bin/python"
 score="$prefix/evaluator/bin/python"
 main=(posex posex-added tide tide-added wierbowski wierbowski-added posebusters astex)
+original=(posex tide wierbowski posebusters astex)
+added=(posex-added tide-added wierbowski-added)
 companions=(astex-reverse redocking)
 
 [[ "$preview" =~ ^[01]$ ]] || { usage >&2; exit 2; }
@@ -45,6 +48,8 @@ case "$phase" in
   check)
     [[ $# == 1 ]] || { usage >&2; exit 2; }
     step python3 -S -m docking_benchmarks.leaderboard --check
+    step python3 -S -m docking_benchmarks.headwaters status
+    step python3 -S -m unittest docking_benchmarks.headwaters.test_protocol
     step python3 -S -m unittest docking_benchmarks.leaderboard.test_leaderboard \
       docking_benchmarks.leaderboard.test_study \
       docking_benchmarks.test_workflow docking_benchmarks.test_bundle \
@@ -56,6 +61,8 @@ esac
 [[ $# == 2 && "$workers" =~ ^[1-9][0-9]*$ ]] || { usage >&2; exit 2; }
 case "$study" in
   astex-sites) panels=(astex-sites) ;;
+  original) panels=("${original[@]}") ;;
+  added) panels=("${added[@]}") ;;
   main) panels=("${main[@]}") ;;
   companions) panels=("${companions[@]}") ;;
   all) panels=("${main[@]}" "${companions[@]}") ;;
@@ -70,9 +77,18 @@ if [[ "$phase" == pack ]]; then
   step python3 -S -m docking_benchmarks.bundle "${panels[@]}" --output "work/worker-$study.tar.gz"
   exit 0
 fi
+if [[ "$phase" == prepare && -n "${HEADWATERS_TOOLS:-}" ]]; then
+  # Only preparation needs this alternate layout. Docking still requires the CPU suite.
+  run="$HEADWATERS_TOOLS/prep/bin/python"
+  score="$HEADWATERS_TOOLS/score/bin/python"
+fi
 if [[ "$preview" == 0 ]]; then
   if [[ ! -x "$run" || ( "$phase" != dock && ! -x "$score" ) ]]; then
-    echo "Install the CPU environments first (docs/reproduce.md)." >&2
+    if [[ "$phase" == prepare && -n "${HEADWATERS_TOOLS:-}" ]]; then
+      echo "Run bash headwaters.sh install first (docs/headwaters.md)." >&2
+    else
+      echo "Install the CPU environments first (docs/reproduce.md)." >&2
+    fi
     exit 2
   fi
 fi

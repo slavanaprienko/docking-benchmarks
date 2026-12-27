@@ -25,6 +25,15 @@ Use one name throughout a run. Only the two Astex panels require manual download
 
 ## One script for the full study
 
+For an engine trained on [Headwaters](headwaters.md), use `original` for a retrospective comparison on the five original panels. Use `added` only to prepare the historical additions or reproduce the historical study. The pooled comparison includes training examples.
+
+```bash
+bash benchmark.sh prepare original
+WORKERS=4 bash benchmark.sh dock original
+WORKERS=4 bash benchmark.sh score original
+python3 -m docking_benchmarks.compare work/scores --panels posex tide wierbowski posebusters astex
+```
+
 The [entry point](../benchmark.sh) accepts `main` for the original and added panels (2,772 cases), `companions` for the two [additional studies](../datasets/companions/README.md) (840 cases), or `all`. It does not rent compute. Set `PREVIEW=1` to print the commands without downloading, preparing, running or writing anything.
 
 ```bash

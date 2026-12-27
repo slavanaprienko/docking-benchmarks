@@ -1,5 +1,6 @@
 * text=auto eol=lf
 *.csv -text whitespace=cr-at-eol
+*.jsonl.gz binary
 *.json -text
 *.sha256 -text
 *.txt -text

@@ -1,0 +1,17 @@
+{
+  "links": 41619,
+  "mapped": 6464,
+  "sha256": "59e740562b7f3a2f6e77dd05fbc1acd143b281b3ad592d89360192443326aace",
+  "source": "https://files.wwpdb.org/pub/pdb/derived_data/pdb_seqres.txt.gz",
+  "unique": 3107,
+  "unmapped": [
+    "1KYE",
+    "1P38",
+    "1PMQ",
+    "2C5P",
+    "2CDD",
+    "2H6W",
+    "2NMW",
+    "7D6O"
+  ]
+}

@@ -1,5 +1,7 @@
 # CPU and scoring environments
 
+For [Headwaters](../docs/headwaters.md#build-the-packages), use `bash headwaters.sh install` on Linux x86-64. It reuses the preparation and scoring conda locks below. [Preparation wheels](headwaters-preparation.txt) include RDKit, Gemmi, SciPy and Biopython. The [catalog wheels](headwaters-catalog.txt) load Parquet metadata in a separate import path. The [alignment environment](headwaters-align-linux-64.txt) pins MMseqs2 and Foldseek. This workflow does not install a docking engine.
+
 The [installer](../docking_benchmarks/cpu/bootstrap.sh) targets x86-64 Linux. The validation worker used Ubuntu 24.04.4. The [reproduction guide](../docs/reproduce.md) sets `PREFIX`, `RUN` and `SCORE`. The package lists below specify exact conda-forge artifacts and SHA-256 digests.
 
 | Task | Environment | Main dependencies |

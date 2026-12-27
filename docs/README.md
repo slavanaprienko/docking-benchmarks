@@ -4,6 +4,9 @@
 
 | Task | Start here |
 |---|---|
+| Train a new model and select it on validation | [Headwaters development kit](headwaters.md#start-with-the-development-kit) |
+| Check training, validation and test independence | [Split rules](../datasets/headwaters/README.md#leakage-controls) and [overlap counts](../datasets/headwaters/AUDIT.md) |
+| Evaluate a frozen candidate | [Custodian procedure](headwaters.md#evaluate-a-frozen-release) |
 | Test the five CPU configurations on one case | [Reproduction guide](reproduce.md) |
 | Run the full CPU comparison | [Eight main panels and two companion studies](suite.md) |
 | Isolate the CPU worker from the reference data | [Pack the docking inputs](suite.md#send-only-the-docking-inputs) |

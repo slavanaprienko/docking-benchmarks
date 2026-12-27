@@ -1,10 +1,28 @@
 # Docking benchmarks
 
-How often does a docking program get the first pose right, and how long does it take? We ran five CPU configurations on **3,612 receptor–ligand pairs**. One [runner](docking_benchmarks/run.py) gave them the same starting structures and search boxes. One [scorer](docking_benchmarks/evaluate.py) checked every first pose.
+This repository provides a pose dataset for developing docking engines and a [comparison of five CPU configurations](#first-pose-recovery-and-time) on 3,612 historical cases. Both studies ask whether the first predicted pose is within 2 Å of the experimental pose and passes all 20 physical checks.
+
+## Headwaters 1
+
+The main task is **cross-docking**. Predict the query ligand’s bound pose in a protein structure solved with a different ligand. The engine receives the receptor, a starting conformer and a search box. The other ligand defines the site. Its coordinates and the query’s experimental pose stay off the inference host. A separate redocking control uses the protein structure solved with the query itself.
+
+| Split | Cross-docks | Cross-docking groups | Redocks | Total cases | What to use it for |
+| --- | ---: | ---: | ---: | ---: | --- |
+| [Training](datasets/headwaters/train.csv) | 3,521 | 92 | 948 | **4,469** | Fit parameters and compare designs in five folds |
+| [Validation](datasets/headwaters/validation.csv) | 366 | 22 | 241 | **607** | Select the final configuration |
+| [Release test](datasets/headwaters/test.csv) | 600 | 33 | 385 | **985** | Evaluate the frozen candidate |
+
+Both structures in a cross-dock stay in the same split. We check for shared protein families, similar binding sites, repeated ligands, common scaffolds and close chemical analogues. One protein group supplies 424 of the 600 test cross-docks. The primary score averages the hit rates of the 33 groups, giving each the same weight. The scorer also reports the percentage of successful cases.
+
+**For a new engine**, start with the [development kit](docs/headwaters.md). It contains training labels and validation inputs. A separate judge scores predictions. The release custodian withholds the test inputs until the code, weights and settings are fixed. The public manifests identify structures, so keep this checkout off the development host.
+
+**For an audit**, run `bash headwaters.sh check --replay` with Python 3.11 or later. The command regenerates all split and fold assignments from the recorded evidence. [Data sources and quality filters](datasets/headwaters/README.md) · [Overlap audit and sample sizes](datasets/headwaters/AUDIT.md) · [Rebuild the packages](docs/headwaters.md#build-the-packages)
+
+Of the 678 cases added to the historical study, **33 qualify for training**. The other 645 remain outside the split. The expanded panels and combined scores below include training examples. Use the five original panels for retrospective comparisons with earlier methods. Reserve the Headwaters release test for new evaluations.
 
 ## First-pose recovery and time
 
-The main comparison covers **2,094 original cases** and **678 additional cross-docks**. A hit requires symmetry-aware heavy-atom RMSD **≤2 Å** and all **20 PoseBusters checks** on that pose before any separate relaxation. Timeouts, invalid outputs and other failures count as misses.
+One [runner](docking_benchmarks/run.py) gave every program identical starting structures and search boxes. One [scorer](docking_benchmarks/evaluate.py) checked each first pose. The main comparison covers **2,094 original cases** and **678 additional cross-docks**. A hit requires symmetry-aware heavy-atom RMSD **≤2 Å** and all **20 PoseBusters checks** on that pose before any separate relaxation. Timeouts, invalid outputs and other failures count as misses.
 
 <!-- BEGIN RESULTS -->
 | CPU configuration | Original | Added | Combined | Mean per call | Median |

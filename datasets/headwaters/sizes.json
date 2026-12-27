@@ -1,0 +1,121 @@
+{
+  "pair_exclusions": {
+    "duplicate_triples": 173,
+    "evaluation_cap": 2328,
+    "excluded_endpoint": 20860,
+    "invalid_projection": 4881
+  },
+  "roles": {
+    "test": {
+      "all": {
+        "by_source": {
+          "pdb": 985
+        },
+        "cases": 985,
+        "groups": 94,
+        "largest_group": 579,
+        "queries": 385,
+        "receptors": 385,
+        "structures": 385
+      },
+      "cross": {
+        "by_source": {
+          "pdb": 600
+        },
+        "cases": 600,
+        "groups": 33,
+        "largest_group": 424,
+        "queries": 239,
+        "receptors": 232,
+        "structures": 266
+      },
+      "redock": {
+        "by_source": {
+          "pdb": 385
+        },
+        "cases": 385,
+        "groups": 94,
+        "largest_group": 155,
+        "queries": 385,
+        "receptors": 385,
+        "structures": 385
+      }
+    },
+    "train": {
+      "all": {
+        "by_source": {
+          "pdb": 4436,
+          "posex-added": 19,
+          "tide-added": 8,
+          "wierbowski-added": 6
+        },
+        "cases": 4469,
+        "groups": 149,
+        "largest_group": 537,
+        "queries": 973,
+        "receptors": 971,
+        "structures": 986
+      },
+      "cross": {
+        "by_source": {
+          "pdb": 3488,
+          "posex-added": 19,
+          "tide-added": 8,
+          "wierbowski-added": 6
+        },
+        "cases": 3521,
+        "groups": 92,
+        "largest_group": 454,
+        "queries": 690,
+        "receptors": 711,
+        "structures": 786
+      },
+      "redock": {
+        "by_source": {
+          "pdb": 948
+        },
+        "cases": 948,
+        "groups": 145,
+        "largest_group": 83,
+        "queries": 948,
+        "receptors": 948,
+        "structures": 948
+      }
+    },
+    "validation": {
+      "all": {
+        "by_source": {
+          "pdb": 607
+        },
+        "cases": 607,
+        "groups": 41,
+        "largest_group": 118,
+        "queries": 241,
+        "receptors": 241,
+        "structures": 241
+      },
+      "cross": {
+        "by_source": {
+          "pdb": 366
+        },
+        "cases": 366,
+        "groups": 22,
+        "largest_group": 77,
+        "queries": 155,
+        "receptors": 146,
+        "structures": 169
+      },
+      "redock": {
+        "by_source": {
+          "pdb": 241
+        },
+        "cases": 241,
+        "groups": 41,
+        "largest_group": 41,
+        "queries": 241,
+        "receptors": 241,
+        "structures": 241
+      }
+    }
+  }
+}

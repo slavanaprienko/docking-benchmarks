@@ -1,0 +1,618 @@
+{
+  "comparisons": {
+    "test_vs_additions": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 119715,
+      "max_fraction": [
+        47,
+        80
+      ],
+      "max_tanimoto": 0.5875,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 7,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "test_vs_benchmark": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 484035,
+      "max_fraction": [
+        19,
+        32
+      ],
+      "max_tanimoto": 0.59375,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 28,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "train_vs_benchmark": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 1275327,
+      "max_fraction": [
+        44,
+        74
+      ],
+      "max_tanimoto": 0.594595,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 47,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "train_vs_test": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 313605,
+      "max_fraction": [
+        27,
+        47
+      ],
+      "max_tanimoto": 0.574468,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "train_vs_validation": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 203616,
+      "max_fraction": [
+        45,
+        88
+      ],
+      "max_tanimoto": 0.511364,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "validation_vs_additions": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 77728,
+      "max_fraction": [
+        37,
+        66
+      ],
+      "max_tanimoto": 0.560606,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 5,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "validation_vs_benchmark": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 314272,
+      "max_fraction": [
+        43,
+        74
+      ],
+      "max_tanimoto": 0.581081,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 19,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "validation_vs_test": {
+      "analogue_hits": 0,
+      "fingerprint_pairs": 77280,
+      "max_fraction": [
+        16,
+        32
+      ],
+      "max_tanimoto": 0.5,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    }
+  },
+  "dispositions": {
+    "added_overlap": 29,
+    "chemistry": 65,
+    "final_guard": 1478,
+    "physical": 186,
+    "prior": 112,
+    "screen": 11675,
+    "structure": 276,
+    "test": 386,
+    "train": 981,
+    "validation": 241
+  },
+  "entries_without_site_data": 6,
+  "history": {
+    "companion": 840,
+    "original": 2094,
+    "quarantine": 645,
+    "train": 33
+  },
+  "inner": {
+    "1": {
+      "analogue_hits": 0,
+      "check": 915,
+      "fingerprint_pairs": 136947,
+      "fit": 3552,
+      "groups": 30,
+      "max_fraction": [
+        19,
+        37
+      ],
+      "max_tanimoto": 0.513514,
+      "purge": 2,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "2": {
+      "analogue_hits": 0,
+      "check": 916,
+      "fingerprint_pairs": 127575,
+      "fit": 3517,
+      "groups": 29,
+      "max_fraction": [
+        19,
+        37
+      ],
+      "max_tanimoto": 0.513514,
+      "purge": 36,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "3": {
+      "analogue_hits": 0,
+      "check": 895,
+      "fingerprint_pairs": 129762,
+      "fit": 3567,
+      "groups": 30,
+      "max_fraction": [
+        31,
+        59
+      ],
+      "max_tanimoto": 0.525424,
+      "purge": 7,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "4": {
+      "analogue_hits": 0,
+      "check": 852,
+      "fingerprint_pairs": 133385,
+      "fit": 3606,
+      "groups": 30,
+      "max_fraction": [
+        26,
+        54
+      ],
+      "max_tanimoto": 0.481481,
+      "purge": 11,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    },
+    "5": {
+      "analogue_hits": 0,
+      "check": 891,
+      "fingerprint_pairs": 131768,
+      "fit": 3554,
+      "groups": 30,
+      "max_fraction": [
+        31,
+        59
+      ],
+      "max_tanimoto": 0.525424,
+      "purge": 24,
+      "shared": {
+        "accessions": 0,
+        "c30": 0,
+        "c50": 0,
+        "connectivity": 0,
+        "groups": 0,
+        "parent": 0,
+        "pdb": 0,
+        "pfam": 0,
+        "pocket": 0,
+        "scaffold": 0,
+        "sequence": 0
+      }
+    }
+  },
+  "physical": {
+    "added": {
+      "checked": 72,
+      "failures": {
+        "minimum_distance_to_protein": 20,
+        "volume_overlap_with_protein": 5
+      },
+      "passed": 52
+    },
+    "native": {
+      "checked": 3406,
+      "failures": {
+        "bond_angles": 3,
+        "bond_lengths": 5,
+        "double_bond_flatness": 5,
+        "double_bond_stereochemistry": 28,
+        "internal_energy": 28,
+        "internal_steric_clash": 16,
+        "minimum_distance_to_protein": 90,
+        "molecular_bonds": 27,
+        "molecular_formula": 27,
+        "tetrahedral_chirality": 27,
+        "volume_overlap_with_protein": 1
+      },
+      "passed": 3240
+    },
+    "projected": {
+      "alignment_counts": {
+        "backbone_outliers": 178,
+        "backbone_rmsd": 2,
+        "cap": 26780,
+        "different_site": 5514,
+        "outside_box": 3826,
+        "same_ligand": 1778,
+        "selected": 32695,
+        "sequence": 428,
+        "severe_overlap": 8255,
+        "site_coverage": 2898
+      },
+      "checked": 32695,
+      "failures": {
+        "bond_angles": 23,
+        "bond_lengths": 49,
+        "double_bond_stereochemistry": 228,
+        "internal_energy": 199,
+        "internal_steric_clash": 176,
+        "minimum_distance_to_inorganic_cofactors": 68,
+        "minimum_distance_to_protein": 13014,
+        "molecular_bonds": 228,
+        "molecular_formula": 228,
+        "tetrahedral_chirality": 228,
+        "volume_overlap_with_protein": 791
+      },
+      "passed": 19213
+    }
+  },
+  "retired_sequences": [
+    "1KYE",
+    "1P38",
+    "1PMQ",
+    "2C5P",
+    "2CDD",
+    "2H6W",
+    "2NMW",
+    "7D6O"
+  ],
+  "roles": {
+    "test": {
+      "accessions": 118,
+      "c30": 107,
+      "c50": 109,
+      "characteristics": {
+        "depositions": 385,
+        "median_crystal": {
+          "heavy": 26.0,
+          "pocket_rscc": 0.95079,
+          "resolution": 1.9,
+          "rfree": 0.2274,
+          "rotors": 5.0,
+          "rscc": 0.954
+        },
+        "median_similarity": 0.38767,
+        "median_site_rmsd": 0.23012,
+        "pairs": 600,
+        "similar_pairs": 123
+      },
+      "connectivity": 345,
+      "distinct_files": {
+        "box.json": 385,
+        "protein.pdb": 385,
+        "query.sdf": 351,
+        "truth.sdf": 985
+      },
+      "fingerprints": 345,
+      "groups": 94,
+      "parent": 345,
+      "pdb": 385,
+      "pdb_without_pfam": 13,
+      "pfam": 130,
+      "previously_listed_pdb": 0,
+      "scaffold": 252,
+      "structures_by_year": {
+        "1997": 1,
+        "2000": 2,
+        "2001": 5,
+        "2003": 3,
+        "2004": 3,
+        "2005": 7,
+        "2006": 7,
+        "2007": 9,
+        "2008": 1,
+        "2009": 6,
+        "2010": 4,
+        "2011": 6,
+        "2012": 10,
+        "2013": 16,
+        "2014": 8,
+        "2015": 6,
+        "2016": 32,
+        "2017": 8,
+        "2018": 10,
+        "2019": 8,
+        "2020": 16,
+        "2021": 20,
+        "2022": 12,
+        "2023": 9,
+        "2024": 155,
+        "2025": 15,
+        "2026": 6
+      }
+    },
+    "train": {
+      "accessions": 239,
+      "c30": 213,
+      "c50": 220,
+      "characteristics": {
+        "depositions": 948,
+        "median_crystal": {
+          "heavy": 28.0,
+          "pocket_rscc": 0.94638,
+          "resolution": 2.0,
+          "rfree": 0.2352,
+          "rotors": 5.0,
+          "rscc": 0.948
+        },
+        "median_similarity": 0.21951,
+        "median_site_rmsd": 0.32473,
+        "pairs": 3488,
+        "similar_pairs": 377
+      },
+      "connectivity": 909,
+      "distinct_files": {
+        "box.json": 970,
+        "protein.pdb": 971,
+        "query.sdf": 919,
+        "truth.sdf": 4464
+      },
+      "fingerprints": 909,
+      "groups": 149,
+      "parent": 909,
+      "pdb": 986,
+      "pdb_without_pfam": 7,
+      "pfam": 227,
+      "previously_listed_pdb": 911,
+      "scaffold": 759,
+      "structures_by_year": {
+        "2001": 5,
+        "2003": 2,
+        "2004": 5,
+        "2005": 3,
+        "2006": 24,
+        "2007": 13,
+        "2008": 17,
+        "2009": 31,
+        "2010": 35,
+        "2011": 27,
+        "2012": 31,
+        "2013": 59,
+        "2014": 44,
+        "2015": 39,
+        "2016": 74,
+        "2017": 55,
+        "2018": 84,
+        "2019": 73,
+        "2020": 52,
+        "2021": 48,
+        "2022": 38,
+        "2023": 44,
+        "2024": 54,
+        "2025": 48,
+        "2026": 43
+      }
+    },
+    "validation": {
+      "accessions": 69,
+      "c30": 54,
+      "c50": 56,
+      "characteristics": {
+        "depositions": 241,
+        "median_crystal": {
+          "heavy": 28.0,
+          "pocket_rscc": 0.94989,
+          "resolution": 2.09,
+          "rfree": 0.2368,
+          "rotors": 5.0,
+          "rscc": 0.944
+        },
+        "median_similarity": 0.38368,
+        "median_site_rmsd": 0.26674,
+        "pairs": 366,
+        "similar_pairs": 86
+      },
+      "connectivity": 224,
+      "distinct_files": {
+        "box.json": 241,
+        "protein.pdb": 241,
+        "query.sdf": 226,
+        "truth.sdf": 607
+      },
+      "fingerprints": 224,
+      "groups": 41,
+      "parent": 224,
+      "pdb": 241,
+      "pdb_without_pfam": 6,
+      "pfam": 85,
+      "previously_listed_pdb": 225,
+      "scaffold": 191,
+      "structures_by_year": {
+        "2002": 1,
+        "2005": 1,
+        "2006": 2,
+        "2007": 1,
+        "2008": 3,
+        "2009": 6,
+        "2010": 6,
+        "2011": 6,
+        "2012": 3,
+        "2013": 14,
+        "2014": 9,
+        "2015": 10,
+        "2016": 8,
+        "2017": 14,
+        "2018": 20,
+        "2019": 37,
+        "2020": 24,
+        "2021": 8,
+        "2022": 2,
+        "2023": 12,
+        "2024": 6,
+        "2025": 29,
+        "2026": 19
+      }
+    }
+  },
+  "suite": "bc1d315902ae4caef67ed0b11ab57e1c795e4d9db3906d08d08d50fe04bbf10a",
+  "unmapped": {
+    "additions": {
+      "accessions": 2,
+      "c30": 0,
+      "c50": 0,
+      "pfam": 24
+    },
+    "benchmark": {
+      "accessions": 49,
+      "c30": 8,
+      "c50": 8,
+      "pfam": 194
+    },
+    "test": {
+      "accessions": 0,
+      "c30": 0,
+      "c50": 0,
+      "pfam": 13
+    },
+    "train": {
+      "accessions": 0,
+      "c30": 0,
+      "c50": 0,
+      "pfam": 7
+    },
+    "validation": {
+      "accessions": 0,
+      "c30": 0,
+      "c50": 0,
+      "pfam": 6
+    }
+  }
+}

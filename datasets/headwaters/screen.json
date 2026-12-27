@@ -1,0 +1,50 @@
+{
+  "pdb": {
+    "accessions": 7477,
+    "analogue": 3292,
+    "c30": 8643,
+    "c50": 8339,
+    "connectivity": 2008,
+    "graph": 2,
+    "historical_entry": 653,
+    "parent": 2004,
+    "pass": 3676,
+    "pdb": 506,
+    "scaffold": 4211,
+    "total": 14751
+  },
+  "posex-added": {
+    "accessions": 365,
+    "analogue": 148,
+    "c30": 373,
+    "c50": 367,
+    "connectivity": 42,
+    "parent": 42,
+    "pass": 35,
+    "scaffold": 150,
+    "total": 463
+  },
+  "tide-added": {
+    "accessions": 13,
+    "analogue": 8,
+    "c30": 24,
+    "c50": 24,
+    "connectivity": 5,
+    "parent": 5,
+    "pass": 11,
+    "repeat": 3,
+    "scaffold": 6,
+    "total": 37
+  },
+  "wierbowski-added": {
+    "accessions": 127,
+    "analogue": 30,
+    "c30": 126,
+    "c50": 126,
+    "connectivity": 16,
+    "parent": 16,
+    "pass": 32,
+    "scaffold": 44,
+    "total": 178
+  }
+}

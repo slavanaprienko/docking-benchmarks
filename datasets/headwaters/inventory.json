@@ -1,0 +1,58 @@
+{
+  "counts": {
+    "annotations": {
+      "chemistry": 6913,
+      "contacts": 10609,
+      "eligible": 38826,
+      "system_or_ligand_type": 151418
+    },
+    "density": {
+      "chirality": 189,
+      "density": 2424,
+      "eligible": 31279,
+      "missing_metrics": 1285,
+      "occupancy_or_altloc": 3649
+    },
+    "entries": {
+      "eligible": 75807,
+      "method": 21731,
+      "resolution_or_rfree": 12515,
+      "scope": 148962
+    },
+    "entries_with_ligands": {
+      "one_per_entry": 14751,
+      "other_copies_or_ligands": 13618,
+      "unmapped_or_multiple_accessions": 1567
+    }
+  },
+  "sources": {
+    "annotation_table.parquet": [
+      "https://cameo3d.org/plinder/PLINDER-2026-09/index/annotation_table.parquet",
+      "4ec9dab08badd387df032d5f83ecb55c7e33b59bf49f513a2e409c497eb752d6"
+    ],
+    "clusters-30.txt": [
+      "https://cdn.rcsb.org/resources/sequence/clusters/clusters-by-entity-30.txt",
+      "aaf136c5ddc2b5eb268a065cfac32550006b0733b7dade381b8444311061765b"
+    ],
+    "clusters-50.txt": [
+      "https://cdn.rcsb.org/resources/sequence/clusters/clusters-by-entity-50.txt",
+      "7cd349318b123e931c8aec7f469da9b065df8c7a96d3fc3bada125e08562e5d3"
+    ],
+    "entry_metadata.parquet": [
+      "https://cameo3d.org/plinder/PLINDER-2026-09/index/entry_metadata.parquet",
+      "fff64d7193d8bb290434a0f4654a8be30b58212ceb17e34a3d2030cc41c226e1"
+    ],
+    "pdb_chain_pfam.tsv.gz": [
+      "https://ftp.ebi.ac.uk/pub/databases/msd/sifts/flatfiles/tsv/pdb_chain_pfam.tsv.gz",
+      "d09bed6d2eb3bf99cc163c87eadbec8b419cac2c19bb418dbfb00a8e88fe02e1"
+    ],
+    "pdb_chain_uniprot.tsv.gz": [
+      "https://ftp.ebi.ac.uk/pub/databases/msd/sifts/flatfiles/tsv/pdb_chain_uniprot.tsv.gz",
+      "9ff6545492ec459626bce68384f1dc8859df3be1de6def7e7f0929e38e952b2e"
+    ],
+    "system_validation.parquet": [
+      "https://cameo3d.org/plinder/PLINDER-2026-09/index/system_validation.parquet",
+      "328dde820c21372a5b76587b1bc5fa18a24889eb8d18eed3426e709f296a53bd"
+    ]
+  }
+}
